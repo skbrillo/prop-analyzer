@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T15:13:52.504686+00:00",
+  "generated_at": "2026-11-28T15:56:05.467500+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 100,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
     "O": 87,
-    "T": 13
+    "T": 14
   },
   "players": [
     {
@@ -127,6 +127,17 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-23T15:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61507",
+      "name": "Michael Ajayi",
+      "team": "CHA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Lower Leg | day-to-day",
+      "date": "2026-11-28T15:46Z",
       "team_match": "feed"
     },
     {
@@ -428,6 +439,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541299",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-11-28T15:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541181",
       "name": "T.J. McConnell",
       "team": "IND",
@@ -435,17 +457,6 @@
       "raw_status": "Out",
       "reason": "Hamstring | out",
       "date": "2026-11-27T23:02Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541148",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-11-27T16:20Z",
       "team_match": "feed"
     },
     {
