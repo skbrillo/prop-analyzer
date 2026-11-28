@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:27:43.842139+00:00",
+  "generated_at": "2026-11-28T21:14:29.300579+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -37,8 +37,8 @@
   "players_with_team": 106,
   "players_without_team": 0,
   "status_counts": {
-    "O": 88,
-    "T": 18
+    "O": 89,
+    "T": 17
   },
   "players": [
     {
@@ -824,6 +824,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541361",
+      "name": "Anthony Black",
+      "team": "ORL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Back | out",
+      "date": "2026-11-28T20:31Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541176",
       "name": "Kevin Porter Jr.",
       "team": "ORL",
@@ -831,17 +842,6 @@
       "raw_status": "Out",
       "reason": "Not Injury Related | out",
       "date": "2026-11-27T21:08Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541175",
-      "name": "Anthony Black",
-      "team": "ORL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-11-27T21:05Z",
       "team_match": "feed"
     },
     {
@@ -1154,13 +1154,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61533",
+      "injury_record_id": "541360",
       "name": "Anthony Davis",
       "team": "WAS",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Illness | day-to-day",
-      "date": "2026-11-28T20:17Z",
+      "date": "2026-11-28T20:19Z",
       "team_match": "feed"
     },
     {
