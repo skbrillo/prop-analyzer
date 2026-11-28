@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:14:29.300579+00:00",
+  "generated_at": "2026-11-28T21:56:03.128317+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -37,8 +37,8 @@
   "players_with_team": 106,
   "players_without_team": 0,
   "status_counts": {
-    "O": 89,
-    "T": 17
+    "O": 90,
+    "T": 16
   },
   "players": [
     {
@@ -1154,13 +1154,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541360",
+      "injury_record_id": "541362",
       "name": "Anthony Davis",
       "team": "WAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-28T20:19Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-11-28T21:09Z",
       "team_match": "feed"
     },
     {
