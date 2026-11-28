@@ -27,7 +27,8 @@ Receiver model ("nfl-receiver")
          games in the blend.
        - Target distribution: vacated targets go to WR/TE by the team's real
          WR + TE share instead of a flat 75%.
-    Guards: 4+ projected targets; no Overs in games flagged for wind; no picks for a team whose QB for
+    Guards: 4+ projected targets; no Overs in games flagged for wind; no Unders on a
+    team's receivers when a teammate with 20%+ of the targets is ruled Out; no picks for a team whose QB for
     this game (the one the books post passing props for) is not the QB he has
     been catching passes from.
 
@@ -71,6 +72,7 @@ TIER_SHRINK = 10                         # tier adjustment x n / (n + 10)
 SCALE_MIN, SCALE_MAX = 0.75, 1.35        # role-trend scaling of past games
 VACATED_MIN_SHARE = 0.12                 # injured teammate must have had this share to count
 MIN_PROJ_TARGETS = 4.0                   # skip fringe receivers (too few targets to trust a hit rate)
+TOP_OUT_SHARE = 0.20                     # teammate this big ruled Out = no Unders on his team's receivers
 VACATED_TO_RECEIVERS = 0.75              # part of the vacated targets that goes to WR/TE (rest to RBs)
 ACTUAL = {"receptions": "rec", "rec_yds": "rec_yds", "rush_yds": "rush_yds", "pass_yds": "pass_yds",
           "pass_tds": "pass_td"}
@@ -326,7 +328,7 @@ def offer_ok(edge, odds, lo, hi):
     return lo <= edge <= hi and ODDS_MIN <= odds <= ODDS_MAX
 
 
-def hitrate_offer(prop, values, delta, windy, scale=1.0, fp_vals=None):
+def hitrate_offer(prop, values, delta, windy, scale=1.0, fp_vals=None, no_under=False):
     best = None
     for book, bl in (prop.get("books") or {}).items():
         fair = fair_over(bl.get("over"), bl.get("under"))
@@ -335,6 +337,8 @@ def hitrate_offer(prop, values, delta, windy, scale=1.0, fp_vals=None):
         p = hit_chance(values, delta, bl["line"], fair, scale, fp_vals)
         for side, mp, fp, odds in (("Over", p, fair, bl["over"]), ("Under", 1 - p, 1 - fair, bl["under"])):
             if side == "Over" and prop["market"] in WIND_NO_OVER_MARKETS and prop["event_id"] in windy:
+                continue
+            if side == "Under" and no_under:
                 continue
             edge = mp - fp
             if not offer_ok(edge, odds, HIT_EDGE_MIN, HIT_EDGE_MAX):
@@ -566,7 +570,7 @@ def main():
                 board_qbs[(prop["event_id"], all_games[k][-1]["team"])].add(k)
 
     projections, candidates = {}, []
-    on_board, hit_ok = set(), set()      # props still posted / still eligible for the Hit Rate model
+    on_board, hit_ok, no_under = set(), set(), set()      # props still posted / still eligible for the Hit Rate model
     for prop in board.get("props", []):
         key = player_key(prop["player"])
         history = all_games.get(key)
@@ -589,6 +593,7 @@ def main():
         delta = d["adj"] if d else 0.0
         tt = target_trend(history)
         bonus, out_mates = vacated_targets(team, key, team_rx, injury_status, use_outside)
+        top_out = any(r["key"] in out_mates and r["share"] >= TOP_OUT_SHARE for r in team_rx.get(team, []))
         proj_tgt = None
         scale = 1.0
         if tt["tgt_l5"] is not None and tt["tgt_l10"]:
@@ -617,7 +622,7 @@ def main():
             "proj_tgt": round(proj_tgt, 1) if proj_tgt is not None else None, "role_scale": round(scale, 2),
             "vacated_tgt": round(bonus, 1), "out_teammates": out_mates, "qb_change": qb_change,
             "fp_proj": fp_raw, "fp_adj": round(fp_raw / fp_cal[m], 1) if fp_raw and fp_cal.get(m) else None,
-            "matchup_scale": round(mscale, 3), "matchup_note": mnote,
+            "matchup_scale": round(mscale, 3), "matchup_note": mnote, "top_receiver_out": top_out,
         }
         context.update(tt)
         entry = {"status": status, **context}
@@ -637,7 +642,9 @@ def main():
         if not out and fresh and len(values) >= MIN_HISTORY and pos in ("WR", "TE") and not qb_change \
                 and (proj_tgt or 0) >= MIN_PROJ_TARGETS:
             hit_ok.add((prop["event_id"], key, m))
-            o = hitrate_offer(prop, values, delta, windy, scale * mscale, fp_vals)
+            if top_out:
+                no_under.add((prop["event_id"], key, m))
+            o = hitrate_offer(prop, values, delta, windy, scale * mscale, fp_vals, top_out)
             if o:
                 candidates.append((HIT, o, prop, key, context))
 
@@ -697,6 +704,10 @@ def main():
             picks["picks"].pop(pk)
             print(f'Dropped (wind): {p["player"]} {p["market"]} Over {p["line"]}')
             continue
+        if p["model_version"] == HIT and p["side"] == "Under" and slot in no_under:
+            picks["picks"].pop(pk)
+            print(f'Dropped (top teammate out — no Unders): {p["player"]} {p["market"]} Under {p["line"]}')
+            continue
         pending_by_game[(p["model_version"], p["event_id"])].append(pk)
     for pks in pending_by_game.values():
         for pk in sorted(pks, key=lambda k: -picks["picks"][k]["edge"])[MAX_PICKS_PER_GAME:]:
@@ -731,7 +742,7 @@ def main():
                   "max_picks_per_game": MAX_PICKS_PER_GAME, "wind_no_over_markets": sorted(WIND_NO_OVER_MARKETS),
                   "markets": sorted(PICK_MARKETS), "alpha_share": ALPHA_SHARE, "alpha_targets": ALPHA_TARGETS,
                   "tier_shrink": TIER_SHRINK, "role_scale": [SCALE_MIN, SCALE_MAX],
-                  "vacated_min_share": VACATED_MIN_SHARE, "min_proj_targets": MIN_PROJ_TARGETS, "vacated_to_receivers": VACATED_TO_RECEIVERS},
+                  "vacated_min_share": VACATED_MIN_SHARE, "top_out_share": TOP_OUT_SHARE, "min_proj_targets": MIN_PROJ_TARGETS, "vacated_to_receivers": VACATED_TO_RECEIVERS},
         "outside": {"on": use_outside, "age_days": age, "as_of": (picks.get("outside") or {}).get("as_of"),
                     "fp_calibration": fp_cal, "fp_weight": FP_WEIGHT, "matchup_range": [MATCHUP_MIN, MATCHUP_MAX]},
         "injuries_updated": json.loads(INJURIES.read_text(encoding="utf-8")).get("updated_at") if INJURIES.exists() else None,
