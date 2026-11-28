@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T15:56:05.467500+00:00",
+  "generated_at": "2026-11-28T16:34:49.546124+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 101,
+  "player_count": 100,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 101,
+  "players_with_team": 100,
   "players_without_team": 0,
   "status_counts": {
-    "O": 87,
-    "T": 14
+    "O": 80,
+    "T": 20
   },
   "players": [
     {
@@ -318,6 +318,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61512",
+      "name": "Cade Cunningham",
+      "team": "DET",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-11-28T16:14Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541114",
       "name": "Duncan Robinson",
       "team": "DET",
@@ -325,17 +336,6 @@
       "raw_status": "Out",
       "reason": "Strain | Quadriceps | out",
       "date": "2026-11-26T22:26Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541113",
-      "name": "Cade Cunningham",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Knee | out",
-      "date": "2026-11-26T22:25Z",
       "team_match": "feed"
     },
     {
@@ -373,13 +373,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541240",
+      "injury_record_id": "-61514",
       "name": "Gui Santos",
       "team": "GSW",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Knee | out",
-      "date": "2026-11-28T04:19Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-11-28T16:15Z",
       "team_match": "feed"
     },
     {
@@ -505,13 +505,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541196",
+      "injury_record_id": "-61510",
       "name": "Isaiah Stewart",
       "team": "MEM",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Hip | out",
-      "date": "2026-11-28T00:26Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Hip | day-to-day",
+      "date": "2026-11-28T16:11Z",
       "team_match": "feed"
     },
     {
@@ -582,13 +582,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541171",
+      "injury_record_id": "-61513",
       "name": "LaMelo Ball",
       "team": "MIN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Ankle | out",
-      "date": "2026-11-27T18:52Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Ankle | day-to-day",
+      "date": "2026-11-28T16:15Z",
       "team_match": "feed"
     },
     {
@@ -923,13 +923,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541169",
+      "injury_record_id": "-61511",
       "name": "Damian Lillard",
       "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Calf | out",
-      "date": "2026-11-27T18:38Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Calf | day-to-day",
+      "date": "2026-11-28T16:13Z",
       "team_match": "feed"
     },
     {
@@ -1055,17 +1055,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "540523",
-      "name": "Nate Bittle",
-      "team": "TOR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Fracture | Foot | out",
-      "date": "2026-11-22T21:13Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "540042",
       "name": "RJ Barrett",
       "team": "TOR",
@@ -1077,13 +1066,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541206",
+      "injury_record_id": "-61509",
       "name": "Mo Bamba",
       "team": "UTA",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Illness | out",
-      "date": "2026-11-28T01:37Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-11-28T16:11Z",
       "team_match": "feed"
     },
     {
