@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T19:40:40.013356+00:00",
+  "generated_at": "2026-11-28T20:27:43.842139+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 102,
+  "player_count": 106,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,10 +34,10 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 102,
+  "players_with_team": 106,
   "players_without_team": 0,
   "status_counts": {
-    "O": 84,
+    "O": 88,
     "T": 18
   },
   "players": [
@@ -582,13 +582,46 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61504",
+      "injury_record_id": "541357",
       "name": "Kasparas Jakucionis",
       "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-11-28T13:58Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Ankle | out",
+      "date": "2026-11-28T19:45Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541355",
+      "name": "Jaime Jaquez Jr.",
+      "team": "MIL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Ankle | out",
+      "date": "2026-11-28T19:42Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541353",
+      "name": "Tyler Herro",
+      "team": "MIL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Foot | out",
+      "date": "2026-11-28T19:37Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541352",
+      "name": "Kyle Kuzma",
+      "team": "MIL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Foot | out",
+      "date": "2026-11-28T19:36Z",
       "team_match": "feed"
     },
     {
@@ -1117,6 +1150,17 @@
       "raw_status": "Out",
       "reason": "Not Specified | Knee | out",
       "date": "2026-10-27T19:25Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61533",
+      "name": "Anthony Davis",
+      "team": "WAS",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-11-28T20:17Z",
       "team_match": "feed"
     },
     {
