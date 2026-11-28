@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T17:26:15.719470+00:00",
+  "generated_at": "2026-11-28T18:08:09.085350+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 99,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 100,
+  "players_with_team": 99,
   "players_without_team": 0,
   "status_counts": {
-    "O": 80,
-    "T": 20
+    "O": 81,
+    "T": 18
   },
   "players": [
     {
@@ -109,13 +109,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61506",
+      "injury_record_id": "-61520",
       "name": "Moritz Wagner",
       "team": "BKN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-28T13:58Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Knee | out",
+      "date": "2026-11-28T18:00Z",
       "team_match": "feed"
     },
     {
@@ -428,13 +428,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541178",
+      "injury_record_id": "541328",
       "name": "Steven Adams",
       "team": "HOU",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Knee | day-to-day",
-      "date": "2026-11-27T22:06Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-11-28T17:41Z",
       "team_match": "feed"
     },
     {
@@ -780,17 +780,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61495",
-      "name": "Colin Castleton",
-      "team": "ORL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "out",
-      "date": "2026-11-28T01:53Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541176",
       "name": "Kevin Porter Jr.",
       "team": "ORL",
@@ -857,6 +846,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541326",
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Plantar Fasciitis | Foot | out",
+      "date": "2026-11-28T17:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61505",
       "name": "Dean Wade",
       "team": "PHI",
@@ -864,17 +864,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Hamstring | day-to-day",
       "date": "2026-11-28T13:58Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541265",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-28T05:48Z",
       "team_match": "feed"
     },
     {
