@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T22:27:08.605107+00:00",
+  "generated_at": "2026-11-29T23:12:13.982027+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 101,
+  "player_count": 98,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,12 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 101,
+  "players_with_team": 98,
   "players_without_team": 0,
   "status_counts": {
-    "O": 83,
-    "T": 18
+    "O": 84,
+    "T": 13,
+    "U": 1
   },
   "players": [
     {
@@ -109,13 +110,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61603",
+      "injury_record_id": "541537",
       "name": "Moritz Wagner",
       "team": "BKN",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Knee | out",
-      "date": "2026-11-29T22:12Z",
+      "date": "2026-11-29T22:13Z",
       "team_match": "feed"
     },
     {
@@ -224,7 +225,7 @@
       "team": "DAL",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Not Specified | Knee | day-to-day",
+      "reason": "day-to-day",
       "date": "2026-11-29T18:58Z",
       "team_match": "feed"
     },
@@ -384,13 +385,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61605",
+      "injury_record_id": "541542",
       "name": "Steven Adams",
       "team": "HOU",
       "status": "O",
       "raw_status": "Out",
       "reason": "Knee | out",
-      "date": "2026-11-29T22:23Z",
+      "date": "2026-11-29T22:26Z",
       "team_match": "feed"
     },
     {
@@ -538,57 +539,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61567",
-      "name": "Kyle Kuzma",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Foot | day-to-day",
-      "date": "2026-11-29T04:46Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61566",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-11-29T04:46Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61565",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-11-29T04:46Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61564",
-      "name": "Tyler Herro",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Foot | day-to-day",
-      "date": "2026-11-29T04:46Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541421",
+      "injury_record_id": "541549",
       "name": "Myles Turner",
       "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Leg | day-to-day",
-      "date": "2026-11-29T03:41Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Knee | out",
+      "date": "2026-11-29T22:48Z",
       "team_match": "feed"
     },
     {
@@ -725,13 +682,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "541367",
+      "injury_record_id": "541541",
       "name": "Jaylin Williams",
       "team": "OKC",
       "status": "O",
       "raw_status": "Out",
       "reason": "Spasms | Back | out",
-      "date": "2026-11-28T22:15Z",
+      "date": "2026-11-29T22:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541539",
+      "name": "Aday Mara",
+      "team": "OKC",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Lower Leg | out",
+      "date": "2026-11-29T22:18Z",
       "team_match": "feed"
     },
     {
@@ -743,17 +711,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hip | out",
       "date": "2026-11-27T23:49Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541184",
-      "name": "Aday Mara",
-      "team": "OKC",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Bruise | Lower Leg | out",
-      "date": "2026-11-27T23:10Z",
       "team_match": "feed"
     },
     {
@@ -934,13 +891,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61602",
+      "injury_record_id": "541536",
       "name": "Robert Williams III",
       "team": "POR",
       "status": "O",
       "raw_status": "Out",
       "reason": "Illness | out",
-      "date": "2026-11-29T22:11Z",
+      "date": "2026-11-29T22:10Z",
       "team_match": "feed"
     },
     {
@@ -1106,6 +1063,17 @@
       "raw_status": "Out",
       "reason": "Not Specified | Knee | out",
       "date": "2026-10-27T19:25Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61606",
+      "name": "Felix Okpara",
+      "team": "WAS",
+      "status": "U",
+      "raw_status": "Suspension",
+      "reason": "Suspension",
+      "date": "2026-11-29T22:24Z",
       "team_match": "feed"
     },
     {
