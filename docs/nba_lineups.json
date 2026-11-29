@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:59:32.116616+00:00",
+  "generated_at": "2026-11-29T21:50:47.467555+00:00",
   "source": "RotoWire",
   "games": {
     "401910046": {
@@ -549,8 +549,8 @@
       "tipoff": "2026-11-29T20:30:00+00:00",
       "home": "CLE",
       "away": "MIA",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": -29.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": -80.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -633,8 +633,8 @@
       "tipoff": "2026-11-29T21:00:00+00:00",
       "home": "MEM",
       "away": "LAL",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 0.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": -50.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -747,8 +747,8 @@
       "tipoff": "2026-11-29T21:00:00+00:00",
       "home": "SAS",
       "away": "BOS",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 0.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": -50.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -842,14 +842,12 @@
       "tipoff": "2026-11-29T22:00:00+00:00",
       "home": "UTA",
       "away": "PHX",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 60.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 9.2,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Keyonte George",
           "team": "UTA"
@@ -871,7 +869,7 @@
           "team": "UTA"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Devin Booker",
           "team": "PHX"
@@ -893,6 +891,8 @@
           "team": "PHX"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Jaren Jackson",
@@ -947,8 +947,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "DET",
       "away": "ORL",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 120.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 69.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1112,8 +1112,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "NYK",
       "away": "ATL",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 120.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 69.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1125,11 +1125,11 @@
           "team": "NYK"
         },
         {
-          "name": "Mikal Bridges",
+          "name": "Landry Shamet",
           "team": "NYK"
         },
         {
-          "name": "Josh Hart",
+          "name": "Mikal Bridges",
           "team": "NYK"
         },
         {
@@ -1168,6 +1168,11 @@
           "name": "Andre Drummond",
           "team": "NYK",
           "status": "out"
+        },
+        {
+          "name": "Josh Hart",
+          "team": "NYK",
+          "status": "out"
         }
       ],
       "away_out": [
@@ -1195,6 +1200,11 @@
       "out_players": [
         {
           "name": "Andre Drummond",
+          "team": "NYK",
+          "status": "out"
+        },
+        {
+          "name": "Josh Hart",
           "team": "NYK",
           "status": "out"
         },
@@ -1227,8 +1237,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "TOR",
       "away": "DEN",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 120.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 69.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1311,8 +1321,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "POR",
       "away": "NOP",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 120.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 69.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1446,8 +1456,8 @@
       "tipoff": "2026-11-30T01:30:00+00:00",
       "home": "GSW",
       "away": "LAC",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 270.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 219.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1529,6 +1539,11 @@
           "name": "Jordan Miller",
           "team": "LAC",
           "status": "out"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
+          "team": "LAC",
+          "status": "out"
         }
       ],
       "out_players": [
@@ -1561,6 +1576,11 @@
           "name": "Jordan Miller",
           "team": "LAC",
           "status": "out"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
+          "team": "LAC",
+          "status": "out"
         }
       ],
       "source": "RotoWire"
@@ -1571,8 +1591,8 @@
       "tipoff": "2026-11-30T02:00:00+00:00",
       "home": "SAC",
       "away": "MIN",
-      "checked_at": "2026-11-29T20:59:32.116616+00:00",
-      "minutes_before_tipoff": 300.5,
+      "checked_at": "2026-11-29T21:50:47.467555+00:00",
+      "minutes_before_tipoff": 249.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
