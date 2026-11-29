@@ -1,277 +1,7 @@
 {
-  "generated_at": "2026-11-29T12:37:58.179655+00:00",
+  "generated_at": "2026-11-29T13:51:17.083171+00:00",
   "source": "RotoWire",
   "games": {
-    "401909330": {
-      "game_id": "401909330",
-      "game": "Atlanta Hawks at Boston Celtics",
-      "tipoff": "2026-11-28T01:00:00+00:00",
-      "home": "BOS",
-      "away": "ATL",
-      "checked_at": "2026-11-28T05:44:03.065295+00:00",
-      "minutes_before_tipoff": -284.1,
-      "status": "confirmed",
-      "home_status": "confirmed",
-      "away_status": "confirmed",
-      "home_starters": [
-        {
-          "name": "Derrick White",
-          "team": "BOS"
-        },
-        {
-          "name": "Hugo Gonzalez",
-          "team": "BOS"
-        },
-        {
-          "name": "Jayson Tatum",
-          "team": "BOS"
-        },
-        {
-          "name": "Paul George",
-          "team": "BOS"
-        },
-        {
-          "name": "Neemias Queta",
-          "team": "BOS"
-        }
-      ],
-      "away_starters": [
-        {
-          "name": "Kingston Flemings",
-          "team": "ATL"
-        },
-        {
-          "name": "Nickeil Alexander-Walker",
-          "team": "ATL"
-        },
-        {
-          "name": "Dyson Daniels",
-          "team": "ATL"
-        },
-        {
-          "name": "Jalen Johnson",
-          "team": "ATL"
-        },
-        {
-          "name": "Onyeka Okongwu",
-          "team": "ATL"
-        }
-      ],
-      "home_projected": [],
-      "away_projected": [],
-      "home_out": [
-        {
-          "name": "Mitchell Robinson",
-          "team": "BOS",
-          "status": "out"
-        }
-      ],
-      "away_out": [
-        {
-          "name": "Mouhamed Gueye",
-          "team": "ATL",
-          "status": "out"
-        },
-        {
-          "name": "Jock Landale",
-          "team": "ATL",
-          "status": "out"
-        },
-        {
-          "name": "CJ McCollum",
-          "team": "ATL",
-          "status": "out"
-        },
-        {
-          "name": "Asa Newell",
-          "team": "ATL",
-          "status": "out"
-        }
-      ],
-      "out_players": [
-        {
-          "name": "Mitchell Robinson",
-          "team": "BOS",
-          "status": "out"
-        },
-        {
-          "name": "Mouhamed Gueye",
-          "team": "ATL",
-          "status": "out"
-        },
-        {
-          "name": "Jock Landale",
-          "team": "ATL",
-          "status": "out"
-        },
-        {
-          "name": "CJ McCollum",
-          "team": "ATL",
-          "status": "out"
-        },
-        {
-          "name": "Asa Newell",
-          "team": "ATL",
-          "status": "out"
-        }
-      ],
-      "source": "RotoWire"
-    },
-    "401909331": {
-      "game_id": "401909331",
-      "game": "Memphis Grizzlies at Minnesota Timberwolves",
-      "tipoff": "2026-11-28T01:30:00+00:00",
-      "home": "MIN",
-      "away": "MEM",
-      "checked_at": "2026-11-28T05:44:03.065295+00:00",
-      "minutes_before_tipoff": -254.1,
-      "status": "confirmed",
-      "home_status": "confirmed",
-      "away_status": "confirmed",
-      "home_starters": [
-        {
-          "name": "Ayo Dosunmu",
-          "team": "MIN"
-        },
-        {
-          "name": "Terrence Shannon",
-          "team": "MIN"
-        },
-        {
-          "name": "Jonathan Kuminga",
-          "team": "MIN"
-        },
-        {
-          "name": "Jaden McDaniels",
-          "team": "MIN"
-        },
-        {
-          "name": "Rudy Gobert",
-          "team": "MIN"
-        }
-      ],
-      "away_starters": [
-        {
-          "name": "Ty Jerome",
-          "team": "MEM"
-        },
-        {
-          "name": "Cedric Coward",
-          "team": "MEM"
-        },
-        {
-          "name": "Jaylen Wells",
-          "team": "MEM"
-        },
-        {
-          "name": "Kris Murray",
-          "team": "MEM"
-        },
-        {
-          "name": "Zach Edey",
-          "team": "MEM"
-        }
-      ],
-      "home_projected": [],
-      "away_projected": [],
-      "home_out": [
-        {
-          "name": "LaMelo Ball",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Jaylen Clark",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Donte DiVincenzo",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Anthony Edwards",
-          "team": "MIN",
-          "status": "out"
-        }
-      ],
-      "away_out": [
-        {
-          "name": "Cameron Boozer",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "Jerami Grant",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "GG Jackson",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "Scotty Pippen",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "Isaiah Stewart",
-          "team": "MEM",
-          "status": "out"
-        }
-      ],
-      "out_players": [
-        {
-          "name": "LaMelo Ball",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Jaylen Clark",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Donte DiVincenzo",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Anthony Edwards",
-          "team": "MIN",
-          "status": "out"
-        },
-        {
-          "name": "Cameron Boozer",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "Jerami Grant",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "GG Jackson",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "Scotty Pippen",
-          "team": "MEM",
-          "status": "out"
-        },
-        {
-          "name": "Isaiah Stewart",
-          "team": "MEM",
-          "status": "out"
-        }
-      ],
-      "source": "RotoWire"
-    },
     "401909332": {
       "game_id": "401909332",
       "game": "Dallas Mavericks at Phoenix Suns",
@@ -1402,8 +1132,8 @@
       "tipoff": "2026-11-29T20:30:00+00:00",
       "home": "CLE",
       "away": "MIA",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 472.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 398.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1486,8 +1216,8 @@
       "tipoff": "2026-11-29T21:00:00+00:00",
       "home": "MEM",
       "away": "LAL",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 502.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 428.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1590,8 +1320,8 @@
       "tipoff": "2026-11-29T21:00:00+00:00",
       "home": "SAS",
       "away": "BOS",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 502.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 428.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1674,8 +1404,8 @@
       "tipoff": "2026-11-29T22:00:00+00:00",
       "home": "UTA",
       "away": "PHX",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 562.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 488.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1769,8 +1499,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "DET",
       "away": "ORL",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 622.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 548.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1914,8 +1644,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "NYK",
       "away": "ATL",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 622.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 548.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -2029,8 +1759,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "TOR",
       "away": "DEN",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 622.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 548.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -2113,8 +1843,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "POR",
       "away": "NOP",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 622.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 548.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -2238,8 +1968,8 @@
       "tipoff": "2026-11-30T01:30:00+00:00",
       "home": "GSW",
       "away": "LAC",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 772.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 698.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -2363,8 +2093,8 @@
       "tipoff": "2026-11-30T02:00:00+00:00",
       "home": "SAC",
       "away": "MIN",
-      "checked_at": "2026-11-29T12:37:58.179655+00:00",
-      "minutes_before_tipoff": 802.0,
+      "checked_at": "2026-11-29T13:51:17.083171+00:00",
+      "minutes_before_tipoff": 728.7,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
