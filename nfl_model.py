@@ -145,6 +145,8 @@ def load_picks():
 
 
 def grade(picks, all_games):
+    # Games with box scores in: (date, team) for both sides.
+    played = {(g["date"], t) for rows in all_games.values() for g in rows for t in (g.get("team"), g.get("opponent")) if t}
     for key, p in picks["picks"].items():
         if p.get("result") in ("win", "loss", "push", "void"):
             continue
@@ -154,8 +156,10 @@ def grade(picks, all_games):
         game_date = tip.astimezone(ET).date().isoformat()
         rows = [r for r in all_games.get(p["player_key"], []) if r["date"] == game_date]
         if not rows:
-            if (datetime.now(timezone.utc) - tip).days >= 3:
-                p["result"] = "void"   # no box score line: did not play / not found
+            # Game is in but he has no box score line: did not play (books void these).
+            if (game_date, p.get("opponent")) in played or (datetime.now(timezone.utc) - tip).days >= 3:
+                p["result"] = "void"
+                p["profit_units"] = 0.0
             continue
         r = rows[0]
         if p["market"] == "anytime_td":
