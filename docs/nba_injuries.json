@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T00:04:32.257709+00:00",
+  "generated_at": "2026-11-29T01:14:41.677850+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 107,
+  "player_count": 109,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 107,
+  "players_with_team": 109,
   "players_without_team": 0,
   "status_counts": {
-    "O": 90,
-    "T": 17
+    "O": 88,
+    "T": 21
   },
   "players": [
     {
@@ -296,24 +296,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61512",
-      "name": "Cade Cunningham",
-      "team": "DET",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Knee | day-to-day",
-      "date": "2026-11-28T16:14Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541114",
+      "injury_record_id": "541387",
       "name": "Duncan Robinson",
       "team": "DET",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Quadriceps | out",
-      "date": "2026-11-26T22:26Z",
+      "date": "2026-11-29T00:31Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541386",
+      "name": "Cade Cunningham",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-11-29T00:27Z",
       "team_match": "feed"
     },
     {
@@ -351,13 +351,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61514",
+      "injury_record_id": "541399",
       "name": "Gui Santos",
       "team": "GSW",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Knee | day-to-day",
-      "date": "2026-11-28T16:15Z",
+      "reason": "Soreness | Knee | day-to-day",
+      "date": "2026-11-29T01:06Z",
       "team_match": "feed"
     },
     {
@@ -824,24 +824,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "541361",
-      "name": "Anthony Black",
+      "injury_record_id": "-61552",
+      "name": "Kevin Porter Jr.",
       "team": "ORL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Back | out",
-      "date": "2026-11-28T20:31Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Not Injury Related | day-to-day",
+      "date": "2026-11-29T00:52Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541176",
-      "name": "Kevin Porter Jr.",
+      "injury_record_id": "-61551",
+      "name": "Anthony Black",
       "team": "ORL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Not Injury Related | out",
-      "date": "2026-11-27T21:08Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Back | day-to-day",
+      "date": "2026-11-29T00:52Z",
       "team_match": "feed"
     },
     {
@@ -897,17 +897,6 @@
       "raw_status": "Out",
       "reason": "Hamstring | out",
       "date": "2026-11-28T19:23Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541349",
-      "name": "Kentavious Caldwell-Pope",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Hand | day-to-day",
-      "date": "2026-11-28T19:21Z",
       "team_match": "feed"
     },
     {
@@ -1099,13 +1088,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61503",
+      "injury_record_id": "541391",
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Foot | day-to-day",
+      "date": "2026-11-29T00:36Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541389",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Bruise | Knee | day-to-day",
+      "date": "2026-11-29T00:32Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541388",
       "name": "Ja'Kobe Walter",
       "team": "TOR",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Bruise | Quadriceps | day-to-day",
-      "date": "2026-11-28T13:57Z",
+      "date": "2026-11-29T00:31Z",
       "team_match": "feed"
     },
     {
@@ -1132,13 +1143,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61509",
+      "injury_record_id": "541385",
       "name": "Mo Bamba",
       "team": "UTA",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Illness | day-to-day",
-      "date": "2026-11-28T16:11Z",
+      "date": "2026-11-29T00:00Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541384",
+      "name": "Svi Mykhailiuk",
+      "team": "UTA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Strain | Calf | day-to-day",
+      "date": "2026-11-28T23:59Z",
       "team_match": "feed"
     },
     {
@@ -1165,13 +1187,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541362",
+      "injury_record_id": "-61553",
       "name": "Anthony Davis",
       "team": "WAS",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Illness | out",
-      "date": "2026-11-28T21:09Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-11-29T00:53Z",
       "team_match": "feed"
     },
     {
