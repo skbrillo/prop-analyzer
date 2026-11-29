@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:44:05+00:00",
+  "generated_at": "2026-11-29T09:49:20+00:00",
   "settings": {
     "close_max_minutes": 60,
     "sharp_books": [
@@ -11,36 +11,36 @@
   },
   "coverage": {
     "picks": 341,
-    "picks_with_close": 44,
+    "picks_with_close": 45,
     "picks_with_price_clv": 33,
-    "picks_with_sharp_clv": 38
+    "picks_with_sharp_clv": 39
   },
   "by_system": [
     {
       "group": "8910",
-      "picks": 23,
-      "with_close": 23,
-      "price_clv_n": 16,
-      "avg_price_clv_pct": -1.99,
-      "beat_close_pct": 18.8,
-      "sharp_clv_n": 20,
-      "avg_sharp_clv_pct": -1.31,
-      "line_moved_for_pct": 18.2,
-      "line_moved_against_pct": 9.1,
+      "picks": 24,
+      "with_close": 24,
+      "price_clv_n": 17,
+      "avg_price_clv_pct": -2.25,
+      "beat_close_pct": 17.6,
+      "sharp_clv_n": 21,
+      "avg_sharp_clv_pct": -1.49,
+      "line_moved_for_pct": 17.4,
+      "line_moved_against_pct": 8.7,
       "avg_line_clv": 0.09
     },
     {
       "group": "edge",
       "picks": 21,
       "with_close": 21,
-      "price_clv_n": 17,
-      "avg_price_clv_pct": -3.05,
+      "price_clv_n": 16,
+      "avg_price_clv_pct": -3.08,
       "beat_close_pct": 0.0,
       "sharp_clv_n": 18,
-      "avg_sharp_clv_pct": -2.11,
-      "line_moved_for_pct": 14.3,
+      "avg_sharp_clv_pct": -2.1,
+      "line_moved_for_pct": 19.0,
       "line_moved_against_pct": 4.8,
-      "avg_line_clv": 0.05
+      "avg_line_clv": 0.1
     }
   ],
   "by_system_market_side": [
@@ -85,16 +85,16 @@
     },
     {
       "group": "8910 | points Under",
-      "picks": 7,
-      "with_close": 7,
-      "price_clv_n": 4,
-      "avg_price_clv_pct": -2.21,
+      "picks": 8,
+      "with_close": 8,
+      "price_clv_n": 5,
+      "avg_price_clv_pct": -3.03,
       "beat_close_pct": 0.0,
-      "sharp_clv_n": 6,
-      "avg_sharp_clv_pct": -1.21,
-      "line_moved_for_pct": 33.3,
+      "sharp_clv_n": 7,
+      "avg_sharp_clv_pct": -1.76,
+      "line_moved_for_pct": 28.6,
       "line_moved_against_pct": 0.0,
-      "avg_line_clv": 0.33
+      "avg_line_clv": 0.29
     },
     {
       "group": "8910 | rebounds Under",
@@ -140,10 +140,10 @@
       "picks": 7,
       "with_close": 7,
       "price_clv_n": 5,
-      "avg_price_clv_pct": -2.49,
+      "avg_price_clv_pct": -2.5,
       "beat_close_pct": 0.0,
       "sharp_clv_n": 6,
-      "avg_sharp_clv_pct": -2.83,
+      "avg_sharp_clv_pct": -2.9,
       "line_moved_for_pct": 28.6,
       "line_moved_against_pct": 0.0,
       "avg_line_clv": 0.43
@@ -153,10 +153,10 @@
       "picks": 4,
       "with_close": 4,
       "price_clv_n": 2,
-      "avg_price_clv_pct": -3.46,
+      "avg_price_clv_pct": -3.51,
       "beat_close_pct": 0.0,
       "sharp_clv_n": 3,
-      "avg_sharp_clv_pct": -2.99,
+      "avg_sharp_clv_pct": -3.34,
       "line_moved_for_pct": 25.0,
       "line_moved_against_pct": 25.0,
       "avg_line_clv": -0.5
@@ -165,29 +165,29 @@
       "group": "edge | rebounds Over",
       "picks": 6,
       "with_close": 6,
-      "price_clv_n": 6,
-      "avg_price_clv_pct": -3.18,
+      "price_clv_n": 5,
+      "avg_price_clv_pct": -3.29,
       "beat_close_pct": 0.0,
       "sharp_clv_n": 6,
-      "avg_sharp_clv_pct": -1.39,
-      "line_moved_for_pct": 0.0,
+      "avg_sharp_clv_pct": -1.13,
+      "line_moved_for_pct": 16.7,
       "line_moved_against_pct": 0.0,
-      "avg_line_clv": 0.0
+      "avg_line_clv": 0.17
     }
   ],
   "by_system_price": [
     {
       "group": "8910 | minus",
-      "picks": 20,
-      "with_close": 20,
-      "price_clv_n": 13,
-      "avg_price_clv_pct": -2.36,
-      "beat_close_pct": 7.7,
-      "sharp_clv_n": 17,
-      "avg_sharp_clv_pct": -1.47,
-      "line_moved_for_pct": 21.1,
-      "line_moved_against_pct": 10.5,
-      "avg_line_clv": 0.11
+      "picks": 21,
+      "with_close": 21,
+      "price_clv_n": 14,
+      "avg_price_clv_pct": -2.64,
+      "beat_close_pct": 7.1,
+      "sharp_clv_n": 18,
+      "avg_sharp_clv_pct": -1.67,
+      "line_moved_for_pct": 20.0,
+      "line_moved_against_pct": 10.0,
+      "avg_line_clv": 0.1
     },
     {
       "group": "8910 | plus",
@@ -206,24 +206,24 @@
       "group": "edge | minus",
       "picks": 16,
       "with_close": 16,
-      "price_clv_n": 12,
-      "avg_price_clv_pct": -2.95,
+      "price_clv_n": 11,
+      "avg_price_clv_pct": -2.99,
       "beat_close_pct": 0.0,
       "sharp_clv_n": 14,
-      "avg_sharp_clv_pct": -2.41,
-      "line_moved_for_pct": 18.8,
+      "avg_sharp_clv_pct": -2.38,
+      "line_moved_for_pct": 25.0,
       "line_moved_against_pct": 6.2,
-      "avg_line_clv": 0.06
+      "avg_line_clv": 0.12
     },
     {
       "group": "edge | plus",
       "picks": 5,
       "with_close": 5,
       "price_clv_n": 5,
-      "avg_price_clv_pct": -3.28,
+      "avg_price_clv_pct": -3.29,
       "beat_close_pct": 0.0,
       "sharp_clv_n": 4,
-      "avg_sharp_clv_pct": -1.05,
+      "avg_sharp_clv_pct": -1.16,
       "line_moved_for_pct": 0.0,
       "line_moved_against_pct": 0.0,
       "avg_line_clv": 0.0
@@ -232,10 +232,10 @@
   "movement_study": {
     "definition": "Props with a DraftKings open (>= 120 min before tip) and close (<= 60 min). Signal = sharp no-vig differs from DK by >= 3% at the same line, or sharp main line differs by >= 0.5 points.",
     "all": {
-      "n": 11,
-      "dk_moved_toward_sharp_pct": 54.5,
-      "dk_moved_away_pct": 27.3,
-      "dk_no_move_pct": 18.2,
+      "n": 12,
+      "dk_moved_toward_sharp_pct": 58.3,
+      "dk_moved_away_pct": 25.0,
+      "dk_no_move_pct": 16.7,
       "follow_sharp_clv_n": 7,
       "follow_sharp_avg_clv_pct": -3.63
     },
@@ -249,10 +249,10 @@
         "follow_sharp_avg_clv_pct": -1.89
       },
       "points": {
-        "n": 4,
-        "dk_moved_toward_sharp_pct": 50.0,
-        "dk_moved_away_pct": 25.0,
-        "dk_no_move_pct": 25.0,
+        "n": 5,
+        "dk_moved_toward_sharp_pct": 60.0,
+        "dk_moved_away_pct": 20.0,
+        "dk_no_move_pct": 20.0,
         "follow_sharp_clv_n": 2,
         "follow_sharp_avg_clv_pct": -4.32
       },
@@ -275,10 +275,10 @@
         "follow_sharp_avg_clv_pct": 1.34
       },
       "line": {
-        "n": 10,
-        "dk_moved_toward_sharp_pct": 50.0,
-        "dk_moved_away_pct": 30.0,
-        "dk_no_move_pct": 20.0,
+        "n": 11,
+        "dk_moved_toward_sharp_pct": 54.5,
+        "dk_moved_away_pct": 27.3,
+        "dk_no_move_pct": 18.2,
         "follow_sharp_clv_n": 6,
         "follow_sharp_avg_clv_pct": -4.45
       }
