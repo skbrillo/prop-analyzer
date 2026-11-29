@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:14:21.012760+00:00",
+  "generated_at": "2026-11-29T20:58:35.163360+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -18,6 +18,7 @@
     "IND",
     "LAC",
     "MEM",
+    "MIA",
     "MIL",
     "MIN",
     "NOP",
@@ -33,7 +34,7 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 27,
+  "teams_count": 28,
   "players_with_team": 110,
   "players_without_team": 0,
   "status_counts": {
@@ -545,6 +546,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-11-07T17:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61584",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Achilles | day-to-day",
+      "date": "2026-11-29T20:43Z",
       "team_match": "feed"
     },
     {
@@ -1150,17 +1162,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-19T21:13Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541385",
-      "name": "Mo Bamba",
-      "team": "UTA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-29T00:00Z",
       "team_match": "feed"
     },
     {
