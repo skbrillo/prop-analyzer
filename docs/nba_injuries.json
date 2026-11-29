@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T17:31:30.789060+00:00",
+  "generated_at": "2026-11-29T18:22:53.824588+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 113,
+  "player_count": 112,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 113,
+  "players_with_team": 112,
   "players_without_team": 0,
   "status_counts": {
-    "O": 78,
-    "T": 35
+    "O": 79,
+    "T": 33
   },
   "players": [
     {
@@ -138,17 +138,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Illness | day-to-day",
       "date": "2026-11-29T03:02Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61507",
-      "name": "Michael Ajayi",
-      "team": "CHA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Lower Leg | day-to-day",
-      "date": "2026-11-28T15:46Z",
       "team_match": "feed"
     },
     {
@@ -296,6 +285,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541481",
+      "name": "Duncan Robinson",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Quadriceps | out",
+      "date": "2026-11-29T18:02Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541443",
       "name": "Jalen Duren",
       "team": "DET",
@@ -303,17 +303,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-29T15:33Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541387",
-      "name": "Duncan Robinson",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Quadriceps | out",
-      "date": "2026-11-29T00:31Z",
       "team_match": "feed"
     },
     {
@@ -692,13 +681,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541416",
+      "injury_record_id": "541462",
       "name": "Bennedict Mathurin",
       "team": "NOP",
       "status": "O",
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-29T02:50Z",
+      "date": "2026-11-29T17:21Z",
       "team_match": "feed"
     },
     {
@@ -725,6 +714,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "541472",
+      "name": "Jordan Clarkson",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Plantar Fasciitis | Foot | out",
+      "date": "2026-11-29T17:46Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541468",
+      "name": "Miles McBride",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Groin | out",
+      "date": "2026-11-29T17:36Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541448",
       "name": "OG Anunoby",
       "team": "NYK",
@@ -747,17 +758,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541371",
-      "name": "Jordan Clarkson",
-      "team": "NYK",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-28T22:56Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541370",
       "name": "Josh Hart",
       "team": "NYK",
@@ -765,17 +765,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Calf | day-to-day",
       "date": "2026-11-28T22:55Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541369",
-      "name": "Miles McBride",
-      "team": "NYK",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Groin | out",
-      "date": "2026-11-28T22:51Z",
       "team_match": "feed"
     },
     {
@@ -857,68 +846,68 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61552",
-      "name": "Kevin Porter Jr.",
-      "team": "ORL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Not Injury Related | day-to-day",
-      "date": "2026-11-29T00:52Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61551",
-      "name": "Anthony Black",
-      "team": "ORL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-11-29T00:52Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "540371",
-      "name": "Jonathan Isaac",
-      "team": "ORL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Not Specified | Knee | out",
-      "date": "2026-11-21T21:09Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "539769",
+      "injury_record_id": "541485",
       "name": "Izaiyah Nelson",
       "team": "ORL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Surgery | Ankle | out",
-      "date": "2026-11-18T17:25Z",
+      "date": "2026-11-29T18:13Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "539071",
+      "injury_record_id": "541480",
+      "name": "Jonathan Isaac",
+      "team": "ORL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Not Specified | Knee | out",
+      "date": "2026-11-29T18:01Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541479",
       "name": "Noah Penda",
       "team": "ORL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-11-14T17:33Z",
+      "date": "2026-11-29T18:00Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "535844",
+      "injury_record_id": "541478",
       "name": "Paolo Banchero",
       "team": "ORL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-10-24T16:47Z",
+      "date": "2026-11-29T17:58Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541477",
+      "name": "Kevin Porter Jr.",
+      "team": "ORL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Not Injury Related | out",
+      "date": "2026-11-29T17:57Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541476",
+      "name": "Anthony Black",
+      "team": "ORL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Back | day-to-day",
+      "date": "2026-11-29T17:55Z",
       "team_match": "feed"
     },
     {
