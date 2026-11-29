@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T16:10:52.422371+00:00",
+  "generated_at": "2026-11-29T16:55:03.777715+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 112,
+  "player_count": 113,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 112,
+  "players_with_team": 113,
   "players_without_team": 0,
   "status_counts": {
     "O": 78,
-    "T": 34
+    "T": 35
   },
   "players": [
     {
@@ -109,13 +109,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541335",
+      "injury_record_id": "-61576",
       "name": "Moritz Wagner",
       "team": "BKN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Knee | out",
-      "date": "2026-11-28T18:05Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Knee | day-to-day",
+      "date": "2026-11-29T16:07Z",
       "team_match": "feed"
     },
     {
@@ -494,6 +494,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541447",
+      "name": "Zach Edey",
+      "team": "MEM",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Ankle | out",
+      "date": "2026-11-29T16:04Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541378",
       "name": "Isaiah Stewart",
       "team": "MEM",
@@ -501,17 +512,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Hip | day-to-day",
       "date": "2026-11-28T23:18Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541375",
-      "name": "Zach Edey",
-      "team": "MEM",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Ankle | day-to-day",
-      "date": "2026-11-28T23:12Z",
       "team_match": "feed"
     },
     {
@@ -626,6 +626,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61577",
+      "name": "Rocco Zikarsky",
+      "team": "MIN",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Sprain | Ankle | day-to-day",
+      "date": "2026-11-29T16:43Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541405",
       "name": "Rudy Gobert",
       "team": "MIN",
@@ -714,6 +725,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541448",
+      "name": "OG Anunoby",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Calf | out",
+      "date": "2026-11-29T16:14Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541372",
       "name": "Andre Drummond",
       "team": "NYK",
@@ -754,17 +776,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Groin | out",
       "date": "2026-11-28T22:51Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541166",
-      "name": "OG Anunoby",
-      "team": "NYK",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Calf | out",
-      "date": "2026-11-27T18:20Z",
       "team_match": "feed"
     },
     {
