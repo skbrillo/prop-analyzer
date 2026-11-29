@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T23:21:32.946728+00:00",
+  "generated_at": "2026-11-29T00:04:32.257709+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 109,
+  "player_count": 107,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 109,
+  "players_with_team": 107,
   "players_without_team": 0,
   "status_counts": {
     "O": 90,
-    "T": 19
+    "T": 17
   },
   "players": [
     {
@@ -98,13 +98,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541160",
+      "injury_record_id": "541376",
       "name": "Mitchell Robinson",
       "team": "BOS",
       "status": "O",
       "raw_status": "Out",
       "reason": "Illness | out",
-      "date": "2026-11-27T17:31Z",
+      "date": "2026-11-28T23:13Z",
       "team_match": "feed"
     },
     {
@@ -175,13 +175,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541338",
+      "injury_record_id": "541379",
       "name": "Josh Giddey",
       "team": "CHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Ankle | day-to-day",
-      "date": "2026-11-28T18:23Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Ankle | out",
+      "date": "2026-11-28T23:21Z",
       "team_match": "feed"
     },
     {
@@ -193,28 +193,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-28T01:54Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541172",
-      "name": "Noa Essengue",
-      "team": "CHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Thumb | day-to-day",
-      "date": "2026-11-27T19:06Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541168",
-      "name": "Jalen Smith",
-      "team": "CHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-27T18:36Z",
       "team_match": "feed"
     },
     {
@@ -461,17 +439,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541345",
-      "name": "T.J. McConnell",
-      "team": "IND",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-11-28T19:07Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541299",
       "name": "Tyrese Haliburton",
       "team": "IND",
@@ -527,6 +494,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541378",
+      "name": "Isaiah Stewart",
+      "team": "MEM",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Hip | day-to-day",
+      "date": "2026-11-28T23:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541375",
       "name": "Zach Edey",
       "team": "MEM",
@@ -534,17 +512,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Ankle | day-to-day",
       "date": "2026-11-28T23:12Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61510",
-      "name": "Isaiah Stewart",
-      "team": "MEM",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Hip | day-to-day",
-      "date": "2026-11-28T16:11Z",
       "team_match": "feed"
     },
     {
@@ -1095,6 +1062,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Achilles | out",
       "date": "2026-10-21T04:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541377",
+      "name": "Keldon Johnson",
+      "team": "SAS",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Knee | day-to-day",
+      "date": "2026-11-28T23:17Z",
       "team_match": "feed"
     },
     {
