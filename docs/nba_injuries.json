@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T21:38:28.854774+00:00",
+  "generated_at": "2026-11-29T22:27:08.605107+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 104,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 104,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
-    "O": 79,
-    "T": 25
+    "O": 83,
+    "T": 18
   },
   "players": [
     {
@@ -109,13 +109,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61576",
+      "injury_record_id": "-61603",
       "name": "Moritz Wagner",
       "team": "BKN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-29T16:07Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Knee | out",
+      "date": "2026-11-29T22:12Z",
       "team_match": "feed"
     },
     {
@@ -127,17 +127,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-23T15:22Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541417",
-      "name": "Moussa Diabate",
-      "team": "CHA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-29T03:02Z",
       "team_match": "feed"
     },
     {
@@ -395,13 +384,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61573",
+      "injury_record_id": "-61605",
       "name": "Steven Adams",
       "team": "HOU",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Knee | day-to-day",
-      "date": "2026-11-29T04:49Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-11-29T22:23Z",
       "team_match": "feed"
     },
     {
@@ -670,13 +659,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541522",
+      "injury_record_id": "541534",
       "name": "Zion Williamson",
       "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Thigh | day-to-day",
-      "date": "2026-11-29T21:07Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Thigh | out",
+      "date": "2026-11-29T22:07Z",
       "team_match": "feed"
     },
     {
@@ -868,17 +857,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541476",
-      "name": "Anthony Black",
-      "team": "ORL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-11-29T17:55Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "-61572",
       "name": "Dean Wade",
       "team": "PHI",
@@ -952,6 +930,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Shoulder | out",
       "date": "2026-09-11T16:03Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61602",
+      "name": "Robert Williams III",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-11-29T22:11Z",
       "team_match": "feed"
     },
     {
@@ -1066,17 +1055,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541391",
-      "name": "Immanuel Quickley",
-      "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "day-to-day",
-      "date": "2026-11-29T00:36Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "540857",
       "name": "Kawhi Leonard",
       "team": "TOR",
@@ -1128,17 +1106,6 @@
       "raw_status": "Out",
       "reason": "Not Specified | Knee | out",
       "date": "2026-10-27T19:25Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61553",
-      "name": "Anthony Davis",
-      "team": "WAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-29T00:53Z",
       "team_match": "feed"
     },
     {
