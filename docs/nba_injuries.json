@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T01:14:41.677850+00:00",
+  "generated_at": "2026-11-29T02:20:00.978329+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 109,
+  "player_count": 111,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 109,
+  "players_with_team": 111,
   "players_without_team": 0,
   "status_counts": {
-    "O": 88,
-    "T": 21
+    "O": 91,
+    "T": 20
   },
   "players": [
     {
@@ -48,7 +48,7 @@
       "team": "ATL",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Inflammation | Hip | out",
+      "reason": "Sprain | Toe | out",
       "date": "2026-11-26T22:44Z",
       "team_match": "feed"
     },
@@ -208,13 +208,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "539637",
+      "injury_record_id": "541410",
       "name": "Nae'Qwan Tomlin",
       "team": "CLE",
       "status": "O",
       "raw_status": "Out",
       "reason": "Back | out",
-      "date": "2026-11-17T22:18Z",
+      "date": "2026-11-29T01:45Z",
       "team_match": "feed"
     },
     {
@@ -461,13 +461,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61502",
+      "injury_record_id": "541401",
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Toe | day-to-day",
-      "date": "2026-11-28T13:57Z",
+      "date": "2026-11-29T01:11Z",
       "team_match": "feed"
     },
     {
@@ -615,13 +615,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61513",
-      "name": "LaMelo Ball",
+      "injury_record_id": "541405",
+      "name": "Rudy Gobert",
       "team": "MIN",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-11-28T16:15Z",
+      "reason": "Soreness | Foot | day-to-day",
+      "date": "2026-11-29T01:19Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541402",
+      "name": "LaMelo Ball",
+      "team": "MIN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Ankle | out",
+      "date": "2026-11-29T01:13Z",
       "team_match": "feed"
     },
     {
@@ -967,13 +978,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61511",
+      "injury_record_id": "541403",
+      "name": "Ja Morant",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Not Specified | Hamstring | out",
+      "date": "2026-11-29T01:16Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541404",
+      "name": "Yang Hansen",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-11-29T01:16Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541400",
       "name": "Damian Lillard",
       "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Calf | day-to-day",
-      "date": "2026-11-28T16:13Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Calf | out",
+      "date": "2026-11-29T01:08Z",
       "team_match": "feed"
     },
     {
@@ -1000,17 +1033,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "538064",
-      "name": "Ja Morant",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Not Specified | Hamstring | out",
-      "date": "2026-11-08T02:18Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "532395",
       "name": "Shaedon Sharpe",
       "team": "POR",
@@ -1022,13 +1044,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61450",
+      "injury_record_id": "541409",
       "name": "Zach LaVine",
       "team": "SAC",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-26T05:33Z",
+      "date": "2026-11-29T01:29Z",
       "team_match": "feed"
     },
     {
