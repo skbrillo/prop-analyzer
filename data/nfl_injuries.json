@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-11-29T21:25:56+00:00",
+ "updated_at": "2026-11-29T22:21:47+00:00",
  "teams": {
-  "Miami Dolphins": "MIA",
-  "New York Jets": "NYJ",
-  "Houston Texans": "HOU",
-  "Baltimore Ravens": "BAL",
   "Los Angeles Chargers": "LAC",
   "New England Patriots": "NE",
-  "Cincinnati Bengals": "CIN",
-  "New Orleans Saints": "NO",
-  "Indianapolis Colts": "IND",
-  "New York Giants": "NYG",
-  "Minnesota Vikings": "MIN",
-  "Atlanta Falcons": "ATL",
-  "Jacksonville Jaguars": "JAX",
-  "Tennessee Titans": "TEN",
   "Arizona Cardinals": "ARI",
   "Washington Commanders": "WSH",
   "San Francisco 49ers": "SF",
   "Seattle Seahawks": "SEA",
+  "Cincinnati Bengals": "CIN",
+  "New Orleans Saints": "NO",
+  "Indianapolis Colts": "IND",
+  "New York Giants": "NYG",
+  "Miami Dolphins": "MIA",
+  "New York Jets": "NYJ",
+  "Minnesota Vikings": "MIN",
+  "Atlanta Falcons": "ATL",
+  "Jacksonville Jaguars": "JAX",
+  "Tennessee Titans": "TEN",
+  "Houston Texans": "HOU",
+  "Baltimore Ravens": "BAL",
   "Cleveland Browns": "CLE",
   "Las Vegas Raiders": "LV",
   "Los Angeles Rams": "LAR",
@@ -309,29 +309,14 @@
   ],
   "WSH": [
    {
-    "player": "Athan Kaliakmanis",
-    "player_id": "4432722",
-    "status": "Out"
+    "player": "Luke McCaffrey",
+    "player_id": "4426948",
+    "status": "Questionable"
    },
    {
-    "player": "Amik Robertson",
-    "player_id": "4239694",
-    "status": "Out"
-   },
-   {
-    "player": "Tanoa Togiai",
-    "player_id": "4605488",
-    "status": "Out"
-   },
-   {
-    "player": "Robert Henry Jr.",
-    "player_id": "5151317",
-    "status": "Out"
-   },
-   {
-    "player": "Ricky Barber",
-    "player_id": "4428343",
-    "status": "Out"
+    "player": "Treylon Burks",
+    "player_id": "4567156",
+    "status": "Questionable"
    },
    {
     "player": "Athan Kaliakmanis",
@@ -349,13 +334,28 @@
     "status": "Out"
    },
    {
-    "player": "Robert Henry Jr.",
-    "player_id": "5151317",
+    "player": "Luke McCaffrey",
+    "player_id": "4426948",
+    "status": "Questionable"
+   },
+   {
+    "player": "Treylon Burks",
+    "player_id": "4567156",
+    "status": "Questionable"
+   },
+   {
+    "player": "Athan Kaliakmanis",
+    "player_id": "4432722",
     "status": "Out"
    },
    {
-    "player": "Ricky Barber",
-    "player_id": "4428343",
+    "player": "Amik Robertson",
+    "player_id": "4239694",
+    "status": "Out"
+   },
+   {
+    "player": "Tanoa Togiai",
+    "player_id": "4605488",
     "status": "Out"
    }
   ],
@@ -413,29 +413,9 @@
   ],
   "SEA": [
    {
-    "player": "Jalen Milroe",
-    "player_id": "4432734",
-    "status": "Out"
-   },
-   {
-    "player": "Emanuel Wilson",
-    "player_id": "4887558",
-    "status": "Out"
-   },
-   {
-    "player": "Quenton Nelson",
-    "player_id": "3129308",
-    "status": "Out"
-   },
-   {
-    "player": "Jarran Reed",
-    "player_id": "3115312",
-    "status": "Out"
-   },
-   {
-    "player": "Abraham Lucas",
-    "player_id": "4245171",
-    "status": "Out"
+    "player": "Zach Charbonnet",
+    "player_id": "4426385",
+    "status": "Questionable"
    },
    {
     "player": "Jalen Milroe",
@@ -458,8 +438,28 @@
     "status": "Out"
    },
    {
-    "player": "Abraham Lucas",
-    "player_id": "4245171",
+    "player": "Zach Charbonnet",
+    "player_id": "4426385",
+    "status": "Questionable"
+   },
+   {
+    "player": "Jalen Milroe",
+    "player_id": "4432734",
+    "status": "Out"
+   },
+   {
+    "player": "Emanuel Wilson",
+    "player_id": "4887558",
+    "status": "Out"
+   },
+   {
+    "player": "Quenton Nelson",
+    "player_id": "3129308",
+    "status": "Out"
+   },
+   {
+    "player": "Jarran Reed",
+    "player_id": "3115312",
     "status": "Out"
    }
   ],
@@ -810,6 +810,11 @@
   ],
   "CIN": [
    {
+    "player": "Joe Burrow",
+    "player_id": "3915511",
+    "status": "Questionable"
+   },
+   {
     "player": "Brian Parker II",
     "player_id": "4689117",
     "status": "Out"
@@ -828,22 +833,17 @@
     "player": "Myles Hinton",
     "player_id": "4429000",
     "status": "Out"
-   },
-   {
-    "player": "Tee Higgins",
-    "player_id": "4239993",
-    "status": "Out"
    }
   ],
   "TEN": [
    {
-    "player": "Chandler Zavala",
-    "player_id": "4710661",
+    "player": "Alontae Taylor",
+    "player_id": "4369835",
     "status": "Questionable"
    },
    {
-    "player": "Alontae Taylor",
-    "player_id": "4369835",
+    "player": "Chandler Zavala",
+    "player_id": "4710661",
     "status": "Questionable"
    },
    {
@@ -984,7 +984,7 @@
    {
     "player": "Malik Washington",
     "player_id": "4569603",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "player": "Austin Jackson",
@@ -1107,6 +1107,11 @@
   ],
   "HOU": [
    {
+    "player": "Will Anderson Jr.",
+    "player_id": "4685724",
+    "status": "Questionable"
+   },
+   {
     "player": "Ed Ingram",
     "player_id": "4242227",
     "status": "Questionable"
@@ -1119,11 +1124,6 @@
    {
     "player": "Wade Woodaz",
     "player_id": "4837286",
-    "status": "Questionable"
-   },
-   {
-    "player": "Will Anderson Jr.",
-    "player_id": "4685724",
     "status": "Questionable"
    },
    {
