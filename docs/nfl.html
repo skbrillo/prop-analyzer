@@ -53,7 +53,7 @@ tbody tr:hover{background:#1d3048}
 <div class="warn">Prices come from scheduled snapshots (Tue / Thu / Sat / Sun mornings and shortly before each kickoff), not live odds. Confirm the price at the book before betting.</div>
 
 <div class="head"><h2>NFL Receiver Model — Paper Trading (WR &amp; TE)</h2><span id="model-status" class="muted">Loading model...</span></div>
-<div class="tablewrap"><table><thead><tr><th>Overs vs Unders</th><th>Picks</th><th>W-L</th><th>Win rate</th><th>Units</th><th>Beat the close</th><th>Avg CLV</th><th>Pending</th></tr></thead><tbody id="compare"></tbody></table></div>
+<div class="tablewrap"><table><thead><tr><th>Splits</th><th>Picks</th><th>W-L</th><th>Win rate</th><th>Units</th><th>Beat the close</th><th>Avg CLV</th><th>Pending</th></tr></thead><tbody id="compare"></tbody></table></div>
 <div class="controls"><select id="model-ver" aria-label="Model version"></select></div>
 <div class="cards" id="record"></div>
 <div class="tablewrap"><table><thead id="picks-head"><tr><th data-key="commence_time">Kickoff</th><th data-key="wx_wind" title="Kickoff forecast at the stadium: temperature and strongest wind. ⚠ = wind 15+ mph (or gusts 25+), rain/snow likely, or 25°F or colder. Sorts by wind.">Weather</th><th data-key="game_total" title="Game total (DraftKings) and its rank among this week's games, 1 = highest. Hover for both teams' offense / defense ranks and over-under records.">Total</th><th data-key="player">Player</th><th data-key="market_label">Market</th><th data-key="side">Side</th><th data-key="book" title="Book with the best price when the pick locked">Book</th><th data-key="line">Line</th><th data-key="odds">Odds</th><th data-key="dk_odds" title="DraftKings' line and price for the same pick">DK</th><th data-key="hits_l5" title="Times he went OVER this line in his last 5 games (these count double in the model)">Over L5</th><th data-key="hits_l10" title="Times he went OVER this line in his last 10 games">Over L10</th><th data-key="tgt_l5" title="Receiving props: average targets in his last 5 games, his share of the team's targets, and ↑ / ↓ when that is 1+ target above / below his last-10 average. Hover for the game-by-game list.">Tgt L5</th><th data-key="def_delta" title="How players in his role (QB / RB / receiver) do against this defense this season vs their own normal, shrunk for small samples. Rank: 1 = toughest defense, 32 = easiest.">Vs D</th><th data-key="fp_proj" title="FantasyPros weekly projection. In brackets: the projection after correcting FantasyPros' usual gap to the books' lines (their yardage projections run about 20% above the lines). Counts as 5 games in the model.">FP Proj</th><th data-key="matchup_scale" title="Coverage / blitz matchup from Rotobot and Sharp Football: how his production per play vs man, zone and the blitz fits how often this defense plays man and blitzes. Held to ±8%. Only the top-50 WRs in the Rotobot export have splits; — = no data.">Cov / Blitz</th><th data-key="model_prob">Model %</th><th data-key="edge">Edge</th><th data-key="close_odds">Close</th><th data-key="price_clv">CLV</th><th data-key="actual">Actual</th><th data-key="result">Result</th></tr></thead><tbody id="picks"></tbody></table></div>
@@ -278,7 +278,8 @@ function renderCompare(){
   ["Receptions Over",all.filter(p=>p.side==="Over"&&p.market==="receptions")],["Receptions Under",all.filter(p=>p.side==="Under"&&p.market==="receptions")],
   ["Rec Yds Over",all.filter(p=>p.side==="Over"&&p.market==="rec_yds")],["Rec Yds Under",all.filter(p=>p.side==="Under"&&p.market==="rec_yds")],
   ["WR Overs",all.filter(p=>p.side==="Over"&&p.pos==="WR")],["WR Unders",all.filter(p=>p.side==="Under"&&p.pos==="WR")],
-  ["TE Overs",all.filter(p=>p.side==="Over"&&p.pos==="TE")],["TE Unders",all.filter(p=>p.side==="Under"&&p.pos==="TE")]];
+  ["TE Overs",all.filter(p=>p.side==="Over"&&p.pos==="TE")],["TE Unders",all.filter(p=>p.side==="Under"&&p.pos==="TE")],
+  ["Edge 15+",all.filter(p=>p.edge>=0.15),true],["Edge 10–15",all.filter(p=>p.edge>=0.10&&p.edge<0.15),true],["Edge 5–10",all.filter(p=>p.edge<0.10),true]];
  const tone=v=>v==null||v===0?"":v>0?"green":"red";
  for(const [label,list,main] of rows){const x=stats(list),tr=body.insertRow();
   const c=(t,cls)=>{const td=tr.insertCell();td.textContent=t;if(cls)td.className=cls;return td;};
@@ -287,7 +288,7 @@ function renderCompare(){
   c(x.w+x.l?(x.u>0?"+":"")+x.u+"u":"--",tone(x.w+x.l?x.u:null));
   c(x.beat==null?"--":x.beat+"% ("+x.cn+")",x.beat==null?"":x.beat>=50?"green":"red");
   c(x.clv==null?"--":(x.clv>0?"+":"")+x.clv+"%",tone(x.clv));c(x.pe,x.pe?"yellow":"");
-  if(label==="Unders"||label==="Rec Yds Under")tr.style.borderBottom="2px solid #41516b";}
+  if(label==="Unders"||label==="Rec Yds Under"||label==="TE Unders")tr.style.borderBottom="2px solid #41516b";}
 }
 function renderModel(){
  const recs=(model.records||{})[ver]||{record:model.record,record_top:model.record_top};
