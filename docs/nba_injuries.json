@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:06:36.357304+00:00",
+  "generated_at": "2026-11-29T05:11:28.305297+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -37,8 +37,8 @@
   "players_with_team": 112,
   "players_without_team": 0,
   "status_counts": {
-    "O": 91,
-    "T": 21
+    "O": 79,
+    "T": 33
   },
   "players": [
     {
@@ -175,13 +175,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541379",
+      "injury_record_id": "-61563",
       "name": "Josh Giddey",
       "team": "CHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Ankle | out",
-      "date": "2026-11-28T23:21Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Ankle | day-to-day",
+      "date": "2026-11-29T04:45Z",
       "team_match": "feed"
     },
     {
@@ -406,13 +406,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "541328",
+      "injury_record_id": "-61573",
       "name": "Steven Adams",
       "team": "HOU",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Knee | out",
-      "date": "2026-11-28T17:41Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-11-29T04:49Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61562",
+      "name": "Quenton Jackson",
+      "team": "IND",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Personal | day-to-day",
+      "date": "2026-11-29T04:44Z",
       "team_match": "feed"
     },
     {
@@ -424,17 +435,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-11-28T22:22Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541346",
-      "name": "Quenton Jackson",
-      "team": "IND",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Personal | out",
-      "date": "2026-11-28T19:12Z",
       "team_match": "feed"
     },
     {
@@ -571,6 +571,50 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61567",
+      "name": "Kyle Kuzma",
+      "team": "MIL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Foot | day-to-day",
+      "date": "2026-11-29T04:46Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61566",
+      "name": "Jaime Jaquez Jr.",
+      "team": "MIL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Ankle | day-to-day",
+      "date": "2026-11-29T04:46Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61565",
+      "name": "Kasparas Jakucionis",
+      "team": "MIL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Ankle | day-to-day",
+      "date": "2026-11-29T04:46Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61564",
+      "name": "Tyler Herro",
+      "team": "MIL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Foot | day-to-day",
+      "date": "2026-11-29T04:46Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541421",
       "name": "Myles Turner",
       "team": "MIL",
@@ -578,50 +622,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Leg | day-to-day",
       "date": "2026-11-29T03:41Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541357",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Ankle | out",
-      "date": "2026-11-28T19:45Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541355",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Ankle | out",
-      "date": "2026-11-28T19:42Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541353",
-      "name": "Tyler Herro",
-      "team": "MIL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Foot | out",
-      "date": "2026-11-28T19:37Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541352",
-      "name": "Kyle Kuzma",
-      "team": "MIL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Foot | out",
-      "date": "2026-11-28T19:36Z",
       "team_match": "feed"
     },
     {
@@ -912,57 +912,57 @@
     },
     {
       "id": "",
-      "injury_record_id": "541350",
+      "injury_record_id": "-61572",
       "name": "Dean Wade",
       "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-11-28T19:23Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-11-29T04:47Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541347",
-      "name": "Dominick Barlow",
-      "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Back | out",
-      "date": "2026-11-28T19:17Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541326",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-28T17:33Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541264",
+      "injury_record_id": "-61571",
       "name": "LeBron James",
       "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Back | out",
-      "date": "2026-11-28T05:46Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Back | day-to-day",
+      "date": "2026-11-29T04:47Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541185",
+      "injury_record_id": "-61570",
+      "name": "Joel Embiid",
+      "team": "PHI",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Plantar Fasciitis | Foot | day-to-day",
+      "date": "2026-11-29T04:47Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61569",
       "name": "Jaylen Brown",
       "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-11-27T23:15Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-11-29T04:47Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61568",
+      "name": "Dominick Barlow",
+      "team": "PHI",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Back | day-to-day",
+      "date": "2026-11-29T04:47Z",
       "team_match": "feed"
     },
     {
