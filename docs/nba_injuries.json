@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T02:20:00.978329+00:00",
+  "generated_at": "2026-11-29T03:14:21.600470+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 111,
+  "player_count": 112,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,22 +34,22 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 111,
+  "players_with_team": 112,
   "players_without_team": 0,
   "status_counts": {
     "O": 91,
-    "T": 20
+    "T": 21
   },
   "players": [
     {
       "id": "",
-      "injury_record_id": "541118",
+      "injury_record_id": "541412",
       "name": "Jock Landale",
       "team": "ATL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Toe | out",
-      "date": "2026-11-26T22:44Z",
+      "date": "2026-11-29T02:13Z",
       "team_match": "feed"
     },
     {
@@ -571,6 +571,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541414",
+      "name": "Myles Turner",
+      "team": "MIL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Leg | day-to-day",
+      "date": "2026-11-29T02:39Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541357",
       "name": "Kasparas Jakucionis",
       "team": "MIL",
@@ -670,13 +681,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541204",
+      "injury_record_id": "541416",
       "name": "Bennedict Mathurin",
       "team": "NOP",
       "status": "O",
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-28T01:22Z",
+      "date": "2026-11-29T02:50Z",
       "team_match": "feed"
     },
     {
