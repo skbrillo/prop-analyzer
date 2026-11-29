@@ -40,7 +40,7 @@ DK = "draftkings"
 # the average of every non-DraftKings book that has the same line.
 SHARP_BOOKS = ("pinnacle", "circa", "bookmaker", "betonline")
 
-CLOSE_MAX_MIN = 60   # a "close" must be captured within this many minutes of tip
+CLOSE_MAX_MIN = 90   # a "close" must be captured within this many minutes of tip
 OPEN_MIN_MIN = 120   # an "open" for the movement study is at least this early
 GAP_MIN = 0.03       # 3 percentage points of no-vig disagreement counts as a signal
 

@@ -64,10 +64,14 @@ MARKET_MAP = {
     "player_anytime_td": "anytime_td",
 }
 
-# Closing capture: a game is due when it kicks off within this window.
-CLOSE_WINDOW_MIN = 30
+# Closing capture. GitHub often runs the 10-minute schedule late or skips it,
+# so a game is first captured anywhere in the last 75 minutes before kickoff,
+# then captured again inside the last 30 minutes (if 20+ minutes have passed).
+CLOSE_WINDOW_MIN = 75
+FINAL_WINDOW_MIN = 30
+RECAPTURE_GAP_MIN = 20
 MIN_LEAD_MIN = 1
-MAX_CLOSING_REQUESTS_PER_DAY = 4   # Sunday: early, two late windows, night
+MAX_CLOSING_REQUESTS_PER_DAY = 10  # Sunday: early, two late windows, night (x2)
 
 MAX_CREDITS_PER_SNAPSHOT = 9       # one page normally (3 credits)
 CREDIT_RESERVE = 150               # never let NFL take the account below this
@@ -298,16 +302,23 @@ def run(mode):
 
     today = datetime.now(CENTRAL).date().isoformat()
     day = state.setdefault(today, {"closing_requests": 0, "closed_events": []})
+    closed_at = day.setdefault("closed_at", {})
     due_ids = None
     if mode == "closing":
         due = []
         for event in events:
             minutes = (uo.parse_time(event["commence_time"]) - now).total_seconds() / 60
             eid = uo.event_details(event)["event_id"]
-            if MIN_LEAD_MIN < minutes <= CLOSE_WINDOW_MIN and eid not in day["closed_events"]:
+            last = uo.parse_time(closed_at[eid]) if closed_at.get(eid) else None
+            if not (MIN_LEAD_MIN < minutes <= CLOSE_WINDOW_MIN):
+                continue
+            if last is None and eid not in day["closed_events"]:
+                due.append((minutes, event))
+            elif minutes <= FINAL_WINDOW_MIN and last and (now - last).total_seconds() / 60 >= RECAPTURE_GAP_MIN \
+                    and (uo.parse_time(event["commence_time"]) - last).total_seconds() / 60 > FINAL_WINDOW_MIN:
                 due.append((minutes, event))
         if not due:
-            print(f"No NFL game kicks off within {CLOSE_WINDOW_MIN} minutes. Nothing spent.")
+            print(f"No NFL game due for a closing capture (window {CLOSE_WINDOW_MIN} min). Nothing spent.")
             return 0
         if day["closing_requests"] >= MAX_CLOSING_REQUESTS_PER_DAY:
             print("Daily NFL closing cap reached. Nothing spent.")
@@ -343,6 +354,8 @@ def run(mode):
         day["closing_requests"] += 1
         captured = {r["event_id"] for r in rows if r["book"] == "draftkings" and r["event_id"] in due_ids}
         day["closed_events"] = sorted(set(day["closed_events"]) | captured)
+        for eid in captured:
+            closed_at[eid] = now.isoformat()
     save_state(state)
     return 0
 
