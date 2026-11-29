@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:08:27.381548+00:00",
+  "generated_at": "2026-11-29T01:28:35.297594+00:00",
   "source": "RotoWire",
   "games": {
     "401909326": {
@@ -1350,8 +1350,8 @@
       "tipoff": "2026-11-28T22:00:00+00:00",
       "home": "WAS",
       "away": "ORL",
-      "checked_at": "2026-11-29T00:08:27.381548+00:00",
-      "minutes_before_tipoff": -128.5,
+      "checked_at": "2026-11-29T01:28:35.297594+00:00",
+      "minutes_before_tipoff": -208.6,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1413,11 +1413,6 @@
           "status": "out"
         },
         {
-          "name": "Anthony Davis",
-          "team": "WAS",
-          "status": "out"
-        },
-        {
           "name": "Tristan Vukcevic",
           "team": "WAS",
           "status": "out"
@@ -1435,11 +1430,6 @@
           "status": "out"
         },
         {
-          "name": "Anthony Black",
-          "team": "ORL",
-          "status": "out"
-        },
-        {
           "name": "Jonathan Isaac",
           "team": "ORL",
           "status": "out"
@@ -1453,11 +1443,6 @@
           "name": "Noah Penda",
           "team": "ORL",
           "status": "out"
-        },
-        {
-          "name": "Kevin Porter",
-          "team": "ORL",
-          "status": "out"
         }
       ],
       "out_players": [
@@ -1468,11 +1453,6 @@
         },
         {
           "name": "Justin Champagnie",
-          "team": "WAS",
-          "status": "out"
-        },
-        {
-          "name": "Anthony Davis",
           "team": "WAS",
           "status": "out"
         },
@@ -1492,11 +1472,6 @@
           "status": "out"
         },
         {
-          "name": "Anthony Black",
-          "team": "ORL",
-          "status": "out"
-        },
-        {
           "name": "Jonathan Isaac",
           "team": "ORL",
           "status": "out"
@@ -1510,11 +1485,6 @@
           "name": "Noah Penda",
           "team": "ORL",
           "status": "out"
-        },
-        {
-          "name": "Kevin Porter",
-          "team": "ORL",
-          "status": "out"
         }
       ],
       "source": "RotoWire"
@@ -1525,8 +1495,8 @@
       "tipoff": "2026-11-28T23:00:00+00:00",
       "home": "CHA",
       "away": "BKN",
-      "checked_at": "2026-11-29T00:08:27.381548+00:00",
-      "minutes_before_tipoff": -68.5,
+      "checked_at": "2026-11-29T01:28:35.297594+00:00",
+      "minutes_before_tipoff": -148.6,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1630,14 +1600,12 @@
       "tipoff": "2026-11-29T01:00:00+00:00",
       "home": "CHI",
       "away": "IND",
-      "checked_at": "2026-11-29T00:08:27.381548+00:00",
-      "minutes_before_tipoff": 51.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-11-29T01:28:35.297594+00:00",
+      "minutes_before_tipoff": -28.6,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Tre Jones",
           "team": "CHI"
@@ -1659,7 +1627,7 @@
           "team": "CHI"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Andrew Nembhard",
           "team": "IND"
@@ -1681,6 +1649,8 @@
           "team": "IND"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Josh Giddey",
@@ -1765,16 +1735,18 @@
       "tipoff": "2026-11-29T01:00:00+00:00",
       "home": "MIL",
       "away": "OKC",
-      "checked_at": "2026-11-29T00:08:27.381548+00:00",
-      "minutes_before_tipoff": 51.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-11-29T01:28:35.297594+00:00",
+      "minutes_before_tipoff": -28.6,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Ryan Rollins",
+          "team": "MIL"
+        },
+        {
+          "name": "Gary Trent",
           "team": "MIL"
         },
         {
@@ -1786,15 +1758,11 @@
           "team": "MIL"
         },
         {
-          "name": "Kel'el Ware",
-          "team": "MIL"
-        },
-        {
           "name": "Myles Turner",
           "team": "MIL"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Shai Gilgeous-Alexander",
           "team": "OKC"
@@ -1816,6 +1784,8 @@
           "team": "OKC"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Tyler Herro",
@@ -1940,14 +1910,12 @@
       "tipoff": "2026-11-29T01:30:00+00:00",
       "home": "HOU",
       "away": "PHI",
-      "checked_at": "2026-11-29T00:08:27.381548+00:00",
-      "minutes_before_tipoff": 81.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-11-29T01:28:35.297594+00:00",
+      "minutes_before_tipoff": 1.4,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Fred VanVleet",
           "team": "HOU"
@@ -1969,7 +1937,7 @@
           "team": "HOU"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Tyrese Maxey",
           "team": "PHI"
@@ -1991,6 +1959,8 @@
           "team": "PHI"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Steven Adams",
