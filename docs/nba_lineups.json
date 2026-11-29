@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:50:47.467555+00:00",
+  "generated_at": "2026-11-29T22:37:38.163441+00:00",
   "source": "RotoWire",
   "games": {
     "401910046": {
@@ -549,8 +549,8 @@
       "tipoff": "2026-11-29T20:30:00+00:00",
       "home": "CLE",
       "away": "MIA",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": -80.8,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": -127.6,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -633,8 +633,8 @@
       "tipoff": "2026-11-29T21:00:00+00:00",
       "home": "MEM",
       "away": "LAL",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": -50.8,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": -97.6,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -747,8 +747,8 @@
       "tipoff": "2026-11-29T21:00:00+00:00",
       "home": "SAS",
       "away": "BOS",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": -50.8,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": -97.6,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -842,8 +842,8 @@
       "tipoff": "2026-11-29T22:00:00+00:00",
       "home": "UTA",
       "away": "PHX",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 9.2,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": -37.6,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -947,16 +947,18 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "DET",
       "away": "ORL",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 69.2,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": 22.4,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Daniss Jenkins",
+          "team": "DET"
+        },
+        {
+          "name": "Javonte Green",
           "team": "DET"
         },
         {
@@ -968,21 +970,13 @@
           "team": "DET"
         },
         {
-          "name": "Javonte Green",
-          "team": "DET"
-        },
-        {
           "name": "John Collins",
           "team": "DET"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Jalen Suggs",
-          "team": "ORL"
-        },
-        {
-          "name": "Anthony Black",
           "team": "ORL"
         },
         {
@@ -996,8 +990,14 @@
         {
           "name": "Wendell Carter",
           "team": "ORL"
+        },
+        {
+          "name": "Goga Bitadze",
+          "team": "ORL"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Cade Cunningham",
@@ -1112,8 +1112,8 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "NYK",
       "away": "ATL",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 69.2,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": 22.4,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1237,14 +1237,12 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "TOR",
       "away": "DEN",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 69.2,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": 22.4,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Immanuel Quickley",
           "team": "TOR"
@@ -1266,7 +1264,7 @@
           "team": "TOR"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Jamal Murray",
           "team": "DEN"
@@ -1288,6 +1286,8 @@
           "team": "DEN"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "RJ Barrett",
@@ -1321,16 +1321,14 @@
       "tipoff": "2026-11-29T23:00:00+00:00",
       "home": "POR",
       "away": "NOP",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 69.2,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": 22.4,
       "status": "unverified",
-      "home_status": "unverified",
+      "home_status": "confirmed",
       "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "home_starters": [
         {
-          "name": "Jrue Holiday",
+          "name": "Ja Morant",
           "team": "POR"
         },
         {
@@ -1350,6 +1348,8 @@
           "team": "POR"
         }
       ],
+      "away_starters": [],
+      "home_projected": [],
       "away_projected": [
         {
           "name": "Jeremiah Fears",
@@ -1364,7 +1364,7 @@
           "team": "NOP"
         },
         {
-          "name": "Zion Williamson",
+          "name": "Derik Queen",
           "team": "NOP"
         },
         {
@@ -1394,6 +1394,11 @@
           "status": "out"
         },
         {
+          "name": "Robert Williams",
+          "team": "POR",
+          "status": "out"
+        },
+        {
           "name": "Chris Youngblood",
           "team": "POR",
           "status": "out"
@@ -1407,6 +1412,11 @@
         },
         {
           "name": "Dejounte Murray",
+          "team": "NOP",
+          "status": "out"
+        },
+        {
+          "name": "Zion Williamson",
           "team": "NOP",
           "status": "out"
         }
@@ -1433,6 +1443,11 @@
           "status": "out"
         },
         {
+          "name": "Robert Williams",
+          "team": "POR",
+          "status": "out"
+        },
+        {
           "name": "Chris Youngblood",
           "team": "POR",
           "status": "out"
@@ -1446,6 +1461,11 @@
           "name": "Dejounte Murray",
           "team": "NOP",
           "status": "out"
+        },
+        {
+          "name": "Zion Williamson",
+          "team": "NOP",
+          "status": "out"
         }
       ],
       "source": "RotoWire"
@@ -1456,8 +1476,8 @@
       "tipoff": "2026-11-30T01:30:00+00:00",
       "home": "GSW",
       "away": "LAC",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 219.2,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": 172.4,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1591,8 +1611,8 @@
       "tipoff": "2026-11-30T02:00:00+00:00",
       "home": "SAC",
       "away": "MIN",
-      "checked_at": "2026-11-29T21:50:47.467555+00:00",
-      "minutes_before_tipoff": 249.2,
+      "checked_at": "2026-11-29T22:37:38.163441+00:00",
+      "minutes_before_tipoff": 202.4,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
