@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T19:24:14.488397+00:00",
+  "generated_at": "2026-11-29T20:14:21.012760+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 112,
+  "player_count": 110,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 112,
+  "players_with_team": 110,
   "players_without_team": 0,
   "status_counts": {
-    "O": 79,
-    "T": 33
+    "O": 80,
+    "T": 30
   },
   "players": [
     {
@@ -98,13 +98,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541376",
+      "injury_record_id": "541505",
       "name": "Mitchell Robinson",
       "team": "BOS",
       "status": "O",
       "raw_status": "Out",
       "reason": "Illness | out",
-      "date": "2026-11-28T23:13Z",
+      "date": "2026-11-29T19:37Z",
       "team_match": "feed"
     },
     {
@@ -490,17 +490,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Ankle | out",
       "date": "2026-11-29T16:04Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541378",
-      "name": "Isaiah Stewart",
-      "team": "MEM",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Hip | day-to-day",
-      "date": "2026-11-28T23:18Z",
       "team_match": "feed"
     },
     {
@@ -989,6 +978,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541501",
+      "name": "Chris Youngblood",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Heel | out",
+      "date": "2026-11-29T19:20Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541403",
       "name": "Ja Morant",
       "team": "POR",
@@ -1022,17 +1022,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541133",
-      "name": "Chris Youngblood",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Bruise | Heel | out",
-      "date": "2026-11-27T00:56Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "538628",
       "name": "Vit Krejci",
       "team": "POR",
@@ -1055,13 +1044,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541409",
+      "injury_record_id": "541507",
       "name": "Zach LaVine",
       "team": "SAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-29T01:29Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Knee | out",
+      "date": "2026-11-29T19:50Z",
       "team_match": "feed"
     },
     {
@@ -1088,24 +1077,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541377",
-      "name": "Keldon Johnson",
-      "team": "SAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-28T23:17Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "539444",
+      "injury_record_id": "541502",
       "name": "Tobias Harris",
       "team": "SAS",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Calf | out",
-      "date": "2026-11-16T19:26Z",
+      "date": "2026-11-29T19:26Z",
       "team_match": "feed"
     },
     {
