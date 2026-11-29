@@ -1,14 +1,21 @@
 name: NFL Prop Lines
 
 # Board pulls: Tue / Thu / Sat 10 AM and Sun 9 AM Central (3 credits each).
-# Closing check: every 10 minutes 10 AM - 11 PM Central. Free unless a game
-# kicks off within 30 minutes (max 4 paid pulls per day).
+# Closing check: every 10 minutes 10 AM - 11 PM Central, plus fixed backup
+# times before the usual kickoffs (GitHub often delays or skips 10-minute runs).
+# Free unless a game kicks off within 75 minutes (max 10 paid pulls per day).
 
 on:
   schedule:
     - cron: "0 16 * * 2,4,6"
     - cron: "0 15 * * 0"
     - cron: "*/10 16-23,0-4 * * *"
+    - cron: "17 17 * * 0"     # Sun 11:17 AM CT  (noon games)
+    - cron: "41 17 * * 0"     # Sun 11:41 AM CT
+    - cron: "23 20 * * 0"     # Sun 2:23 PM CT   (3:05 / 3:25 games)
+    - cron: "47 20 * * 0"     # Sun 2:47 PM CT
+    - cron: "13 0 * * 1,2,5"  # Sun / Mon / Thu 6:13 PM CT (night games)
+    - cron: "53 0 * * 1,2,5"  # Sun / Mon / Thu 6:53 PM CT
   workflow_dispatch:
     inputs:
       mode:
@@ -46,10 +53,10 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "*/10 16-23,0-4 * * *" ]; then
-            echo "mode=closing" >> "$GITHUB_OUTPUT"
-          else
+          elif [ "${{ github.event.schedule }}" = "0 16 * * 2,4,6" ] || [ "${{ github.event.schedule }}" = "0 15 * * 0" ]; then
             echo "mode=board" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=closing" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Capture NFL props
