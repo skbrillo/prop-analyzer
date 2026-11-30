@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T21:13:08.871433+00:00",
+  "generated_at": "2026-11-30T22:07:25.701173+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 110,
+  "player_count": 112,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 110,
+  "players_with_team": 112,
   "players_without_team": 0,
   "status_counts": {
-    "O": 77,
-    "T": 32,
+    "O": 81,
+    "T": 30,
     "U": 1
   },
   "players": [
@@ -485,6 +485,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61659",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-11-30T22:03Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61562",
       "name": "Quenton Jackson",
       "team": "IND",
@@ -771,24 +782,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61623",
+      "injury_record_id": "541742",
+      "name": "Andre Drummond",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Not Specified | Concussion | out",
+      "date": "2026-11-30T21:51Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541741",
       "name": "Josh Hart",
       "team": "NYK",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Calf | day-to-day",
-      "date": "2026-11-30T13:19Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61622",
-      "name": "Andre Drummond",
-      "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Not Specified | Concussion | day-to-day",
-      "date": "2026-11-30T13:19Z",
+      "date": "2026-11-30T21:49Z",
       "team_match": "feed"
     },
     {
@@ -921,17 +932,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-29T18:00Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541670",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Plantar Fasciitis | Foot | day-to-day",
-      "date": "2026-11-30T17:54Z",
       "team_match": "feed"
     },
     {
@@ -1079,13 +1079,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61630",
+      "injury_record_id": "541735",
+      "name": "Maxime Raynaud",
+      "team": "SAC",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Dislocated | Knee | out",
+      "date": "2026-11-30T21:10Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541734",
       "name": "Zach LaVine",
       "team": "SAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-30T13:23Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Knee | out",
+      "date": "2026-11-30T21:04Z",
       "team_match": "feed"
     },
     {
@@ -1152,6 +1163,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-10-05T21:43Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541738",
+      "name": "Allen Graves",
+      "team": "TOR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hip | day-to-day",
+      "date": "2026-11-30T21:25Z",
       "team_match": "feed"
     },
     {
