@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-29T22:47:38.240535+00:00",
+  "generated_at_utc": "2026-11-30T09:26:36.086393+00:00",
   "regular_season_only": true,
-  "games_validated": 286,
-  "accepted_rows": 6353,
-  "explicit_dnp_rows": 1191,
+  "games_validated": 296,
+  "accepted_rows": 6560,
+  "explicit_dnp_rows": 1239,
   "rejection_counts": {
     "non_regular_season_game": 67,
-    "invalid_stats_or_minutes": 22
+    "invalid_stats_or_minutes": 23
   },
   "fetch_failures": [],
   "game_coverage": [
@@ -2869,6 +2869,106 @@
       ],
       "player_logs": 25,
       "explicit_dnps": 2
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910054",
+      "teams": [
+        "CLE",
+        "MIA"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 7
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910051",
+      "teams": [
+        "MEM",
+        "LAL"
+      ],
+      "player_logs": 21,
+      "explicit_dnps": 5
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910052",
+      "teams": [
+        "SA",
+        "BOS"
+      ],
+      "player_logs": 24,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910053",
+      "teams": [
+        "UTAH",
+        "PHX"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 6
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910055",
+      "teams": [
+        "DET",
+        "ORL"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 5
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910056",
+      "teams": [
+        "NY",
+        "ATL"
+      ],
+      "player_logs": 23,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910057",
+      "teams": [
+        "TOR",
+        "DEN"
+      ],
+      "player_logs": 21,
+      "explicit_dnps": 6
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910058",
+      "teams": [
+        "POR",
+        "NO"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 4
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910059",
+      "teams": [
+        "GS",
+        "LAC"
+      ],
+      "player_logs": 21,
+      "explicit_dnps": 5
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "401910060",
+      "teams": [
+        "SAC",
+        "MIN"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 6
     }
   ],
   "status": "accepted"
