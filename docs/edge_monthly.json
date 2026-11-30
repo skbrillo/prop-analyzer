@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:26:37.974580+00:00",
+  "generated_at": "2026-11-30T10:08:39.752235+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -3704,7 +3704,109 @@
       ]
     }
   },
-  "preview_months": {},
+  "preview_months": {
+    "2026-11": {
+      "summary": {
+        "picks": 4,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "dnp": 0,
+        "invalid": 0,
+        "pending": 4,
+        "settled": 0,
+        "win_rate": null,
+        "roi": null,
+        "profit_units": 0
+      },
+      "days": [
+        {
+          "date": "2026-11-30",
+          "picks": 4,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 4,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        }
+      ],
+      "picks": [
+        {
+          "date": "2026-11-30",
+          "rank": 1,
+          "player": "Anthony Davis",
+          "team": "Washington Wizards",
+          "opponent": "Charlotte Hornets",
+          "market": "Points",
+          "side": "Over",
+          "line": 22.5,
+          "odds": -108,
+          "edge_score": 64.5,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-11-30T10:08:39.465265+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-11-30",
+          "rank": 2,
+          "player": "Julius Randle",
+          "team": "Brooklyn Nets",
+          "opponent": "Oklahoma City Thunder",
+          "market": "Points",
+          "side": "Over",
+          "line": 20.5,
+          "odds": -119,
+          "edge_score": 64.4,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-11-30T10:08:39.465265+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-11-30",
+          "rank": 3,
+          "player": "Herbert Jones",
+          "team": "New Orleans Pelicans",
+          "opponent": "Sacramento Kings",
+          "market": "Points",
+          "side": "Under",
+          "line": 8.5,
+          "odds": -101,
+          "edge_score": 54.8,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-11-30T10:08:39.465265+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-11-30",
+          "rank": 4,
+          "player": "Domantas Sabonis",
+          "team": "Sacramento Kings",
+          "opponent": "New Orleans Pelicans",
+          "market": "Rebounds",
+          "side": "Over",
+          "line": 12.5,
+          "odds": -112,
+          "edge_score": 47.8,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-11-30T10:08:39.465265+00:00",
+          "official": false
+        }
+      ]
+    }
+  },
   "archive_audit": [
     {
       "date": "2026-11-11",
