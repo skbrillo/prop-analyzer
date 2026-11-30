@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T16:27:13.277436+00:00",
+  "generated_at": "2026-11-30T17:28:34.589002+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 98,
+  "player_count": 97,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 98,
+  "players_with_team": 97,
   "players_without_team": 0,
   "status_counts": {
-    "O": 72,
+    "O": 71,
     "T": 25,
     "U": 1
   },
@@ -287,6 +287,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541653",
+      "name": "Duncan Robinson",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Quadriceps | out",
+      "date": "2026-11-30T17:09Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541623",
       "name": "Jalen Duren",
       "team": "DET",
@@ -294,17 +305,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-30T15:56Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541481",
-      "name": "Duncan Robinson",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Quadriceps | out",
-      "date": "2026-11-29T18:02Z",
       "team_match": "feed"
     },
     {
@@ -1086,17 +1086,6 @@
       "raw_status": "Out",
       "reason": "Pinched Nerve | Hip | out",
       "date": "2026-11-23T22:10Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "537207",
-      "name": "Reece Beekman",
-      "team": "WAS",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Shoulder | out",
-      "date": "2026-11-02T18:22Z",
       "team_match": "feed"
     },
     {
