@@ -1,0 +1,62 @@
+name: NFL Backfill Closing Lines
+
+# Manual, one-off: fills in closing lines for a game day whose closing capture
+# was missed, from ParlayAPI's historical closing odds (about 20 credits).
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Game date, Eastern (YYYY-MM-DD)"
+        required: true
+        default: "2026-11-29"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nfl-prop-lines
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Chicago
+      PARLAY_API_KEY: ${{ secrets.PARLAY_API_KEY }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pull historical closing lines
+        run: python nfl_backfill_close.py --date "${{ github.event.inputs.date }}"
+
+      - name: Re-run the model (attaches Close / CLV)
+        continue-on-error: true
+        run: |
+          python build_nfl_board.py
+          python nfl_model.py
+
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for path in data/nfl_snapshots data/nfl_backfill docs/nfl_board.json docs/nfl_model.json docs/nfl_paper_picks.json; do
+            if [ -e "$path" ]; then git add "$path"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+            exit 0
+          fi
+          git commit -m "Backfill NFL closing lines for ${{ github.event.inputs.date }}"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not push after 3 attempts"
+          exit 1
