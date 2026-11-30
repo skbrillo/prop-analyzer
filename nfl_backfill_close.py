@@ -89,7 +89,8 @@ def to_rows(recs, events, closed, market_key):
         market = MARKET_MAP.get(str(p.get("market_key") or market_key))
         book = uo.norm(p.get("bookmaker") or p.get("book") or "")
         line = uo.number(p.get("line", p.get("point")))
-        over, under = uo.valid_american_odds(p.get("over_price")), uo.valid_american_odds(p.get("under_price"))
+        over = uo.valid_american_odds(p.get("over_price", p.get("over_odds")))
+        under = uo.valid_american_odds(p.get("under_price", p.get("under_odds")))
         if not market or book not in BOOKS or line is None or over is None or under is None or not p.get("player"):
             why["incomplete / other book"] += 1
             continue
@@ -130,12 +131,16 @@ def main():
     for mk in MARKETS:
         params = {"date": a.date, "markets": mk, "bookmakers": ",".join(BOOKS), "regions": "us",
                   "oddsFormat": "american"}
-        try:
-            data, usage = uo.request_json(f"/historical/sports/{SPORT}/closing-odds", params, key)
-        except Exception as e:
-            print(f"ERROR {mk}: {e}")
-            continue
-        (OUT / f"{a.date}_{mk}.json").write_text(json.dumps(data, indent=1)[:5_000_000], encoding="utf-8")
+        saved = OUT / f"{a.date}_{mk}.json"
+        if saved.exists():   # already downloaded: reuse it, no credits
+            data, usage = json.loads(saved.read_text(encoding="utf-8")), {"last": 0, "remaining": None}
+        else:
+            try:
+                data, usage = uo.request_json(f"/historical/sports/{SPORT}/closing-odds", params, key)
+            except Exception as e:
+                print(f"ERROR {mk}: {e}")
+                continue
+            saved.write_text(json.dumps(data, indent=1)[:5_000_000], encoding="utf-8")
         recs = list(records(data))
         rows, why = to_rows(recs, events, closed, mk)
         print(f"{mk}: credits {usage.get('last')} | remaining {usage.get('remaining')} | records {len(recs)} "

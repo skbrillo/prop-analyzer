@@ -563,6 +563,13 @@ def main():
             print(f'Re-picking (model updated): {p["player"]} {p["market"]} {p["side"]} {p["line"]}')
     lg_man, lg_blitz = league_rates() if use_outside else (None, None)
     fp_cal = fp_calibration(board) if use_outside else {}
+    # Late in the week the board is too small to calibrate; reuse the last good one.
+    meta = picks.setdefault("outside", {})
+    if use_outside:
+        if len(fp_cal) == len(PICK_MARKETS):
+            meta["fp_cal"] = fp_cal
+        elif meta.get("fp_cal"):
+            fp_cal = {**meta["fp_cal"], **fp_cal}
     print(f"Outside data: {'ON' if use_outside else 'OFF'} (files {age} days old) | FP calibration {fp_cal}")
 
     # Which QB the books post passing props for in each game, by team.
