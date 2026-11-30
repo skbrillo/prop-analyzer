@@ -199,6 +199,16 @@ def attach_clv(picks):
         if not rows:
             continue
         book = p.get("book", "draftkings")
+        # Did the market move our way? Main closing line (price closest to even) at the
+        # pick's book, else DraftKings: Overs want the line up, Unders want it down.
+        for src in (book, "draftkings"):
+            mains = [r for r in rows if r["book"] == src and fair_over(r["over_odds"], r["under_odds"])]
+            if mains:
+                m = min(mains, key=lambda r: abs(fair_over(r["over_odds"], r["under_odds"]) - 0.5))
+                p["close_main_book"], p["close_main_line"] = src, m["line"]
+                p["close_main_odds"] = int(float(m["over_odds"] if p["side"] == "Over" else m["under_odds"]))
+                p["line_move"] = round(m["line"] - p["line"], 1)
+                break
         # Closing price at the same book and line the pick was taken at; else DraftKings.
         for src in (book, "draftkings"):
             same = [r for r in rows if r["book"] == src and r["line"] == p["line"] and fair_over(r["over_odds"], r["under_odds"])]
@@ -210,6 +220,14 @@ def attach_clv(picks):
                 p["close_odds"] = int(float(r["over_odds"] if p["side"] == "Over" else r["under_odds"]))
                 p["price_clv"] = round(close_p - implied(p["odds"]), 4)
                 break
+        mv = p.get("line_move")
+        if mv:   # line moved: judge by direction
+            p["moved_our_way"] = (mv > 0) == (p["side"] == "Over")
+        elif p.get("close_odds") is not None and implied(p["close_odds"]) != implied(p["odds"]):
+            # same line: did our side's price get more expensive by the close?
+            p["moved_our_way"] = implied(p["close_odds"]) > implied(p["odds"])
+        else:
+            p.pop("moved_our_way", None)   # no movement
 
 
 def record(picks):
@@ -224,6 +242,8 @@ def record(picks):
         "win_rate": round(100 * w / len(settled), 1) if settled else None,
         "units": round(units, 2), "roi": round(100 * units / len(settled), 1) if settled else None,
         "clv_n": len(clv), "avg_price_clv": round(100 * mean(clv), 2) if clv else None,
+        "moved_n": len(mv := [p["moved_our_way"] for p in picks if p.get("moved_our_way") is not None]),
+        "moved_our_way_pct": round(100 * sum(mv) / len(mv), 1) if mv else None,
         "beat_close_pct": round(100 * sum(c > 0 for c in clv) / len(clv), 1) if clv else None,
     }
 
