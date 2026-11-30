@@ -53,7 +53,7 @@ tbody tr:hover{background:#1d3048}
 <div class="warn">Prices come from scheduled snapshots (Tue / Thu / Sat / Sun mornings and shortly before each kickoff), not live odds. Confirm the price at the book before betting.</div>
 
 <div class="head"><h2>NFL Receiver Model — Paper Trading (WR &amp; TE)</h2><span id="model-status" class="muted">Loading model...</span></div>
-<div class="tablewrap"><table><thead><tr><th>Splits</th><th>Picks</th><th>W-L</th><th>Win rate</th><th>Units</th><th>Beat the close</th><th>Avg CLV</th><th>Pending</th></tr></thead><tbody id="compare"></tbody></table></div>
+<div class="tablewrap"><table><thead><tr><th>Splits</th><th>Picks</th><th>W-L</th><th>Win rate</th><th>Units</th><th title="Line or price moved toward the pick by the close (Overs: line up / price shorter; Unders: line down). Picks with no movement are left out.">Moved our way</th><th>Beat the close</th><th>Avg CLV</th><th>Pending</th></tr></thead><tbody id="compare"></tbody></table></div>
 <div class="controls"><select id="model-ver" aria-label="Model version"></select></div>
 <div class="cards" id="record"></div>
 <div class="tablewrap"><table><thead id="picks-head"><tr><th data-key="commence_time">Kickoff</th><th data-key="wx_wind" title="Kickoff forecast at the stadium: temperature and strongest wind. ⚠ = wind 15+ mph (or gusts 25+), rain/snow likely, or 25°F or colder. Sorts by wind.">Weather</th><th data-key="game_total" title="Game total (DraftKings) and its rank among this week's games, 1 = highest. Hover for both teams' offense / defense ranks and over-under records.">Total</th><th data-key="player">Player</th><th data-key="market_label">Market</th><th data-key="side">Side</th><th data-key="book" title="Book with the best price when the pick locked">Book</th><th data-key="line">Line</th><th data-key="odds">Odds</th><th data-key="dk_odds" title="DraftKings' line and price for the same pick">DK</th><th data-key="hits_l5" title="Times he went OVER this line in his last 5 games (these count double in the model)">Over L5</th><th data-key="hits_l10" title="Times he went OVER this line in his last 10 games">Over L10</th><th data-key="tgt_l5" title="Receiving props: average targets in his last 5 games, his share of the team's targets, and ↑ / ↓ when that is 1+ target above / below his last-10 average. Hover for the game-by-game list.">Tgt L5</th><th data-key="def_delta" title="How players in his role (QB / RB / receiver) do against this defense this season vs their own normal, shrunk for small samples. Rank: 1 = toughest defense, 32 = easiest.">Vs D</th><th data-key="fp_proj" title="FantasyPros weekly projection. In brackets: the projection after correcting FantasyPros' usual gap to the books' lines (their yardage projections run about 20% above the lines). Counts as 5 games in the model.">FP Proj</th><th data-key="matchup_scale" title="Coverage / blitz matchup from Rotobot and Sharp Football: how his production per play vs man, zone and the blitz fits how often this defense plays man and blitzes. Held to ±8%. Only the top-50 WRs in the Rotobot export have splits; — = no data.">Cov / Blitz</th><th data-key="model_prob">Model %</th><th data-key="edge">Edge</th><th data-key="close_odds">Close</th><th data-key="price_clv">CLV</th><th data-key="actual">Actual</th><th data-key="result">Result</th></tr></thead><tbody id="picks"></tbody></table></div>
@@ -257,6 +257,7 @@ function recordCards(boxId,r,best){
   ["Units",r.units==null?"--":(r.units>0?"+":"")+r.units+"u",tone(r.units)],
   ["Beat the close",r.beat_close_pct==null?"--":r.beat_close_pct+"% ("+r.clv_n+")",r.beat_close_pct==null?"":r.beat_close_pct>=50?"green":"red"],
   ["Avg CLV",r.avg_price_clv==null?"--":(r.avg_price_clv>0?"+":"")+r.avg_price_clv+"%",tone(r.avg_price_clv)],
+  ["Moved our way",r.moved_our_way_pct==null?"--":r.moved_our_way_pct+"% ("+r.moved_n+")",r.moved_our_way_pct==null?"":r.moved_our_way_pct>=50?"green":"red"],
   ["Pending",r.pending??0,r.pending?"yellow":""]
  ];
  if(best&&best.units!=null&&(best.wins||best.losses))items.splice(5,0,["Units if DraftKings only",(best.units>0?"+":"")+best.units+"u",tone(best.units)]);
@@ -267,13 +268,14 @@ function renderCompare(){
  const ver=(model.versions_order||[]).slice(-1)[0];
  const all=(model.paper_picks||[]).filter(p=>!p.model_version||p.model_version===ver);
  const pay=o=>o>0?o/100:100/-o;
- const stats=list=>{let w=0,l=0,pu=0,pe=0,u=0;const clv=[];
+ const stats=list=>{let w=0,l=0,pu=0,pe=0,u=0;const clv=[],mv=[];
   for(const p of list){const res=p.result;
    if(res==="win"){w++;u+=pay(Number(p.odds));}else if(res==="loss"){l++;u-=1;}else if(res==="push"||res==="void")pu++;else pe++;
-   if(p.price_clv!=null)clv.push(p.price_clv);}
+   if(p.price_clv!=null)clv.push(p.price_clv);if(p.moved_our_way!=null)mv.push(p.moved_our_way);}
   return {n:list.length,w,l,pe,u:Math.round(u*100)/100,wr:w+l?Math.round(1000*w/(w+l))/10:null,
    beat:clv.length?Math.round(1000*clv.filter(c=>c>0).length/clv.length)/10:null,
-   clv:clv.length?Math.round(10000*clv.reduce((a,b)=>a+b,0)/clv.length)/100:null,cn:clv.length};};
+   clv:clv.length?Math.round(10000*clv.reduce((a,b)=>a+b,0)/clv.length)/100:null,cn:clv.length,
+   mvp:mv.length?Math.round(1000*mv.filter(Boolean).length/mv.length)/10:null,mn:mv.length};};
  const rows=[["All picks",all,true],["Overs",all.filter(p=>p.side==="Over"),true],["Unders",all.filter(p=>p.side==="Under"),true],
   ["Receptions Over",all.filter(p=>p.side==="Over"&&p.market==="receptions")],["Receptions Under",all.filter(p=>p.side==="Under"&&p.market==="receptions")],
   ["Rec Yds Over",all.filter(p=>p.side==="Over"&&p.market==="rec_yds")],["Rec Yds Under",all.filter(p=>p.side==="Under"&&p.market==="rec_yds")],
@@ -286,6 +288,7 @@ function renderCompare(){
   c(main?label:"  "+label,main?"bold":"muted");c(x.n);c(x.w+"-"+x.l);
   c(x.wr==null?"--":x.wr+"%",x.wr==null?"":x.wr>=52.4?"green":"red");
   c(x.w+x.l?(x.u>0?"+":"")+x.u+"u":"--",tone(x.w+x.l?x.u:null));
+  c(x.mvp==null?"--":x.mvp+"% ("+x.mn+")",x.mvp==null?"":x.mvp>=50?"green":"red");
   c(x.beat==null?"--":x.beat+"% ("+x.cn+")",x.beat==null?"":x.beat>=50?"green":"red");
   c(x.clv==null?"--":(x.clv>0?"+":"")+x.clv+"%",tone(x.clv));c(x.pe,x.pe?"yellow":"");
   if(label==="Unders"||label==="Rec Yds Under"||label==="TE Unders")tr.style.borderBottom="2px solid #41516b";}
@@ -302,7 +305,7 @@ function renderModel(){
   th.textContent=th.textContent.replace(/ [▲▼]$/,"")+(th.dataset.key===pickSort.key?(pickSort.asc?" ▲":" ▼"):"");
  });
  for(const p of list){
-  const tr=body.insertRow();const cell=(t,c="")=>{const td=tr.insertCell();td.textContent=t;if(c)td.className=c;};
+  const tr=body.insertRow();const cell=(t,c="")=>{const td=tr.insertCell();td.textContent=t;if(c)td.className=c;return td;};
   const res=String(p.result||"pending");
   const over=p.side==="Over";
   cell(kickoff(p.commence_time));
@@ -338,8 +341,13 @@ function renderModel(){
    else{const d=Math.round((ms-1)*1000)/10;td.textContent=(d>0?"+":"")+d+"%";
     td.className=Math.abs(d)<1?"muted":(d>0)===over?"green":"red";td.title=note;}}
   cell(pct(p.model_prob));cell("+"+(100*p.edge).toFixed(1),"green bold");
-  cell(p.close_line!=null?fmtLine(p.close_line)+(p.close_odds!=null?" "+signed(p.close_odds):""):"—",p.close_line==null?"muted":"");
-  cell(p.price_clv!=null?(p.price_clv>0?"+":"")+(100*p.price_clv).toFixed(1)+"%":"—",p.price_clv==null?"muted":p.price_clv>0?"green bold":p.price_clv<0?"red bold":"");
+  {const mv=p.line_move,cl=mv?p.close_main_line:p.close_line,co=mv?p.close_main_odds:p.close_odds;
+   const td=cell(cl!=null?fmtLine(cl)+(co!=null?" "+signed(co):""):"—",cl==null?"muted":"");
+   if(cl!=null)td.title="Closing line at "+(mv?p.close_main_book:p.close_book||p.close_main_book||"");}
+  {const mv=p.line_move,good=p.moved_our_way;let t="—",cls="muted";
+   if(mv){t="line "+(mv>0?"+":"")+mv;cls=good?"green bold":"red bold";}
+   else if(p.price_clv!=null){t=(p.price_clv>0?"+":"")+(100*p.price_clv).toFixed(1)+"%";cls=p.price_clv>0?"green bold":p.price_clv<0?"red bold":"";}
+   const td=cell(t,cls);td.title=mv?"The line moved "+(good?"toward":"against")+" this pick by the close":"Price vs the closing price with the book's margin removed (same price at the close ≈ −2.4%)";}
   const beat=p.actual==null?null:(over?p.actual>p.line:p.actual<p.line);
   cell(p.actual!=null?String(p.actual):"—",beat==null?"muted":beat?"green":"red");
   cell(res==="void"?"VOID":res.toUpperCase(),res==="win"?"green bold":res==="loss"?"red bold":res==="push"?"muted":"yellow bold");
