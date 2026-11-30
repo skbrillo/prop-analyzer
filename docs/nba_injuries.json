@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T20:23:21.962009+00:00",
+  "generated_at": "2026-11-30T21:13:08.871433+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 107,
+  "player_count": 110,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 107,
+  "players_with_team": 110,
   "players_without_team": 0,
   "status_counts": {
-    "O": 74,
+    "O": 77,
     "T": 32,
     "U": 1
   },
@@ -166,24 +166,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "541696",
+      "injury_record_id": "541731",
+      "name": "Leonard Miller",
+      "team": "CHI",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Hamstring | day-to-day",
+      "date": "2026-11-30T20:41Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541730",
       "name": "Norman Powell",
       "team": "CHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-11-30T18:48Z",
+      "date": "2026-11-30T20:39Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541694",
+      "injury_record_id": "541729",
       "name": "Josh Giddey",
       "team": "CHI",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Ankle | day-to-day",
-      "date": "2026-11-30T18:42Z",
+      "date": "2026-11-30T20:36Z",
       "team_match": "feed"
     },
     {
@@ -419,13 +430,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541578",
+      "injury_record_id": "541727",
       "name": "Stephen Curry",
       "team": "GSW",
       "status": "O",
       "raw_status": "Out",
       "reason": "Abdomen | out",
-      "date": "2026-11-30T04:27Z",
+      "date": "2026-11-30T20:31Z",
       "team_match": "feed"
     },
     {
@@ -694,24 +705,46 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61624",
-      "name": "Zion Williamson",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "day-to-day",
-      "date": "2026-11-30T13:20Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541462",
+      "injury_record_id": "541725",
       "name": "Bennedict Mathurin",
       "team": "NOP",
       "status": "O",
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-29T17:21Z",
+      "date": "2026-11-30T20:26Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541724",
+      "name": "Herbert Jones",
+      "team": "NOP",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Tendinitis | Knee | out",
+      "date": "2026-11-30T20:25Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541723",
+      "name": "Yves Missi",
+      "team": "NOP",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Knee | out",
+      "date": "2026-11-30T20:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541722",
+      "name": "Trey Murphy III",
+      "team": "NOP",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-11-30T20:21Z",
       "team_match": "feed"
     },
     {
