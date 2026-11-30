@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T23:53:31.127900+00:00",
+  "generated_at": "2026-11-30T00:36:11.100092+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 98,
+  "player_count": 97,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 98,
+  "players_with_team": 97,
   "players_without_team": 0,
   "status_counts": {
     "O": 84,
-    "T": 13,
+    "T": 12,
     "U": 1
   },
   "players": [
@@ -326,17 +326,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-11-24T18:33Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541399",
-      "name": "Gui Santos",
-      "team": "GSW",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-29T01:06Z",
       "team_match": "feed"
     },
     {
