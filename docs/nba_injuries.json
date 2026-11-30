@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T00:36:11.100092+00:00",
+  "generated_at": "2026-11-30T02:02:07.958333+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 97,
+  "player_count": 98,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -12,6 +12,7 @@
     "CHI",
     "CLE",
     "DAL",
+    "DEN",
     "DET",
     "GSW",
     "HOU",
@@ -33,11 +34,11 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 27,
-  "players_with_team": 97,
+  "teams_count": 28,
+  "players_with_team": 98,
   "players_without_team": 0,
   "status_counts": {
-    "O": 84,
+    "O": 85,
     "T": 12,
     "U": 1
   },
@@ -271,6 +272,17 @@
       "raw_status": "Out",
       "reason": "Inflammation | Heel | out",
       "date": "2026-11-26T23:53Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541570",
+      "name": "Spencer Jones",
+      "team": "DEN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Thumb | out",
+      "date": "2026-11-30T01:25Z",
       "team_match": "feed"
     },
     {
@@ -557,17 +569,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Sprain | Ankle | day-to-day",
       "date": "2026-11-29T16:43Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541405",
-      "name": "Rudy Gobert",
-      "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Foot | day-to-day",
-      "date": "2026-11-29T01:19Z",
       "team_match": "feed"
     },
     {
@@ -876,6 +877,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Shoulder | out",
       "date": "2026-09-11T16:03Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541567",
+      "name": "Deni Avdija",
+      "team": "POR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Leg | day-to-day",
+      "date": "2026-11-30T00:56Z",
       "team_match": "feed"
     },
     {
