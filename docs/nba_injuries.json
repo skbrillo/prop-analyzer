@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T22:07:25.701173+00:00",
+  "generated_at": "2026-11-30T23:17:51.279588+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 112,
+  "player_count": 115,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -19,6 +19,7 @@
     "IND",
     "LAC",
     "MEM",
+    "MIA",
     "MIL",
     "MIN",
     "NOP",
@@ -34,24 +35,24 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 28,
-  "players_with_team": 112,
+  "teams_count": 29,
+  "players_with_team": 115,
   "players_without_team": 0,
   "status_counts": {
-    "O": 81,
-    "T": 30,
+    "O": 90,
+    "T": 24,
     "U": 1
   },
   "players": [
     {
       "id": "",
-      "injury_record_id": "541412",
+      "injury_record_id": "541749",
       "name": "Jock Landale",
       "team": "ATL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Toe | out",
-      "date": "2026-11-29T02:13Z",
+      "date": "2026-11-30T22:13Z",
       "team_match": "feed"
     },
     {
@@ -232,24 +233,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541698",
-      "name": "Daniel Gafford",
-      "team": "DAL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Stinger | Shoulder | day-to-day",
-      "date": "2026-11-30T18:52Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541556",
+      "injury_record_id": "541767",
       "name": "Caleb Martin",
       "team": "DAL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-11-29T23:00Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-11-30T23:09Z",
       "team_match": "feed"
     },
     {
@@ -298,6 +288,50 @@
     },
     {
       "id": "",
+      "injury_record_id": "541765",
+      "name": "DeMar DeRozan",
+      "team": "DEN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Spasms | Back | out",
+      "date": "2026-11-30T22:54Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541764",
+      "name": "Aaron Gordon",
+      "team": "DEN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Rest | out",
+      "date": "2026-11-30T22:51Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541761",
+      "name": "Christian Braun",
+      "team": "DEN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-11-30T22:48Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541760",
+      "name": "Jamal Murray",
+      "team": "DEN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Rest | out",
+      "date": "2026-11-30T22:45Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541689",
       "name": "Spencer Jones",
       "team": "DEN",
@@ -305,50 +339,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Thumb | out",
       "date": "2026-11-30T18:32Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541687",
-      "name": "Aaron Gordon",
-      "team": "DEN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Rest | day-to-day",
-      "date": "2026-11-30T18:32Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541685",
-      "name": "DeMar DeRozan",
-      "team": "DEN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Spasms | Back | day-to-day",
-      "date": "2026-11-30T18:29Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541684",
-      "name": "Christian Braun",
-      "team": "DEN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-30T18:29Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541683",
-      "name": "Jamal Murray",
-      "team": "DEN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Rest | day-to-day",
-      "date": "2026-11-30T18:29Z",
       "team_match": "feed"
     },
     {
@@ -430,6 +420,39 @@
     },
     {
       "id": "",
+      "injury_record_id": "541759",
+      "name": "Gui Santos",
+      "team": "GSW",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Knee | day-to-day",
+      "date": "2026-11-30T22:39Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541758",
+      "name": "Brandin Podziemski",
+      "team": "GSW",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Bruise | Knee | day-to-day",
+      "date": "2026-11-30T22:36Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541756",
+      "name": "De'Anthony Melton",
+      "team": "GSW",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Ankle | day-to-day",
+      "date": "2026-11-30T22:32Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541727",
       "name": "Stephen Curry",
       "team": "GSW",
@@ -485,24 +508,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61659",
+      "injury_record_id": "541751",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-11-30T22:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541743",
       "name": "Tyrese Haliburton",
       "team": "IND",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-11-30T22:03Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61562",
-      "name": "Quenton Jackson",
-      "team": "IND",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Personal | day-to-day",
-      "date": "2026-11-29T04:44Z",
+      "date": "2026-11-30T22:02Z",
       "team_match": "feed"
     },
     {
@@ -562,13 +585,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61619",
+      "injury_record_id": "541753",
       "name": "Zach Edey",
+      "team": "MEM",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Ankle | out",
+      "date": "2026-11-30T22:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541748",
+      "name": "Isaiah Stewart",
       "team": "MEM",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Soreness | Ankle | day-to-day",
-      "date": "2026-11-30T13:13Z",
+      "reason": "Hip | day-to-day",
+      "date": "2026-11-30T22:11Z",
       "team_match": "feed"
     },
     {
@@ -628,6 +662,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "541754",
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Inflammation | Hip | day-to-day",
+      "date": "2026-11-30T22:27Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541752",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Not Specified | Lower Leg | day-to-day",
+      "date": "2026-11-30T22:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541713",
       "name": "Kasparas Jakucionis",
       "team": "MIL",
@@ -661,24 +717,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541637",
-      "name": "Rocco Zikarsky",
-      "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-11-30T16:15Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61629",
+      "injury_record_id": "541762",
       "name": "LaMelo Ball",
       "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-11-30T13:23Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Ankle | out",
+      "date": "2026-11-30T22:49Z",
       "team_match": "feed"
     },
     {
@@ -936,46 +981,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "541669",
-      "name": "LeBron James",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-11-30T17:50Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541663",
+      "injury_record_id": "541755",
       "name": "Dean Wade",
       "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-11-30T17:41Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Hamstring | out",
+      "date": "2026-11-30T22:29Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541661",
-      "name": "Jaylen Brown",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-11-30T17:37Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61568",
+      "injury_record_id": "541750",
       "name": "Dominick Barlow",
       "team": "PHI",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Back | day-to-day",
-      "date": "2026-11-29T04:47Z",
+      "date": "2026-11-30T22:15Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541745",
+      "name": "Jaylen Brown",
+      "team": "PHI",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Hamstring | out",
+      "date": "2026-11-30T22:07Z",
       "team_match": "feed"
     },
     {
