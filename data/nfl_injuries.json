@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-11-30T01:07:03+00:00",
+ "updated_at": "2026-11-30T11:07:11+00:00",
  "teams": {
+  "Tampa Bay Buccaneers": "TB",
+  "Carolina Panthers": "CAR",
+  "Los Angeles Rams": "LAR",
+  "Green Bay Packers": "GB",
+  "Detroit Lions": "DET",
+  "Chicago Bears": "CHI",
+  "Dallas Cowboys": "DAL",
+  "Philadelphia Eagles": "PHI",
+  "Buffalo Bills": "BUF",
+  "Kansas City Chiefs": "KC",
+  "Pittsburgh Steelers": "PIT",
+  "Denver Broncos": "DEN",
   "Cincinnati Bengals": "CIN",
   "New Orleans Saints": "NO",
   "Indianapolis Colts": "IND",
@@ -20,27 +32,9 @@
   "San Francisco 49ers": "SF",
   "Seattle Seahawks": "SEA",
   "Cleveland Browns": "CLE",
-  "Las Vegas Raiders": "LV",
-  "Los Angeles Rams": "LAR",
-  "Green Bay Packers": "GB",
-  "Detroit Lions": "DET",
-  "Chicago Bears": "CHI",
-  "Dallas Cowboys": "DAL",
-  "Philadelphia Eagles": "PHI",
-  "Buffalo Bills": "BUF",
-  "Kansas City Chiefs": "KC",
-  "Pittsburgh Steelers": "PIT",
-  "Denver Broncos": "DEN",
-  "Tampa Bay Buccaneers": "TB",
-  "Carolina Panthers": "CAR"
+  "Las Vegas Raiders": "LV"
  },
  "games": [
-  {
-   "espn_id": "401873086",
-   "home": "CLE",
-   "away": "LV",
-   "commence_time": "2026-11-30T01:20Z"
-  },
   {
    "espn_id": "401873094",
    "home": "TB",
@@ -133,85 +127,6 @@
   }
  ],
  "injuries": {
-  "CLE": [
-   {
-    "player": "Dillon Gabriel",
-    "player_id": "4427238",
-    "status": "Out"
-   },
-   {
-    "player": "Denzel Boston",
-    "player_id": "4832800",
-    "status": "Out"
-   },
-   {
-    "player": "Noah Igbinoghene",
-    "player_id": "4242516",
-    "status": "Out"
-   },
-   {
-    "player": "Jamree Kromah",
-    "player_id": "4372463",
-    "status": "Out"
-   },
-   {
-    "player": "Taylen Green",
-    "player_id": "4431325",
-    "status": "Out"
-   },
-   {
-    "player": "Dillon Gabriel",
-    "player_id": "4427238",
-    "status": "Out"
-   },
-   {
-    "player": "Denzel Boston",
-    "player_id": "4832800",
-    "status": "Out"
-   },
-   {
-    "player": "Noah Igbinoghene",
-    "player_id": "4242516",
-    "status": "Out"
-   },
-   {
-    "player": "Jamree Kromah",
-    "player_id": "4372463",
-    "status": "Out"
-   },
-   {
-    "player": "Taylen Green",
-    "player_id": "4431325",
-    "status": "Out"
-   }
-  ],
-  "LV": [
-   {
-    "player": "JJ Pegues",
-    "player_id": "4430896",
-    "status": "Out"
-   },
-   {
-    "player": "Dont'e Thornton Jr.",
-    "player_id": "4432775",
-    "status": "Out"
-   },
-   {
-    "player": "Tonka Hemingway",
-    "player_id": "4429109",
-    "status": "Out"
-   },
-   {
-    "player": "Dalton Johnson",
-    "player_id": "4682488",
-    "status": "Out"
-   },
-   {
-    "player": "Adam Butler",
-    "player_id": "2972342",
-    "status": "Out"
-   }
-  ],
   "TB": [
    {
     "player": "Josh Hayes",
@@ -478,6 +393,33 @@
     "status": "Questionable"
    }
   ],
+  "CLE": [
+   {
+    "player": "Malachi Corley",
+    "player_id": "4613104",
+    "status": "Questionable"
+   },
+   {
+    "player": "Deshaun Watson",
+    "player_id": "3122840",
+    "status": "Questionable"
+   },
+   {
+    "player": "Dillon Gabriel",
+    "player_id": "4427238",
+    "status": "Out"
+   },
+   {
+    "player": "Denzel Boston",
+    "player_id": "4832800",
+    "status": "Out"
+   },
+   {
+    "player": "Noah Igbinoghene",
+    "player_id": "4242516",
+    "status": "Out"
+   }
+  ],
   "CIN": [
    {
     "player": "Joe Burrow",
@@ -507,13 +449,13 @@
   ],
   "TEN": [
    {
-    "player": "Alontae Taylor",
-    "player_id": "4369835",
+    "player": "Chandler Zavala",
+    "player_id": "4710661",
     "status": "Questionable"
    },
    {
-    "player": "Chandler Zavala",
-    "player_id": "4710661",
+    "player": "Alontae Taylor",
+    "player_id": "4369835",
     "status": "Questionable"
    },
    {
@@ -534,6 +476,11 @@
   ],
   "WSH": [
    {
+    "player": "Ale Kaho",
+    "player_id": "4361090",
+    "status": "Questionable"
+   },
+   {
     "player": "Antonio Williams",
     "player_id": "5081432",
     "status": "Questionable"
@@ -541,7 +488,7 @@
    {
     "player": "Luke McCaffrey",
     "player_id": "4426948",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "player": "Athan Kaliakmanis",
@@ -551,11 +498,6 @@
    {
     "player": "Amik Robertson",
     "player_id": "4239694",
-    "status": "Out"
-   },
-   {
-    "player": "Tanoa Togiai",
-    "player_id": "4605488",
     "status": "Out"
    }
   ],
@@ -642,6 +584,11 @@
   ],
   "SF": [
    {
+    "player": "Deebo Samuel Sr.",
+    "player_id": "3126486",
+    "status": "Questionable"
+   },
+   {
     "player": "Dominick Puni",
     "player_id": "5092959",
     "status": "Questionable"
@@ -659,11 +606,6 @@
    {
     "player": "Ephesians Prysock",
     "player_id": "4685523",
-    "status": "Out"
-   },
-   {
-    "player": "Khalid Kareem",
-    "player_id": "4039029",
     "status": "Out"
    }
   ],
@@ -757,7 +699,7 @@
    {
     "player": "Bam Knight",
     "player_id": "4427728",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "player": "Cody Simon",
