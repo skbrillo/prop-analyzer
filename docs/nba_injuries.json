@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:51:43.081052+00:00",
+  "generated_at": "2026-12-01T07:58:20.701631+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -39,8 +39,8 @@
   "players_with_team": 112,
   "players_without_team": 0,
   "status_counts": {
-    "O": 79,
-    "T": 32,
+    "O": 78,
+    "T": 33,
     "U": 1
   },
   "players": [
@@ -475,13 +475,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541705",
+      "injury_record_id": "-61706",
       "name": "Isaiah Crawford",
       "team": "HOU",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Not Specified | Knee | out",
-      "date": "2026-11-30T19:10Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Not Specified | Knee | day-to-day",
+      "date": "2026-12-01T06:07Z",
       "team_match": "feed"
     },
     {
