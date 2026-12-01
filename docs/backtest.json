@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:11:57.985774+00:00",
+  "generated_at": "2026-12-01T18:50:49.180741+00:00",
   "model": "Version 4 - Smarter Minutes",
   "method": "Paired historical walk-forward comparison of Version 3 and Version 4 minutes projections. Both versions use identical earlier-game data.",
   "markets": {
@@ -12,8 +12,8 @@
     "rebounds": {
       "predictions_tested": 2363,
       "mean_absolute_error": 1.96,
-      "root_mean_squared_error": 2.548,
-      "mean_signed_error": -0.002
+      "root_mean_squared_error": 2.549,
+      "mean_signed_error": -0.001
     },
     "assists": {
       "predictions_tested": 2363,
@@ -43,19 +43,19 @@
     "rebounds": {
       "version3": {
         "predictions_tested": 2363,
-        "mean_absolute_error": 1.96,
-        "root_mean_squared_error": 2.549,
-        "mean_signed_error": -0.01
+        "mean_absolute_error": 1.961,
+        "root_mean_squared_error": 2.55,
+        "mean_signed_error": -0.009
       },
       "version4": {
         "predictions_tested": 2363,
         "mean_absolute_error": 1.96,
-        "root_mean_squared_error": 2.548,
-        "mean_signed_error": -0.002
+        "root_mean_squared_error": 2.549,
+        "mean_signed_error": -0.001
       },
-      "winner": "Tie",
-      "mae_improvement": 0.0,
-      "mae_improvement_percent": 0.0
+      "winner": "Version 4",
+      "mae_improvement": 0.001,
+      "mae_improvement_percent": 0.05
     },
     "assists": {
       "version3": {
