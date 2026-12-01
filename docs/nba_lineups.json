@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:44:04.952236+00:00",
+  "generated_at": "2026-12-01T00:52:04.418526+00:00",
   "source": "RotoWire",
   "games": {
     "401910054": {
@@ -1195,12 +1195,33 @@
       "tipoff": "2026-12-01T00:00:00+00:00",
       "home": "CHA",
       "away": "WAS",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 15.9,
-      "status": "unverified",
-      "home_status": "unverified",
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": -52.1,
+      "status": "confirmed",
+      "home_status": "confirmed",
       "away_status": "confirmed",
-      "home_starters": [],
+      "home_starters": [
+        {
+          "name": "Coby White",
+          "team": "CHA"
+        },
+        {
+          "name": "Brandon Miller",
+          "team": "CHA"
+        },
+        {
+          "name": "Grayson Allen",
+          "team": "CHA"
+        },
+        {
+          "name": "Naz Reid",
+          "team": "CHA"
+        },
+        {
+          "name": "Moussa Diabate",
+          "team": "CHA"
+        }
+      ],
       "away_starters": [
         {
           "name": "Trae Young",
@@ -1223,28 +1244,7 @@
           "team": "WAS"
         }
       ],
-      "home_projected": [
-        {
-          "name": "Coby White",
-          "team": "CHA"
-        },
-        {
-          "name": "Sion James",
-          "team": "CHA"
-        },
-        {
-          "name": "Brandon Miller",
-          "team": "CHA"
-        },
-        {
-          "name": "Naz Reid",
-          "team": "CHA"
-        },
-        {
-          "name": "Moussa Diabate",
-          "team": "CHA"
-        }
-      ],
+      "home_projected": [],
       "away_projected": [],
       "home_out": [
         {
@@ -1310,12 +1310,33 @@
       "tipoff": "2026-12-01T00:00:00+00:00",
       "home": "DET",
       "away": "DEN",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 15.9,
-      "status": "unverified",
-      "home_status": "unverified",
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": -52.1,
+      "status": "confirmed",
+      "home_status": "confirmed",
       "away_status": "confirmed",
-      "home_starters": [],
+      "home_starters": [
+        {
+          "name": "Daniss Jenkins",
+          "team": "DET"
+        },
+        {
+          "name": "Isaiah Joe",
+          "team": "DET"
+        },
+        {
+          "name": "Duncan Robinson",
+          "team": "DET"
+        },
+        {
+          "name": "Ausar Thompson",
+          "team": "DET"
+        },
+        {
+          "name": "John Collins",
+          "team": "DET"
+        }
+      ],
       "away_starters": [
         {
           "name": "Ryan Nembhard",
@@ -1338,28 +1359,7 @@
           "team": "DEN"
         }
       ],
-      "home_projected": [
-        {
-          "name": "Daniss Jenkins",
-          "team": "DET"
-        },
-        {
-          "name": "Duncan Robinson",
-          "team": "DET"
-        },
-        {
-          "name": "Kevin Huerter",
-          "team": "DET"
-        },
-        {
-          "name": "Ausar Thompson",
-          "team": "DET"
-        },
-        {
-          "name": "John Collins",
-          "team": "DET"
-        }
-      ],
+      "home_projected": [],
       "away_projected": [],
       "home_out": [
         {
@@ -1373,12 +1373,22 @@
           "status": "out"
         },
         {
+          "name": "Kevin Huerter",
+          "team": "DET",
+          "status": "out"
+        },
+        {
           "name": "Ebuka Okorie",
           "team": "DET",
           "status": "out"
         },
         {
           "name": "Taurean Prince",
+          "team": "DET",
+          "status": "out"
+        },
+        {
+          "name": "Paul Reed",
           "team": "DET",
           "status": "out"
         }
@@ -1422,12 +1432,22 @@
           "status": "out"
         },
         {
+          "name": "Kevin Huerter",
+          "team": "DET",
+          "status": "out"
+        },
+        {
           "name": "Ebuka Okorie",
           "team": "DET",
           "status": "out"
         },
         {
           "name": "Taurean Prince",
+          "team": "DET",
+          "status": "out"
+        },
+        {
+          "name": "Paul Reed",
           "team": "DET",
           "status": "out"
         },
@@ -1465,14 +1485,12 @@
       "tipoff": "2026-12-01T00:30:00+00:00",
       "home": "BKN",
       "away": "OKC",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 45.9,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": -22.1,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Mikel Brown",
           "team": "BKN"
@@ -1494,7 +1512,7 @@
           "team": "BKN"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Shai Gilgeous-Alexander",
           "team": "OKC"
@@ -1516,6 +1534,8 @@
           "team": "OKC"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Nolan Traore",
@@ -1620,14 +1640,12 @@
       "tipoff": "2026-12-01T00:30:00+00:00",
       "home": "HOU",
       "away": "LAL",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 45.9,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": -22.1,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Fred VanVleet",
           "team": "HOU"
@@ -1649,7 +1667,7 @@
           "team": "HOU"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Luka Doncic",
           "team": "LAL"
@@ -1671,6 +1689,8 @@
           "team": "LAL"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Isaiah Crawford",
@@ -1694,20 +1714,18 @@
       "tipoff": "2026-12-01T01:00:00+00:00",
       "home": "DAL",
       "away": "BOS",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 75.9,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": 7.9,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Kyrie Irving",
           "team": "DAL"
         },
         {
-          "name": "Zaccharie Risacher",
+          "name": "Max Christie",
           "team": "DAL"
         },
         {
@@ -1715,7 +1733,7 @@
           "team": "DAL"
         },
         {
-          "name": "P.J. Washington",
+          "name": "Zaccharie Risacher",
           "team": "DAL"
         },
         {
@@ -1723,13 +1741,17 @@
           "team": "DAL"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Derrick White",
           "team": "BOS"
         },
         {
-          "name": "Hugo Gonzalez",
+          "name": "Jordan Walsh",
+          "team": "BOS"
+        },
+        {
+          "name": "Baylor Scheierman",
           "team": "BOS"
         },
         {
@@ -1737,14 +1759,12 @@
           "team": "BOS"
         },
         {
-          "name": "Sam Hauser",
-          "team": "BOS"
-        },
-        {
           "name": "Neemias Queta",
           "team": "BOS"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Tarik Biberovic",
@@ -1819,14 +1839,12 @@
       "tipoff": "2026-12-01T01:00:00+00:00",
       "home": "MIL",
       "away": "SAS",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 75.9,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": 7.9,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Ryan Rollins",
           "team": "MIL"
@@ -1836,7 +1854,7 @@
           "team": "MIL"
         },
         {
-          "name": "Jaime Jaquez",
+          "name": "Nate Ament",
           "team": "MIL"
         },
         {
@@ -1848,7 +1866,7 @@
           "team": "MIL"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "De'Aaron Fox",
           "team": "SAS"
@@ -1870,9 +1888,16 @@
           "team": "SAS"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Kasparas Jakucionis",
+          "team": "MIL",
+          "status": "out"
+        },
+        {
+          "name": "Jaime Jaquez",
           "team": "MIL",
           "status": "out"
         },
@@ -1911,6 +1936,11 @@
           "status": "out"
         },
         {
+          "name": "Jaime Jaquez",
+          "team": "MIL",
+          "status": "out"
+        },
+        {
           "name": "Myles Turner",
           "team": "MIL",
           "status": "out"
@@ -1944,8 +1974,8 @@
       "tipoff": "2026-12-01T03:00:00+00:00",
       "home": "SAC",
       "away": "NOP",
-      "checked_at": "2026-11-30T23:44:04.952236+00:00",
-      "minutes_before_tipoff": 195.9,
+      "checked_at": "2026-12-01T00:52:04.418526+00:00",
+      "minutes_before_tipoff": 127.9,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
