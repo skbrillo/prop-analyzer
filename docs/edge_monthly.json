@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:33:59.000925+00:00",
+  "generated_at": "2026-12-01T11:11:56.564843+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -3878,7 +3878,58 @@
       ]
     }
   },
-  "preview_months": {},
+  "preview_months": {
+    "2026-12": {
+      "summary": {
+        "picks": 1,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "dnp": 0,
+        "invalid": 0,
+        "pending": 1,
+        "settled": 0,
+        "win_rate": null,
+        "roi": null,
+        "profit_units": 0
+      },
+      "days": [
+        {
+          "date": "2026-12-01",
+          "picks": 1,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 1,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        }
+      ],
+      "picks": [
+        {
+          "date": "2026-12-01",
+          "rank": 1,
+          "player": "Tari Eason",
+          "team": "Houston Rockets",
+          "opponent": "Toronto Raptors",
+          "market": "Rebounds",
+          "side": "Under",
+          "line": 5.5,
+          "odds": 110,
+          "edge_score": 56.1,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-01T11:11:56.222121+00:00",
+          "official": false
+        }
+      ]
+    }
+  },
   "archive_audit": [
     {
       "date": "2026-11-11",
