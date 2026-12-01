@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-30T23:10:35.742239+00:00",
+  "generated_at_utc": "2026-12-01T10:33:57.052096+00:00",
   "regular_season_only": true,
-  "games_validated": 296,
-  "accepted_rows": 6560,
-  "explicit_dnp_rows": 1239,
+  "games_validated": 303,
+  "accepted_rows": 6706,
+  "explicit_dnp_rows": 1274,
   "rejection_counts": {
     "non_regular_season_game": 67,
-    "invalid_stats_or_minutes": 23
+    "invalid_stats_or_minutes": 26
   },
   "fetch_failures": [],
   "game_coverage": [
@@ -2969,6 +2969,76 @@
       ],
       "player_logs": 19,
       "explicit_dnps": 6
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910061",
+      "teams": [
+        "CHA",
+        "WSH"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 4
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910062",
+      "teams": [
+        "DET",
+        "DEN"
+      ],
+      "player_logs": 22,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910063",
+      "teams": [
+        "BKN",
+        "OKC"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 8
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910064",
+      "teams": [
+        "HOU",
+        "LAL"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 11
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910065",
+      "teams": [
+        "DAL",
+        "BOS"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910066",
+      "teams": [
+        "MIL",
+        "SA"
+      ],
+      "player_logs": 21,
+      "explicit_dnps": 4
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "401910067",
+      "teams": [
+        "SAC",
+        "NO"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 4
     }
   ],
   "status": "accepted"
