@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:13:32.748537+00:00",
+  "generated_at": "2026-12-01T01:56:08.553595+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -39,8 +39,8 @@
   "players_with_team": 113,
   "players_without_team": 0,
   "status_counts": {
-    "O": 91,
-    "T": 21,
+    "O": 94,
+    "T": 18,
     "U": 1
   },
   "players": [
@@ -97,17 +97,6 @@
       "raw_status": "Out",
       "reason": "Knee | out",
       "date": "2026-09-21T19:50Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541711",
-      "name": "Mitchell Robinson",
-      "team": "BOS",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Illness | out",
-      "date": "2026-11-30T19:29Z",
       "team_match": "feed"
     },
     {
@@ -326,7 +315,7 @@
       "team": "DEN",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Rest | out",
+      "reason": "Knee | out",
       "date": "2026-11-30T22:45Z",
       "team_match": "feed"
     },
@@ -541,13 +530,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61628",
+      "injury_record_id": "541783",
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Toe | day-to-day",
-      "date": "2026-11-30T13:22Z",
+      "date": "2026-12-01T00:03Z",
       "team_match": "feed"
     },
     {
@@ -673,6 +662,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541784",
+      "name": "Jaime Jaquez Jr.",
+      "team": "MIL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Ankle | out",
+      "date": "2026-12-01T00:11Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541713",
       "name": "Kasparas Jakucionis",
       "team": "MIL",
@@ -680,17 +680,6 @@
       "raw_status": "Out",
       "reason": "Ankle | out",
       "date": "2026-11-30T19:36Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541712",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-11-30T19:32Z",
       "team_match": "feed"
     },
     {
@@ -812,6 +801,17 @@
       "raw_status": "Out",
       "reason": "Ankle | out",
       "date": "2026-11-13T20:19Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541800",
+      "name": "Jordan Clarkson",
+      "team": "NYK",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Foot | day-to-day",
+      "date": "2026-12-01T01:40Z",
       "team_match": "feed"
     },
     {
@@ -1025,57 +1025,57 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61627",
-      "name": "Robert Williams III",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-11-30T13:21Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61626",
-      "name": "Damian Lillard",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Calf | day-to-day",
-      "date": "2026-11-30T13:21Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61625",
-      "name": "Yang Hansen",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-11-30T13:21Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541567",
-      "name": "Deni Avdija",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Leg | day-to-day",
-      "date": "2026-11-30T00:56Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541501",
+      "injury_record_id": "541790",
       "name": "Chris Youngblood",
       "team": "POR",
       "status": "O",
       "raw_status": "Out",
       "reason": "Bruise | Heel | out",
-      "date": "2026-11-29T19:20Z",
+      "date": "2026-12-01T00:28Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541789",
+      "name": "Robert Williams III",
+      "team": "POR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-01T00:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61688",
+      "name": "Yang Hansen",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-01T00:23Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541787",
+      "name": "Damian Lillard",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Calf | out",
+      "date": "2026-12-01T00:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541785",
+      "name": "Deni Avdija",
+      "team": "POR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Bruise | Quadriceps | day-to-day",
+      "date": "2026-12-01T00:19Z",
       "team_match": "feed"
     },
     {
@@ -1212,13 +1212,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61620",
+      "injury_record_id": "541799",
       "name": "Svi Mykhailiuk",
       "team": "UTA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Strain | Calf | day-to-day",
-      "date": "2026-11-30T13:15Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Calf | out",
+      "date": "2026-12-01T01:11Z",
       "team_match": "feed"
     },
     {
