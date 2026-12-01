@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:52:04.418526+00:00",
+  "generated_at": "2026-12-01T03:07:48.535684+00:00",
   "source": "RotoWire",
   "games": {
     "401910054": {
@@ -1195,8 +1195,8 @@
       "tipoff": "2026-12-01T00:00:00+00:00",
       "home": "CHA",
       "away": "WAS",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": -52.1,
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -187.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1310,8 +1310,8 @@
       "tipoff": "2026-12-01T00:00:00+00:00",
       "home": "DET",
       "away": "DEN",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": -52.1,
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -187.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1485,8 +1485,8 @@
       "tipoff": "2026-12-01T00:30:00+00:00",
       "home": "BKN",
       "away": "OKC",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": -22.1,
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -157.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1640,8 +1640,8 @@
       "tipoff": "2026-12-01T00:30:00+00:00",
       "home": "HOU",
       "away": "LAL",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": -22.1,
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -157.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1714,8 +1714,8 @@
       "tipoff": "2026-12-01T01:00:00+00:00",
       "home": "DAL",
       "away": "BOS",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": 7.9,
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -127.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1839,8 +1839,8 @@
       "tipoff": "2026-12-01T01:00:00+00:00",
       "home": "MIL",
       "away": "SAS",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": 7.9,
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -127.8,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -1974,24 +1974,14 @@
       "tipoff": "2026-12-01T03:00:00+00:00",
       "home": "SAC",
       "away": "NOP",
-      "checked_at": "2026-12-01T00:52:04.418526+00:00",
-      "minutes_before_tipoff": 127.9,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-01T03:07:48.535684+00:00",
+      "minutes_before_tipoff": -7.8,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Darius Acuff",
-          "team": "SAC"
-        },
-        {
-          "name": "Emanuel Sharp",
-          "team": "SAC"
-        },
-        {
-          "name": "De'Andre Hunter",
           "team": "SAC"
         },
         {
@@ -1999,21 +1989,29 @@
           "team": "SAC"
         },
         {
+          "name": "De'Andre Hunter",
+          "team": "SAC"
+        },
+        {
+          "name": "Precious Achiuwa",
+          "team": "SAC"
+        },
+        {
           "name": "Domantas Sabonis",
           "team": "SAC"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Jeremiah Fears",
           "team": "NOP"
         },
         {
-          "name": "Jordan Poole",
+          "name": "Bryce McGowens",
           "team": "NOP"
         },
         {
-          "name": "Saddiq Bey",
+          "name": "Trendon Watford",
           "team": "NOP"
         },
         {
@@ -2021,10 +2019,12 @@
           "team": "NOP"
         },
         {
-          "name": "Karlo Matkovic",
+          "name": "DeAndre Jordan",
           "team": "NOP"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Zach LaVine",
