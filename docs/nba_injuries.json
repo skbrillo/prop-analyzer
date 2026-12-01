@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T01:56:08.553595+00:00",
+  "generated_at": "2026-12-01T03:44:07.204922+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 113,
+  "player_count": 112,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -36,10 +36,10 @@
     "WAS"
   ],
   "teams_count": 29,
-  "players_with_team": 113,
+  "players_with_team": 112,
   "players_without_team": 0,
   "status_counts": {
-    "O": 94,
+    "O": 93,
     "T": 18,
     "U": 1
   },
@@ -735,17 +735,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-10-29T18:33Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541725",
-      "name": "Bennedict Mathurin",
-      "team": "NOP",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-11-30T20:26Z",
       "team_match": "feed"
     },
     {
