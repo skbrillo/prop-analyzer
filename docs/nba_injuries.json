@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T18:34:58.902583+00:00",
+  "generated_at": "2026-12-01T20:45:56.802743+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 113,
+  "player_count": 114,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -36,11 +36,11 @@
     "WAS"
   ],
   "teams_count": 29,
-  "players_with_team": 113,
+  "players_with_team": 114,
   "players_without_team": 0,
   "status_counts": {
-    "T": 33,
-    "O": 79,
+    "T": 30,
+    "O": 83,
     "U": 1
   },
   "players": [
@@ -196,6 +196,17 @@
       "raw_status": "Out",
       "reason": "Hand | out",
       "date": "2026-11-12T21:35Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61716",
+      "name": "Norchad Omier",
+      "team": "CLE",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Surgery | Foot | out",
+      "date": "2026-12-01T19:07Z",
       "team_match": "feed"
     },
     {
@@ -475,24 +486,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61707",
-      "name": "Fred VanVleet",
+      "injury_record_id": "541910",
+      "name": "Isaiah Crawford",
       "team": "HOU",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Rest | day-to-day",
-      "date": "2026-12-01T14:42Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Not Specified | Knee | out",
+      "date": "2026-12-01T19:05Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "-61706",
-      "name": "Isaiah Crawford",
+      "injury_record_id": "541908",
+      "name": "Fred VanVleet",
       "team": "HOU",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Not Specified | Knee | day-to-day",
-      "date": "2026-12-01T06:07Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Rest | out",
+      "date": "2026-12-01T19:02Z",
       "team_match": "feed"
     },
     {
@@ -541,13 +552,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541783",
+      "injury_record_id": "541909",
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Toe | day-to-day",
-      "date": "2026-12-01T00:03Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Toe | out",
+      "date": "2026-12-01T19:05Z",
       "team_match": "feed"
     },
     {
@@ -805,6 +816,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541907",
+      "name": "Josh Hart",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Calf | out",
+      "date": "2026-12-01T18:42Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541906",
       "name": "Jordan Clarkson",
       "team": "NYK",
@@ -812,17 +834,6 @@
       "raw_status": "Out",
       "reason": "Foot | out",
       "date": "2026-12-01T18:24Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61711",
-      "name": "Josh Hart",
-      "team": "NYK",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Calf | out",
-      "date": "2026-12-01T18:19Z",
       "team_match": "feed"
     },
     {
