@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T23:17:51.279588+00:00",
+  "generated_at": "2026-12-01T00:13:32.748537+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 115,
+  "player_count": 113,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -36,11 +36,11 @@
     "WAS"
   ],
   "teams_count": 29,
-  "players_with_team": 115,
+  "players_with_team": 113,
   "players_without_team": 0,
   "status_counts": {
-    "O": 90,
-    "T": 24,
+    "O": 91,
+    "T": 21,
     "U": 1
   },
   "players": [
@@ -123,13 +123,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541537",
+      "injury_record_id": "541768",
       "name": "Moritz Wagner",
       "team": "BKN",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Knee | out",
-      "date": "2026-11-29T22:13Z",
+      "date": "2026-11-30T23:18Z",
       "team_match": "feed"
     },
     {
@@ -343,35 +343,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "541690",
+      "injury_record_id": "541776",
       "name": "Paul Reed",
-      "team": "DET",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Wrist | day-to-day",
-      "date": "2026-11-30T18:35Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541688",
-      "name": "Kevin Huerter",
-      "team": "DET",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Bruise | Calf | day-to-day",
-      "date": "2026-11-30T18:32Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541682",
-      "name": "Duncan Robinson",
       "team": "DET",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Strain | Quadriceps | out",
-      "date": "2026-11-30T18:27Z",
+      "reason": "Sprain | Wrist | out",
+      "date": "2026-11-30T23:50Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541774",
+      "name": "Kevin Huerter",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Calf | out",
+      "date": "2026-11-30T23:48Z",
       "team_match": "feed"
     },
     {
@@ -1142,17 +1131,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Achilles | out",
       "date": "2026-10-21T04:22Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541715",
-      "name": "Keldon Johnson",
-      "team": "SAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-11-30T19:41Z",
       "team_match": "feed"
     },
     {
