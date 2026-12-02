@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T02:09:43.749941+00:00",
+  "generated_at": "2026-12-02T04:23:45.298042+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 99,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 99,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
-    "O": 85,
+    "O": 87,
     "T": 13,
     "U": 1
   },
@@ -437,6 +437,17 @@
       "raw_status": "Out",
       "reason": "Rest | out",
       "date": "2026-12-01T19:02Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541975",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Rest | out",
+      "date": "2026-12-02T03:33Z",
       "team_match": "feed"
     },
     {
@@ -892,6 +903,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541969",
+      "name": "Chris Youngblood",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Heel | out",
+      "date": "2026-12-02T02:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541912",
       "name": "Robert Williams III",
       "team": "POR",
@@ -899,17 +921,6 @@
       "raw_status": "Out",
       "reason": "Illness | out",
       "date": "2026-12-01T21:03Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541790",
-      "name": "Chris Youngblood",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Bruise | Heel | out",
-      "date": "2026-12-01T00:28Z",
       "team_match": "feed"
     },
     {
@@ -932,17 +943,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Calf | out",
       "date": "2026-12-01T00:21Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541785",
-      "name": "Deni Avdija",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Bruise | Quadriceps | day-to-day",
-      "date": "2026-12-01T00:19Z",
       "team_match": "feed"
     },
     {
@@ -1035,6 +1035,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61751",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-12-02T03:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541960",
       "name": "Kawhi Leonard",
       "team": "TOR",
@@ -1053,6 +1064,17 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-12-02T00:20Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "541976",
+      "name": "Josh Green",
+      "team": "UTA",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-02T03:43Z",
       "team_match": "feed"
     },
     {
