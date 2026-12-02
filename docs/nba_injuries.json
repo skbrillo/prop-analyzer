@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T19:31:32.228363+00:00",
+  "generated_at": "2026-12-02T21:37:16.376636+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 107,
+  "player_count": 111,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 107,
+  "players_with_team": 111,
   "players_without_team": 0,
   "status_counts": {
-    "O": 83,
-    "T": 23,
+    "O": 85,
+    "T": 25,
     "U": 1
   },
   "players": [
@@ -143,24 +143,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61760",
+      "injury_record_id": "542100",
       "name": "Leonard Miller",
       "team": "CHI",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Hamstring | day-to-day",
-      "date": "2026-12-02T14:57Z",
+      "date": "2026-12-02T20:21Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541730",
+      "injury_record_id": "542099",
       "name": "Norman Powell",
       "team": "CHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-11-30T20:39Z",
+      "date": "2026-12-02T20:19Z",
       "team_match": "feed"
     },
     {
@@ -308,6 +308,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542098",
+      "name": "Jalen Duren",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-02T20:03Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542072",
       "name": "Cade Cunningham",
       "team": "DET",
@@ -315,17 +326,6 @@
       "raw_status": "Out",
       "reason": "Knee | out",
       "date": "2026-12-02T18:05Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541956",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-12-01T23:53Z",
       "team_match": "feed"
     },
     {
@@ -484,13 +484,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61761",
+      "injury_record_id": "-61787",
       "name": "Yanic Konan Niederhauser",
+      "team": "LAC",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Toe | out",
+      "date": "2026-12-02T21:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542105",
+      "name": "Rui Hachimura",
       "team": "LAC",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Soreness | Toe | day-to-day",
-      "date": "2026-12-02T14:57Z",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-12-02T21:20Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542104",
+      "name": "Brandon Ingram",
+      "team": "LAC",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Achilles | out",
+      "date": "2026-12-02T21:18Z",
       "team_match": "feed"
     },
     {
@@ -612,6 +634,17 @@
       "raw_status": "Out",
       "reason": "Sprain | Knee | out",
       "date": "2026-11-30T19:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542103",
+      "name": "Rudy Gobert",
+      "team": "MIN",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Foot | day-to-day",
+      "date": "2026-12-02T21:04Z",
       "team_match": "feed"
     },
     {
@@ -935,6 +968,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542101",
+      "name": "Jalen Green",
+      "team": "PHX",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-02T20:23Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "532554",
       "name": "Mark Williams",
       "team": "PHX",
@@ -1177,6 +1221,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542102",
+      "name": "Tristan Vukcevic",
+      "team": "WAS",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Pinched Nerve | Hip | out",
+      "date": "2026-12-02T20:48Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61606",
       "name": "Felix Okpara",
       "team": "WAS",
@@ -1184,17 +1239,6 @@
       "raw_status": "Suspension",
       "reason": "Suspension",
       "date": "2026-11-29T22:24Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "540691",
-      "name": "Tristan Vukcevic",
-      "team": "WAS",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Pinched Nerve | Hip | out",
-      "date": "2026-11-23T22:10Z",
       "team_match": "feed"
     },
     {
