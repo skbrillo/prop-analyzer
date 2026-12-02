@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T15:37:53.458344+00:00",
+  "generated_at": "2026-12-02T17:33:13.472515+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 99,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 99,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
     "O": 74,
-    "T": 24,
+    "T": 26,
     "U": 1
   },
   "players": [
@@ -441,6 +441,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "541999",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Surgery | Knee | out",
+      "date": "2026-12-02T15:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541975",
       "name": "Tyrese Haliburton",
       "team": "IND",
@@ -448,17 +459,6 @@
       "raw_status": "Out",
       "reason": "Rest | out",
       "date": "2026-12-02T03:33Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61537",
-      "name": "Johnny Furphy",
-      "team": "IND",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Surgery | Knee | out",
-      "date": "2026-11-28T22:22Z",
       "team_match": "feed"
     },
     {
@@ -584,6 +584,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61768",
+      "name": "Cormac Ryan",
+      "team": "MIL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Ankle | day-to-day",
+      "date": "2026-12-02T16:01Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "541939",
       "name": "Jaime Jaquez Jr.",
       "team": "MIL",
@@ -606,13 +617,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541762",
+      "injury_record_id": "542012",
       "name": "LaMelo Ball",
       "team": "MIN",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Ankle | out",
-      "date": "2026-11-30T22:49Z",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-02T15:51Z",
       "team_match": "feed"
     },
     {
@@ -646,6 +657,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-10-29T18:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61767",
+      "name": "Malik Dia",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hip | day-to-day",
+      "date": "2026-12-02T15:47Z",
       "team_match": "feed"
     },
     {
