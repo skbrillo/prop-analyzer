@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:06:03.775439+00:00",
+  "generated_at": "2026-12-03T08:35:21.117377+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -38,8 +38,8 @@
   "players_with_team": 108,
   "players_without_team": 0,
   "status_counts": {
-    "O": 79,
-    "T": 28,
+    "O": 76,
+    "T": 31,
     "U": 1
   },
   "players": [
@@ -617,13 +617,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542158",
+      "injury_record_id": "-61831",
       "name": "Rudy Gobert",
       "team": "MIN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Foot | out",
-      "date": "2026-12-03T02:09Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Foot | day-to-day",
+      "date": "2026-12-03T06:04Z",
       "team_match": "feed"
     },
     {
@@ -672,6 +672,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61822",
+      "name": "Herbert Jones",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Tendinitis | Knee | day-to-day",
+      "date": "2026-12-03T05:52Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61821",
       "name": "Bennedict Mathurin",
       "team": "NOP",
@@ -690,17 +701,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Illness | day-to-day",
       "date": "2026-12-03T05:51Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542089",
-      "name": "Herbert Jones",
-      "team": "NOP",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Tendinitis | Knee | out",
-      "date": "2026-12-02T18:53Z",
       "team_match": "feed"
     },
     {
@@ -1046,13 +1046,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541938",
+      "injury_record_id": "-61828",
       "name": "Stephon Castle",
       "team": "SAS",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hip | out",
-      "date": "2026-12-01T23:16Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hip | day-to-day",
+      "date": "2026-12-03T05:54Z",
       "team_match": "feed"
     },
     {
