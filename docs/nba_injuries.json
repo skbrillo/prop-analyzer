@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T21:35:05.762219+00:00",
+  "generated_at": "2026-12-03T23:21:26.054196+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 105,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 105,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
     "O": 76,
-    "T": 28,
+    "T": 24,
     "U": 1
   },
   "players": [
@@ -199,35 +199,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61826",
+      "injury_record_id": "542309",
       "name": "Marcus Sasser",
       "team": "DAL",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Leg | day-to-day",
-      "date": "2026-12-03T05:53Z",
+      "date": "2026-12-03T22:51Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "-61824",
+      "injury_record_id": "542308",
       "name": "Caleb Martin",
       "team": "DAL",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-03T05:53Z",
+      "date": "2026-12-03T22:50Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "541946",
+      "injury_record_id": "542307",
       "name": "Tobi Lawal",
       "team": "DAL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Groin | out",
-      "date": "2026-12-01T23:31Z",
+      "date": "2026-12-03T22:48Z",
       "team_match": "feed"
     },
     {
@@ -848,57 +848,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61815",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Foot | day-to-day",
-      "date": "2026-12-03T05:37Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61814",
-      "name": "Dominick Barlow",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-12-03T05:37Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61813",
-      "name": "LeBron James",
-      "team": "PHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-12-03T05:36Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542076",
+      "injury_record_id": "542305",
       "name": "Dean Wade",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Hamstring | out",
-      "date": "2026-12-02T18:11Z",
+      "date": "2026-12-03T22:07Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "542074",
+      "injury_record_id": "542302",
       "name": "Jaylen Brown",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Hamstring | out",
-      "date": "2026-12-02T18:09Z",
+      "date": "2026-12-03T22:04Z",
       "team_match": "feed"
     },
     {
@@ -1009,17 +976,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Achilles | out",
       "date": "2026-10-21T04:22Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61828",
-      "name": "Stephon Castle",
-      "team": "SAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hip | day-to-day",
-      "date": "2026-12-03T05:54Z",
       "team_match": "feed"
     },
     {
