@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T23:29:06.874890+00:00",
+  "generated_at": "2026-12-03T01:24:08.067051+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 107,
+  "player_count": 103,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 107,
+  "players_with_team": 103,
   "players_without_team": 0,
   "status_counts": {
-    "O": 86,
-    "T": 20,
+    "O": 92,
+    "T": 10,
     "U": 1
   },
   "players": [
@@ -209,13 +209,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61791",
+      "injury_record_id": "542117",
       "name": "Caleb Martin",
       "team": "DAL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-12-02T23:15Z",
+      "date": "2026-12-02T23:18Z",
       "team_match": "feed"
     },
     {
@@ -572,17 +572,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541939",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-12-01T23:17Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541707",
       "name": "Myles Turner",
       "team": "MIL",
@@ -649,17 +638,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "542093",
-      "name": "Yves Missi",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-12-02T18:58Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "542091",
       "name": "Bennedict Mathurin",
       "team": "NOP",
@@ -693,17 +671,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541925",
-      "name": "Trey Murphy III",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Knee | day-to-day",
-      "date": "2026-12-01T22:35Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "-61417",
       "name": "Julian Reese",
       "team": "NOP",
@@ -726,13 +693,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542108",
-      "name": "Josh Hart",
+      "injury_record_id": "542126",
+      "name": "Karl-Anthony Towns",
       "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Calf | day-to-day",
-      "date": "2026-12-02T22:34Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Achilles | out",
+      "date": "2026-12-03T00:00Z",
       "team_match": "feed"
     },
     {
@@ -924,13 +891,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542101",
+      "injury_record_id": "542133",
       "name": "Jalen Green",
       "team": "PHX",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-02T20:23Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-12-03T00:25Z",
       "team_match": "feed"
     },
     {
@@ -946,23 +913,34 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61804",
+      "name": "Yang Hansen",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-03T01:13Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542146",
+      "name": "Damian Lillard",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Calf | out",
+      "date": "2026-12-03T01:11Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61764",
       "name": "Robert Williams III",
       "team": "POR",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Illness | day-to-day",
-      "date": "2026-12-02T14:58Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61763",
-      "name": "Yang Hansen",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
       "date": "2026-12-02T14:58Z",
       "team_match": "feed"
     },
@@ -975,17 +953,6 @@
       "raw_status": "Out",
       "reason": "Bruise | Heel | out",
       "date": "2026-12-02T02:18Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541787",
-      "name": "Damian Lillard",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Calf | out",
-      "date": "2026-12-01T00:21Z",
       "team_match": "feed"
     },
     {
@@ -1045,17 +1012,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541937",
-      "name": "Julian Champagnie",
-      "team": "SAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-12-01T23:15Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541502",
       "name": "Tobias Harris",
       "team": "SAS",
@@ -1078,6 +1034,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542127",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Knee | out",
+      "date": "2026-12-03T00:02Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542082",
       "name": "Collin Murray-Boyles",
       "team": "TOR",
@@ -1095,17 +1062,6 @@
       "status": "O",
       "raw_status": "Out",
       "reason": "Foot | out",
-      "date": "2026-12-02T18:15Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542080",
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
       "date": "2026-12-02T18:15Z",
       "team_match": "feed"
     },
@@ -1133,24 +1089,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61765",
-      "name": "Svi Mykhailiuk",
+      "injury_record_id": "542147",
+      "name": "Josh Green",
       "team": "UTA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Strain | Calf | day-to-day",
-      "date": "2026-12-02T14:59Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-03T01:12Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "-61759",
-      "name": "Josh Green",
+      "injury_record_id": "542145",
+      "name": "Svi Mykhailiuk",
       "team": "UTA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-02T14:57Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Calf | out",
+      "date": "2026-12-03T01:05Z",
       "team_match": "feed"
     },
     {
