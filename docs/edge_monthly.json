@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:39:42.629973+00:00",
+  "generated_at": "2026-12-03T11:15:20.619979+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -4261,7 +4261,126 @@
       ]
     }
   },
-  "preview_months": {},
+  "preview_months": {
+    "2026-12": {
+      "summary": {
+        "picks": 5,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "dnp": 0,
+        "invalid": 0,
+        "pending": 5,
+        "settled": 0,
+        "win_rate": null,
+        "roi": null,
+        "profit_units": 0
+      },
+      "days": [
+        {
+          "date": "2026-12-03",
+          "picks": 5,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 5,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        }
+      ],
+      "picks": [
+        {
+          "date": "2026-12-03",
+          "rank": 1,
+          "player": "Bilal Coulibaly",
+          "team": "Washington Wizards",
+          "opponent": "Miami Heat",
+          "market": "Rebounds",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 115,
+          "edge_score": 72.8,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-03T11:15:20.109300+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-03",
+          "rank": 2,
+          "player": "AJ Dybantsa",
+          "team": "Washington Wizards",
+          "opponent": "Miami Heat",
+          "market": "Assists",
+          "side": "Over",
+          "line": 3.5,
+          "odds": 130,
+          "edge_score": 67.9,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-03T11:15:20.109300+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-03",
+          "rank": 3,
+          "player": "Klay Thompson",
+          "team": "Miami Heat",
+          "opponent": "Washington Wizards",
+          "market": "Assists",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 128,
+          "edge_score": 67.5,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-03T11:15:20.109300+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-03",
+          "rank": 4,
+          "player": "Anthony Davis",
+          "team": "Washington Wizards",
+          "opponent": "Miami Heat",
+          "market": "Points",
+          "side": "Over",
+          "line": 23.5,
+          "odds": -104,
+          "edge_score": 58.0,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-03T11:15:20.109300+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-03",
+          "rank": 5,
+          "player": "Meleek Thomas",
+          "team": "Cleveland Cavaliers",
+          "opponent": "Chicago Bulls",
+          "market": "Points",
+          "side": "Over",
+          "line": 10.5,
+          "odds": -107,
+          "edge_score": 50.0,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-03T11:15:20.109300+00:00",
+          "official": false
+        }
+      ]
+    }
+  },
   "archive_audit": [
     {
       "date": "2026-11-11",
