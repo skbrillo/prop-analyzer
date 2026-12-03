@@ -55,6 +55,7 @@ tbody tr:hover{background:#1d3048}
 <div class="head"><h2>NFL Receiver Model — Paper Trading (WR &amp; TE)</h2><span id="model-status" class="muted">Loading model...</span></div>
 <div class="tablewrap"><table><thead><tr><th>Splits</th><th>Picks</th><th>W-L</th><th>Win rate</th><th>Units</th><th title="Line or price moved toward the pick by the close (Overs: line up / price shorter; Unders: line down). Picks with no movement are left out.">Moved our way</th><th>Beat the close</th><th>Avg CLV</th><th>Pending</th></tr></thead><tbody id="compare"></tbody></table></div>
 <div class="controls"><select id="model-ver" aria-label="Model version"></select></div>
+<div class="controls"><select id="pick-week" aria-label="Which picks"><option value="this">This week's picks</option><option value="past">Past weeks</option><option value="all">All picks</option></select> <span id="pick-week-note" class="muted"></span></div>
 <div class="cards" id="record"></div>
 <div class="tablewrap"><table><thead id="picks-head"><tr><th data-key="commence_time">Kickoff</th><th data-key="wx_wind" title="Kickoff forecast at the stadium: temperature and strongest wind. ⚠ = wind 15+ mph (or gusts 25+), rain/snow likely, or 25°F or colder. Sorts by wind.">Weather</th><th data-key="game_total" title="Game total (DraftKings) and its rank among this week's games, 1 = highest. Hover for both teams' offense / defense ranks and over-under records.">Total</th><th data-key="player">Player</th><th data-key="market_label">Market</th><th data-key="side">Side</th><th data-key="book" title="Book with the best price when the pick locked">Book</th><th data-key="line">Line</th><th data-key="odds">Odds</th><th data-key="dk_odds" title="DraftKings' line and price for the same pick">DK</th><th data-key="hits_l5" title="Times he went OVER this line in his last 5 games (these count double in the model)">Over L5</th><th data-key="hits_l10" title="Times he went OVER this line in his last 10 games">Over L10</th><th data-key="tgt_l5" title="Receiving props: average targets in his last 5 games, his share of the team's targets, and ↑ / ↓ when that is 1+ target above / below his last-10 average. Hover for the game-by-game list.">Tgt L5</th><th data-key="def_delta" title="How players in his role (QB / RB / receiver) do against this defense this season vs their own normal, shrunk for small samples. Rank: 1 = toughest defense, 32 = easiest.">Vs D</th><th data-key="fp_proj" title="FantasyPros weekly projection. In brackets: the projection after correcting FantasyPros' usual gap to the books' lines (their yardage projections run about 20% above the lines). Counts as 5 games in the model.">FP Proj</th><th data-key="matchup_scale" title="Coverage / blitz matchup from Rotobot and Sharp Football: how his production per play vs man, zone and the blitz fits how often this defense plays man and blitzes. Held to ±8%. Only the top-50 WRs in the Rotobot export have splits; — = no data.">Cov / Blitz</th><th data-key="model_prob">Model %</th><th data-key="edge">Edge</th><th data-key="close_odds">Close</th><th data-key="price_clv">CLV</th><th data-key="actual">Actual</th><th data-key="result">Result</th></tr></thead><tbody id="picks"></tbody></table></div>
 <div class="note">Click any column heading to sort; click again to reverse.</div>
@@ -300,7 +301,14 @@ function renderModel(){
  for(const p of model.paper_picks||[]){const w=weather[p.event_id];p.wx_wind=w&&w.roof==="outdoor"&&w.wind_mph!=null?w.wind_mph:null;
   const mu=(model.matchups||{})[p.event_id];p.game_total=mu&&mu.total!=null?mu.total:null;
   if(p.tgt_l5==null){const cx=entry(p);if(cx&&cx.tgt_l5!=null)p.tgt_l5=cx.tgt_l5;}}
- const list=(model.paper_picks||[]).filter(p=>(p.model_version||"")===ver||(!p.model_version&&ver===(model.versions_order||[]).slice(-1)[0])).slice().sort(pickSorter());
+ const mine=(model.paper_picks||[]).filter(p=>(p.model_version||"")===ver||(!p.model_version&&ver===(model.versions_order||[]).slice(-1)[0]));
+ // NFL week = Tuesday through Monday night (local time).
+ const ws=new Date();ws.setHours(0,0,0,0);ws.setDate(ws.getDate()-((ws.getDay()+5)%7));
+ const isThis=p=>new Date(p.commence_time)>=ws||String(p.result||"pending")==="pending";
+ const mode=$("pick-week").value;
+ const list=mine.filter(p=>mode==="all"||(mode==="this")===isThis(p)).slice().sort(pickSorter());
+ const past=mine.filter(p=>!isThis(p)).length;
+ $("pick-week-note").textContent=mode==="this"?(past?past+" earlier picks are under Past weeks; the record above counts every week.":""):list.length+" picks";
  document.querySelectorAll("#picks-head th[data-key]").forEach(th=>{
   th.textContent=th.textContent.replace(/ [▲▼]$/,"")+(th.dataset.key===pickSort.key?(pickSort.asc?" ▲":" ▼"):"");
  });
@@ -308,7 +316,7 @@ function renderModel(){
   const tr=body.insertRow();const cell=(t,c="")=>{const td=tr.insertCell();td.textContent=t;if(c)td.className=c;return td;};
   const res=String(p.result||"pending");
   const over=p.side==="Over";
-  cell(kickoff(p.commence_time));
+  cell((isThis(p)?"":new Date(p.commence_time).toLocaleDateString("en-US",{month:"short",day:"numeric"})+" · ")+kickoff(p.commence_time));
   {const w=weather[p.event_id],td=tr.insertCell();td.textContent=wxShort(w);td.className=wxClass(w);td.title=wxDetail(w);}
   {const mu=(model.matchups||{})[p.event_id],td=tr.insertCell();
    td.textContent=mu&&mu.total!=null?mu.total+(mu.total_rank?" (#"+mu.total_rank+")":""):"—";
@@ -445,6 +453,7 @@ document.querySelectorAll("#picks-head th[data-key]").forEach(th=>{
  });
 });
 $("model-ver").addEventListener("change",e=>{ver=e.target.value;if(model){renderModel();render();}});
+$("pick-week").addEventListener("change",()=>{if(model)renderModel();});
 ["search","game","market","view"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",()=>board&&render()));
 load();
 </script>
