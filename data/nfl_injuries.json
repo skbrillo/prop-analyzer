@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T12:14:46+00:00",
+ "updated_at": "2026-12-03T17:56:52+00:00",
  "teams": {
   "Los Angeles Rams": "LAR",
   "Kansas City Chiefs": "KC",
@@ -473,6 +473,21 @@
   ],
   "JAX": [
    {
+    "player": "Brenton Strange",
+    "player_id": "4430539",
+    "status": "Questionable"
+   },
+   {
+    "player": "Parker Washington",
+    "player_id": "4432620",
+    "status": "Questionable"
+   },
+   {
+    "player": "Bhayshul Tuten",
+    "player_id": "4882093",
+    "status": "Questionable"
+   },
+   {
     "player": "Kaevon Merriweather",
     "player_id": "4360502",
     "status": "Questionable"
@@ -483,19 +498,19 @@
     "status": "Questionable"
    },
    {
-    "player": "B.J. Green II",
-    "player_id": "4875266",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Quintin Morris",
-    "player_id": "4244049",
+    "player": "Brenton Strange",
+    "player_id": "4430539",
     "status": "Questionable"
    },
    {
-    "player": "Jarrian Jones",
-    "player_id": "4426448",
-    "status": "Out"
+    "player": "Parker Washington",
+    "player_id": "4432620",
+    "status": "Questionable"
+   },
+   {
+    "player": "Bhayshul Tuten",
+    "player_id": "4882093",
+    "status": "Questionable"
    },
    {
     "player": "Kaevon Merriweather",
@@ -506,21 +521,6 @@
     "player": "Wyatt Milum",
     "player_id": "4431463",
     "status": "Questionable"
-   },
-   {
-    "player": "B.J. Green II",
-    "player_id": "4875266",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Quintin Morris",
-    "player_id": "4244049",
-    "status": "Questionable"
-   },
-   {
-    "player": "Jarrian Jones",
-    "player_id": "4426448",
-    "status": "Out"
    }
   ],
   "CLE": [
@@ -889,28 +889,8 @@
   ],
   "SF": [
    {
-    "player": "Siran Neal",
-    "player_id": "3057524",
-    "status": "Questionable"
-   },
-   {
-    "player": "DeForest Buckner",
-    "player_id": "2971282",
-    "status": "Questionable"
-   },
-   {
-    "player": "C.J. West",
-    "player_id": "4686308",
-    "status": "Questionable"
-   },
-   {
-    "player": "Upton Stout",
-    "player_id": "4565200",
-    "status": "Questionable"
-   },
-   {
-    "player": "Ji'Ayir Brown",
-    "player_id": "4693644",
+    "player": "Brock Purdy",
+    "player_id": "4361741",
     "status": "Questionable"
    },
    {
@@ -934,8 +914,28 @@
     "status": "Questionable"
    },
    {
-    "player": "Ji'Ayir Brown",
-    "player_id": "4693644",
+    "player": "Brock Purdy",
+    "player_id": "4361741",
+    "status": "Questionable"
+   },
+   {
+    "player": "Siran Neal",
+    "player_id": "3057524",
+    "status": "Questionable"
+   },
+   {
+    "player": "DeForest Buckner",
+    "player_id": "2971282",
+    "status": "Questionable"
+   },
+   {
+    "player": "C.J. West",
+    "player_id": "4686308",
+    "status": "Questionable"
+   },
+   {
+    "player": "Upton Stout",
+    "player_id": "4565200",
     "status": "Questionable"
    }
   ],
@@ -1149,11 +1149,6 @@
   ],
   "ARI": [
    {
-    "player": "Zachary Carter",
-    "player_id": "4240619",
-    "status": "Injured Reserve"
-   },
-   {
     "player": "Harrison Wallace III",
     "player_id": "4699354",
     "status": "Questionable"
@@ -1172,6 +1167,11 @@
     "player": "Carson Beck",
     "player_id": "4430841",
     "status": "Doubtful"
+   },
+   {
+    "player": "Jon Gaines II",
+    "player_id": "4367199",
+    "status": "Questionable"
    }
   ],
   "PHI": [
@@ -1332,6 +1332,11 @@
   ],
   "NE": [
    {
+    "player": "A.J. Brown",
+    "player_id": "4047646",
+    "status": "Injured Reserve"
+   },
+   {
     "player": "Carlton Davis III",
     "player_id": "3916923",
     "status": "Questionable"
@@ -1352,9 +1357,9 @@
     "status": "Injured Reserve"
    },
    {
-    "player": "Mack Hollins",
-    "player_id": "2991662",
-    "status": "Questionable"
+    "player": "A.J. Brown",
+    "player_id": "4047646",
+    "status": "Injured Reserve"
    },
    {
     "player": "Carlton Davis III",
@@ -1375,11 +1380,6 @@
     "player": "Romeo Doubs",
     "player_id": "4361432",
     "status": "Injured Reserve"
-   },
-   {
-    "player": "Mack Hollins",
-    "player_id": "2991662",
-    "status": "Questionable"
    }
   ],
   "BUF": [
@@ -1443,7 +1443,7 @@
    {
     "player": "DeShon Elliott",
     "player_id": "3929846",
-    "status": "Out"
+    "status": "Injured Reserve"
    },
    {
     "player": "Derrick Harmon",
@@ -1468,7 +1468,7 @@
    {
     "player": "DeShon Elliott",
     "player_id": "3929846",
-    "status": "Out"
+    "status": "Injured Reserve"
    },
    {
     "player": "Derrick Harmon",
