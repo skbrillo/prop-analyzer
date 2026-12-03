@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T01:24:08.067051+00:00",
+  "generated_at": "2026-12-03T03:57:51.326722+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 103,
+  "player_count": 106,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -17,6 +17,7 @@
     "HOU",
     "IND",
     "LAC",
+    "LAL",
     "MEM",
     "MIL",
     "MIN",
@@ -33,12 +34,12 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 27,
-  "players_with_team": 103,
+  "teams_count": 28,
+  "players_with_team": 106,
   "players_without_team": 0,
   "status_counts": {
-    "O": 92,
-    "T": 10,
+    "O": 96,
+    "T": 9,
     "U": 1
   },
   "players": [
@@ -396,6 +397,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542167",
+      "name": "Quenton Jackson",
+      "team": "IND",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Foot | day-to-day",
+      "date": "2026-12-03T03:10Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542085",
       "name": "Tyrese Haliburton",
       "team": "IND",
@@ -440,6 +452,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542154",
+      "name": "Rui Hachimura",
+      "team": "LAC",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Hamstring | out",
+      "date": "2026-12-03T01:44Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542106",
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
@@ -447,17 +470,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Toe | out",
       "date": "2026-12-02T21:23Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542105",
-      "name": "Rui Hachimura",
-      "team": "LAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-12-02T21:20Z",
       "team_match": "feed"
     },
     {
@@ -491,6 +503,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Shoulder | out",
       "date": "2026-08-26T20:04Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542166",
+      "name": "Matisse Thybulle",
+      "team": "LAL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Ribs | out",
+      "date": "2026-12-03T02:59Z",
       "team_match": "feed"
     },
     {
@@ -583,13 +606,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542103",
+      "injury_record_id": "542158",
       "name": "Rudy Gobert",
       "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Foot | day-to-day",
-      "date": "2026-12-02T21:04Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Foot | out",
+      "date": "2026-12-03T02:09Z",
       "team_match": "feed"
     },
     {
@@ -913,13 +936,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61804",
+      "injury_record_id": "542150",
+      "name": "Chris Youngblood",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Heel | out",
+      "date": "2026-12-03T01:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542149",
+      "name": "Robert Williams III",
+      "team": "POR",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-03T01:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542148",
       "name": "Yang Hansen",
       "team": "POR",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-12-03T01:13Z",
+      "date": "2026-12-03T01:15Z",
       "team_match": "feed"
     },
     {
@@ -931,28 +976,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Calf | out",
       "date": "2026-12-03T01:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61764",
-      "name": "Robert Williams III",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-02T14:58Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541969",
-      "name": "Chris Youngblood",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Bruise | Heel | out",
-      "date": "2026-12-02T02:18Z",
       "team_match": "feed"
     },
     {
@@ -1030,6 +1053,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-10-05T21:43Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542157",
+      "name": "Trayce Jackson-Davis",
+      "team": "TOR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-03T02:00Z",
       "team_match": "feed"
     },
     {
