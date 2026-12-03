@@ -157,13 +157,15 @@ def load():
             team = TEAMS.get(d.get("TEAM", "").strip())
             if team and num(d.get("WR %")) is not None and num(d.get("TE %")) is not None:
                 targets[team] = {"wr": num(d["WR %"]) / 100, "te": num(d["TE %"]) / 100}
-    rows = read_csv(first("*Snap_Count*.csv"))
-    if rows:
+    for path in sorted(RAW.glob("*Snap_Count*.csv")):   # Snap Count Analysis and/or Snap Count Leaders
+        rows = read_csv(path)
+        if not rows:
+            continue
         head = [h.strip().upper() for h in rows[0]]
         for r in rows[1:]:
             d = dict(zip(head, r))
             if d.get("PLAYER") and d.get("POS"):
-                positions[player_key(d["PLAYER"])] = d["POS"].strip().upper()
+                positions.setdefault(player_key(d["PLAYER"]), d["POS"].strip().upper())
     return {"receivers": rec, "defenses": defenses, "targets": targets, "positions": positions,
             "hash": fingerprint()}
 
