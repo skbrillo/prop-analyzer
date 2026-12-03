@@ -1,13 +1,13 @@
 {
   "model": "edge-v2-7pct-threshold",
-  "generated_at": "2026-12-03T18:51:00.896961+00:00",
+  "generated_at": "2026-12-03T22:42:53.595718+00:00",
   "prediction_model": "v7-live-injury-screen-experimental",
-  "prediction_generated_at": "2026-12-03T18:51:00.845290+00:00",
+  "prediction_generated_at": "2026-12-03T22:42:53.545385+00:00",
   "status": "experimental_not_validated",
   "warning": "Scores and probabilities are not calibrated. RotoWire lineup statuses may change.",
   "lineup_source": "RotoWire",
   "lineup_counts": {
-    "U": 63
+    "U": 79
   },
   "filters": {
     "minimum_ev": 0.02,
@@ -20,38 +20,745 @@
     "exclude_rotowire_out": true
   },
   "counts": {
-    "outcomes": 63,
-    "eligible": 0,
-    "rejected": 63,
-    "top25": 0,
-    "qualifying": 0
+    "outcomes": 79,
+    "eligible": 3,
+    "rejected": 76,
+    "top25": 3,
+    "qualifying": 3
   },
-  "top25": [],
-  "qualifying": [],
-  "eligible": [],
-  "rejected": [
+  "top25": [
     {
-      "player": "Jalen Smith",
-      "team": "Chicago Bulls",
-      "market": "Assists",
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
+      "team_abbr": "MIA",
+      "team_id": "14",
+      "opponent": "Washington Wizards",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "07:30 PM ET",
+      "commence_time": "2026-12-04T00:30:00Z",
+      "event_id": "834c6ceda16f032e4b99c3ec6d45fa0d",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "matchup": "Washington Wizards @ Miami Heat",
+      "home_spread": -10.5,
+      "away_spread": 10.5,
+      "game_total": 231.5,
+      "home_implied_total": 121.0,
+      "away_implied_total": 110.5,
+      "market": "Points",
+      "side": "Over",
+      "line": 13.5,
+      "odds": -123,
+      "projection": 17.31,
+      "probability": 0.6617,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.8038,
+      "market_probability_no_vig": 0.5197,
+      "sigma_estimate": 4.45,
+      "implied_probability": 0.5516,
+      "ev": 0.1997,
+      "minutes_reliability": "Stable",
+      "minutes_reliability_score": 79,
+      "minutes_sd_last10": 2.57,
+      "minutes_min_last10": 32.0,
+      "minutes_max_last10": 40.0,
+      "minutes_average_last10": 36.2,
+      "minutes_sample_last10": 10,
+      "last10": 9,
+      "sample_size": 20,
+      "minutes_projection": 36.6,
+      "per_minute_projection": 0.4595,
+      "minutes_last5": 36.8,
+      "minutes_last10": 36.2,
+      "minutes_long_term": 35.9,
+      "minutes_trend_adjustment": 0.18,
+      "opponent_factor": 1.032,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.032,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 118.73,
+      "league_defense_average": 112.26,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.5197,
+      "model_market_gap": 3.81,
+      "baseline_projection": 16.65,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 92.3,
+      "edge_ev": 0.1997,
+      "edge_probability_gap": 0.142,
+      "edge_projection_z": 0.856,
+      "edge_components": {
+        "ev": 30.0,
+        "market_gap": 23.7,
+        "projection": 12.8,
+        "minutes": 11.9,
+        "last10": 9.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified",
+      "rank": 1
+    },
+    {
+      "player": "Josh Okogie",
+      "team": "Utah Jazz",
+      "team_abbr": "UTA",
+      "team_id": "26",
+      "opponent": "Portland Trail Blazers",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "10:00 PM ET",
+      "commence_time": "2026-12-04T03:00:00Z",
+      "event_id": "d1a2d7f09413a9e41427f1f7526de389",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "matchup": "Utah Jazz @ Portland Trail Blazers",
+      "home_spread": -10.5,
+      "away_spread": 10.5,
+      "game_total": 226.5,
+      "home_implied_total": 118.5,
+      "away_implied_total": 108.0,
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 2.5,
+      "odds": 120,
+      "projection": 1.82,
+      "probability": 0.5193,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.6126,
+      "market_probability_no_vig": 0.426,
+      "sigma_estimate": 2.364,
+      "implied_probability": 0.4545,
+      "ev": 0.1425,
+      "minutes_reliability": "Moderate",
+      "minutes_reliability_score": 55,
+      "minutes_sd_last10": 5.38,
+      "minutes_min_last10": 9.0,
+      "minutes_max_last10": 27.0,
+      "minutes_average_last10": 17.4,
+      "minutes_sample_last10": 10,
+      "last10": 8,
+      "sample_size": 21,
+      "minutes_projection": 15.1,
+      "per_minute_projection": 0.1128,
+      "minutes_last5": 14.2,
+      "minutes_last10": 17.4,
+      "minutes_long_term": 18.0,
+      "minutes_trend_adjustment": -0.96,
+      "opponent_factor": 1.0088,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.0088,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 44.13,
+      "league_defense_average": 43.45,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.426,
+      "model_market_gap": -0.68,
+      "baseline_projection": 2.12,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 62.5,
+      "edge_ev": 0.1425,
+      "edge_probability_gap": 0.0933,
+      "edge_projection_z": 0.288,
+      "edge_components": {
+        "ev": 21.4,
+        "market_gap": 15.6,
+        "projection": 4.3,
+        "minutes": 8.2,
+        "last10": 8.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified",
+      "rank": 2
+    },
+    {
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
+      "team_abbr": "CLE",
+      "team_id": "5",
+      "opponent": "Chicago Bulls",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "08:10 PM ET",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "event_id": "bf6bcf9226a7ef7677e3e4943386abb9",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "matchup": "Cleveland Cavaliers @ Chicago Bulls",
+      "home_spread": 4.5,
+      "away_spread": -4.5,
+      "game_total": 235.5,
+      "home_implied_total": 115.5,
+      "away_implied_total": 120.0,
+      "market": "Rebounds",
       "side": "Over",
       "line": 2.5,
+      "odds": 107,
+      "projection": 2.95,
+      "probability": 0.5234,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.5946,
+      "market_probability_no_vig": 0.4523,
+      "sigma_estimate": 1.887,
+      "implied_probability": 0.4831,
+      "ev": 0.0835,
+      "minutes_reliability": "Moderate",
+      "minutes_reliability_score": 61,
+      "minutes_sd_last10": 4.65,
+      "minutes_min_last10": 13.0,
+      "minutes_max_last10": 29.0,
+      "minutes_average_last10": 23.1,
+      "minutes_sample_last10": 10,
+      "last10": 6,
+      "sample_size": 15,
+      "minutes_projection": 24.3,
+      "per_minute_projection": 0.121,
+      "minutes_last5": 24.6,
+      "minutes_last10": 23.1,
+      "minutes_long_term": 23.6,
+      "minutes_trend_adjustment": 0.45,
+      "opponent_factor": 1.0136,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.0136,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 44.47,
+      "league_defense_average": 43.41,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.4523,
+      "model_market_gap": 0.45,
+      "baseline_projection": 2.82,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
       "lineup_status": "U",
-      "reasons": [
-        "volatile_minutes"
-      ]
+      "edge_score": 48.1,
+      "edge_ev": 0.0834,
+      "edge_probability_gap": 0.0711,
+      "edge_projection_z": 0.238,
+      "edge_components": {
+        "ev": 12.5,
+        "market_gap": 11.8,
+        "projection": 3.6,
+        "minutes": 9.2,
+        "last10": 6.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified",
+      "rank": 3
+    }
+  ],
+  "qualifying": [
+    {
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
+      "team_abbr": "MIA",
+      "team_id": "14",
+      "opponent": "Washington Wizards",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "07:30 PM ET",
+      "commence_time": "2026-12-04T00:30:00Z",
+      "event_id": "834c6ceda16f032e4b99c3ec6d45fa0d",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "matchup": "Washington Wizards @ Miami Heat",
+      "home_spread": -10.5,
+      "away_spread": 10.5,
+      "game_total": 231.5,
+      "home_implied_total": 121.0,
+      "away_implied_total": 110.5,
+      "market": "Points",
+      "side": "Over",
+      "line": 13.5,
+      "odds": -123,
+      "projection": 17.31,
+      "probability": 0.6617,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.8038,
+      "market_probability_no_vig": 0.5197,
+      "sigma_estimate": 4.45,
+      "implied_probability": 0.5516,
+      "ev": 0.1997,
+      "minutes_reliability": "Stable",
+      "minutes_reliability_score": 79,
+      "minutes_sd_last10": 2.57,
+      "minutes_min_last10": 32.0,
+      "minutes_max_last10": 40.0,
+      "minutes_average_last10": 36.2,
+      "minutes_sample_last10": 10,
+      "last10": 9,
+      "sample_size": 20,
+      "minutes_projection": 36.6,
+      "per_minute_projection": 0.4595,
+      "minutes_last5": 36.8,
+      "minutes_last10": 36.2,
+      "minutes_long_term": 35.9,
+      "minutes_trend_adjustment": 0.18,
+      "opponent_factor": 1.032,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.032,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 118.73,
+      "league_defense_average": 112.26,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.5197,
+      "model_market_gap": 3.81,
+      "baseline_projection": 16.65,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 92.3,
+      "edge_ev": 0.1997,
+      "edge_probability_gap": 0.142,
+      "edge_projection_z": 0.856,
+      "edge_components": {
+        "ev": 30.0,
+        "market_gap": 23.7,
+        "projection": 12.8,
+        "minutes": 11.9,
+        "last10": 9.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified",
+      "rank": 1
     },
     {
-      "player": "Bam Adebayo",
-      "team": "Miami Heat",
-      "market": "Assists",
-      "side": "Over",
-      "line": 3.5,
+      "player": "Josh Okogie",
+      "team": "Utah Jazz",
+      "team_abbr": "UTA",
+      "team_id": "26",
+      "opponent": "Portland Trail Blazers",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "10:00 PM ET",
+      "commence_time": "2026-12-04T03:00:00Z",
+      "event_id": "d1a2d7f09413a9e41427f1f7526de389",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "matchup": "Utah Jazz @ Portland Trail Blazers",
+      "home_spread": -10.5,
+      "away_spread": 10.5,
+      "game_total": 226.5,
+      "home_implied_total": 118.5,
+      "away_implied_total": 108.0,
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 2.5,
+      "odds": 120,
+      "projection": 1.82,
+      "probability": 0.5193,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.6126,
+      "market_probability_no_vig": 0.426,
+      "sigma_estimate": 2.364,
+      "implied_probability": 0.4545,
+      "ev": 0.1425,
+      "minutes_reliability": "Moderate",
+      "minutes_reliability_score": 55,
+      "minutes_sd_last10": 5.38,
+      "minutes_min_last10": 9.0,
+      "minutes_max_last10": 27.0,
+      "minutes_average_last10": 17.4,
+      "minutes_sample_last10": 10,
+      "last10": 8,
+      "sample_size": 21,
+      "minutes_projection": 15.1,
+      "per_minute_projection": 0.1128,
+      "minutes_last5": 14.2,
+      "minutes_last10": 17.4,
+      "minutes_long_term": 18.0,
+      "minutes_trend_adjustment": -0.96,
+      "opponent_factor": 1.0088,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.0088,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 44.13,
+      "league_defense_average": 43.45,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.426,
+      "model_market_gap": -0.68,
+      "baseline_projection": 2.12,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
       "lineup_status": "U",
-      "reasons": [
-        "volatile_minutes"
-      ]
+      "edge_score": 62.5,
+      "edge_ev": 0.1425,
+      "edge_probability_gap": 0.0933,
+      "edge_projection_z": 0.288,
+      "edge_components": {
+        "ev": 21.4,
+        "market_gap": 15.6,
+        "projection": 4.3,
+        "minutes": 8.2,
+        "last10": 8.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified",
+      "rank": 2
     },
+    {
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
+      "team_abbr": "CLE",
+      "team_id": "5",
+      "opponent": "Chicago Bulls",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "08:10 PM ET",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "event_id": "bf6bcf9226a7ef7677e3e4943386abb9",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "matchup": "Cleveland Cavaliers @ Chicago Bulls",
+      "home_spread": 4.5,
+      "away_spread": -4.5,
+      "game_total": 235.5,
+      "home_implied_total": 115.5,
+      "away_implied_total": 120.0,
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "odds": 107,
+      "projection": 2.95,
+      "probability": 0.5234,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.5946,
+      "market_probability_no_vig": 0.4523,
+      "sigma_estimate": 1.887,
+      "implied_probability": 0.4831,
+      "ev": 0.0835,
+      "minutes_reliability": "Moderate",
+      "minutes_reliability_score": 61,
+      "minutes_sd_last10": 4.65,
+      "minutes_min_last10": 13.0,
+      "minutes_max_last10": 29.0,
+      "minutes_average_last10": 23.1,
+      "minutes_sample_last10": 10,
+      "last10": 6,
+      "sample_size": 15,
+      "minutes_projection": 24.3,
+      "per_minute_projection": 0.121,
+      "minutes_last5": 24.6,
+      "minutes_last10": 23.1,
+      "minutes_long_term": 23.6,
+      "minutes_trend_adjustment": 0.45,
+      "opponent_factor": 1.0136,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.0136,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 44.47,
+      "league_defense_average": 43.41,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.4523,
+      "model_market_gap": 0.45,
+      "baseline_projection": 2.82,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 48.1,
+      "edge_ev": 0.0834,
+      "edge_probability_gap": 0.0711,
+      "edge_projection_z": 0.238,
+      "edge_components": {
+        "ev": 12.5,
+        "market_gap": 11.8,
+        "projection": 3.6,
+        "minutes": 9.2,
+        "last10": 6.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified",
+      "rank": 3
+    }
+  ],
+  "eligible": [
+    {
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
+      "team_abbr": "MIA",
+      "team_id": "14",
+      "opponent": "Washington Wizards",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "07:30 PM ET",
+      "commence_time": "2026-12-04T00:30:00Z",
+      "event_id": "834c6ceda16f032e4b99c3ec6d45fa0d",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "matchup": "Washington Wizards @ Miami Heat",
+      "home_spread": -10.5,
+      "away_spread": 10.5,
+      "game_total": 231.5,
+      "home_implied_total": 121.0,
+      "away_implied_total": 110.5,
+      "market": "Points",
+      "side": "Over",
+      "line": 13.5,
+      "odds": -123,
+      "projection": 17.31,
+      "probability": 0.6617,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.8038,
+      "market_probability_no_vig": 0.5197,
+      "sigma_estimate": 4.45,
+      "implied_probability": 0.5516,
+      "ev": 0.1997,
+      "minutes_reliability": "Stable",
+      "minutes_reliability_score": 79,
+      "minutes_sd_last10": 2.57,
+      "minutes_min_last10": 32.0,
+      "minutes_max_last10": 40.0,
+      "minutes_average_last10": 36.2,
+      "minutes_sample_last10": 10,
+      "last10": 9,
+      "sample_size": 20,
+      "minutes_projection": 36.6,
+      "per_minute_projection": 0.4595,
+      "minutes_last5": 36.8,
+      "minutes_last10": 36.2,
+      "minutes_long_term": 35.9,
+      "minutes_trend_adjustment": 0.18,
+      "opponent_factor": 1.032,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.032,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 118.73,
+      "league_defense_average": 112.26,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.5197,
+      "model_market_gap": 3.81,
+      "baseline_projection": 16.65,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 92.3,
+      "edge_ev": 0.1997,
+      "edge_probability_gap": 0.142,
+      "edge_projection_z": 0.856,
+      "edge_components": {
+        "ev": 30.0,
+        "market_gap": 23.7,
+        "projection": 12.8,
+        "minutes": 11.9,
+        "last10": 9.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified"
+    },
+    {
+      "player": "Josh Okogie",
+      "team": "Utah Jazz",
+      "team_abbr": "UTA",
+      "team_id": "26",
+      "opponent": "Portland Trail Blazers",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "10:00 PM ET",
+      "commence_time": "2026-12-04T03:00:00Z",
+      "event_id": "d1a2d7f09413a9e41427f1f7526de389",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "matchup": "Utah Jazz @ Portland Trail Blazers",
+      "home_spread": -10.5,
+      "away_spread": 10.5,
+      "game_total": 226.5,
+      "home_implied_total": 118.5,
+      "away_implied_total": 108.0,
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 2.5,
+      "odds": 120,
+      "projection": 1.82,
+      "probability": 0.5193,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.6126,
+      "market_probability_no_vig": 0.426,
+      "sigma_estimate": 2.364,
+      "implied_probability": 0.4545,
+      "ev": 0.1425,
+      "minutes_reliability": "Moderate",
+      "minutes_reliability_score": 55,
+      "minutes_sd_last10": 5.38,
+      "minutes_min_last10": 9.0,
+      "minutes_max_last10": 27.0,
+      "minutes_average_last10": 17.4,
+      "minutes_sample_last10": 10,
+      "last10": 8,
+      "sample_size": 21,
+      "minutes_projection": 15.1,
+      "per_minute_projection": 0.1128,
+      "minutes_last5": 14.2,
+      "minutes_last10": 17.4,
+      "minutes_long_term": 18.0,
+      "minutes_trend_adjustment": -0.96,
+      "opponent_factor": 1.0088,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.0088,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 44.13,
+      "league_defense_average": 43.45,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.426,
+      "model_market_gap": -0.68,
+      "baseline_projection": 2.12,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 62.5,
+      "edge_ev": 0.1425,
+      "edge_probability_gap": 0.0933,
+      "edge_projection_z": 0.288,
+      "edge_components": {
+        "ev": 21.4,
+        "market_gap": 15.6,
+        "projection": 4.3,
+        "minutes": 8.2,
+        "last10": 8.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified"
+    },
+    {
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
+      "team_abbr": "CLE",
+      "team_id": "5",
+      "opponent": "Chicago Bulls",
+      "date": "2026-12-03",
+      "game_date": "2026-12-03",
+      "game_time": "08:10 PM ET",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "event_id": "bf6bcf9226a7ef7677e3e4943386abb9",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "matchup": "Cleveland Cavaliers @ Chicago Bulls",
+      "home_spread": 4.5,
+      "away_spread": -4.5,
+      "game_total": 235.5,
+      "home_implied_total": 115.5,
+      "away_implied_total": 120.0,
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "odds": 107,
+      "projection": 2.95,
+      "probability": 0.5234,
+      "push_probability": 0.0,
+      "model_probability_raw": 0.5946,
+      "market_probability_no_vig": 0.4523,
+      "sigma_estimate": 1.887,
+      "implied_probability": 0.4831,
+      "ev": 0.0835,
+      "minutes_reliability": "Moderate",
+      "minutes_reliability_score": 61,
+      "minutes_sd_last10": 4.65,
+      "minutes_min_last10": 13.0,
+      "minutes_max_last10": 29.0,
+      "minutes_average_last10": 23.1,
+      "minutes_sample_last10": 10,
+      "last10": 6,
+      "sample_size": 15,
+      "minutes_projection": 24.3,
+      "per_minute_projection": 0.121,
+      "minutes_last5": 24.6,
+      "minutes_last10": 23.1,
+      "minutes_long_term": 23.6,
+      "minutes_trend_adjustment": 0.45,
+      "opponent_factor": 1.0136,
+      "opponent_sample_size": 15,
+      "opponent_defense_factor": 1.0136,
+      "opponent_defense_games": 15,
+      "opponent_defense_average": 44.47,
+      "league_defense_average": 43.41,
+      "defense_status": "applied",
+      "injury_status": "unverified",
+      "injury_minutes_multiplier": 1.0,
+      "live_injury_status": "not_reported",
+      "live_injury_feed": "fresh",
+      "live_injury_reason": "",
+      "injury_uncertainty": false,
+      "odds_cutoff": -125,
+      "market_no_vig_probability": 0.4523,
+      "model_market_gap": 0.45,
+      "baseline_projection": 2.82,
+      "model": "v7-live-injury-screen-experimental",
+      "data_source": "ESPN player and team game logs / DraftKings odds via The Odds API",
+      "lineup_status": "U",
+      "edge_score": 48.1,
+      "edge_ev": 0.0834,
+      "edge_probability_gap": 0.0711,
+      "edge_projection_z": 0.238,
+      "edge_components": {
+        "ev": 12.5,
+        "market_gap": 11.8,
+        "projection": 3.6,
+        "minutes": 9.2,
+        "last10": 6.0,
+        "injury": 5
+      },
+      "edge_status": "experimental_unverified"
+    }
+  ],
+  "rejected": [
     {
       "player": "Tre Jones",
       "team": "Chicago Bulls",
@@ -60,6 +767,18 @@
       "line": 5.5,
       "lineup_status": "U",
       "reasons": [
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Brice Sensabaugh",
+      "team": "Utah Jazz",
+      "market": "Points",
+      "side": "Under",
+      "line": 14.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
         "volatile_minutes"
       ]
     },
@@ -86,39 +805,6 @@
       ]
     },
     {
-      "player": "Davion Mitchell",
-      "team": "Miami Heat",
-      "market": "Assists",
-      "side": "Over",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points"
-      ]
-    },
-    {
-      "player": "Pelle Larsson",
-      "team": "Miami Heat",
-      "market": "Assists",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points"
-      ]
-    },
-    {
-      "player": "Sam Merrill",
-      "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points"
-      ]
-    },
-    {
       "player": "Jarrett Allen",
       "team": "Cleveland Cavaliers",
       "market": "Points",
@@ -130,47 +816,33 @@
       ]
     },
     {
-      "player": "Jaylon Tyson",
-      "team": "Cleveland Cavaliers",
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
       "market": "Points",
-      "side": "Under",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Buddy Hield",
-      "team": "Chicago Bulls",
-      "market": "Rebounds",
       "side": "Over",
-      "line": 3.5,
+      "line": 10.5,
       "lineup_status": "U",
       "reasons": [
-        "edge_below_7_percentage_points",
-        "volatile_minutes"
+        "edge_below_7_percentage_points"
       ]
     },
     {
-      "player": "Jaylon Tyson",
-      "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Tre Jones",
-      "team": "Chicago Bulls",
-      "market": "Rebounds",
+      "player": "Trae Young",
+      "team": "Washington Wizards",
+      "market": "Assists",
       "side": "Over",
-      "line": 2.5,
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points"
+      ]
+    },
+    {
+      "player": "Jaxson Hayes",
+      "team": "Utah Jazz",
+      "market": "Points",
+      "side": "Over",
+      "line": 8.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -180,9 +852,9 @@
     {
       "player": "James Harden",
       "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 4.5,
+      "market": "Points",
+      "side": "Over",
+      "line": 19.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -190,14 +862,73 @@
       ]
     },
     {
-      "player": "Matas Buzelis",
-      "team": "Chicago Bulls",
+      "player": "Donovan Mitchell",
+      "team": "Cleveland Cavaliers",
       "market": "Rebounds",
-      "side": "Over",
-      "line": 5.5,
+      "side": "Under",
+      "line": 4.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points"
+      ]
+    },
+    {
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points"
+      ]
+    },
+    {
+      "player": "Klay Thompson",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Over",
+      "line": 14.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points"
+      ]
+    },
+    {
+      "player": "Jaylon Tyson",
+      "team": "Cleveland Cavaliers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Sidy Cissoko",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Over",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Over",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
       ]
     },
     {
@@ -214,312 +945,8 @@
       ]
     },
     {
-      "player": "James Harden",
-      "team": "Cleveland Cavaliers",
-      "market": "Points",
-      "side": "Over",
-      "line": 20.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "unresolved_injury"
-      ]
-    },
-    {
-      "player": "Tre Jones",
-      "team": "Chicago Bulls",
-      "market": "Points",
-      "side": "Over",
-      "line": 12.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Jarrett Allen",
-      "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Sam Merrill",
-      "team": "Cleveland Cavaliers",
-      "market": "Points",
-      "side": "Under",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Toumani Camara",
-      "team": "Portland Trail Blazers",
-      "market": "Points",
-      "side": "Over",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Sidy Cissoko",
-      "team": "Portland Trail Blazers",
-      "market": "Points",
-      "side": "Over",
-      "line": 7.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Peyton Watson",
-      "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Darryn Peterson",
+      "player": "Keyonte George",
       "team": "Utah Jazz",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Patrick Williams",
-      "team": "Chicago Bulls",
-      "market": "Points",
-      "side": "Over",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Jaylon Tyson",
-      "team": "Cleveland Cavaliers",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Sam Merrill",
-      "team": "Cleveland Cavaliers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Donovan Mitchell",
-      "team": "Cleveland Cavaliers",
-      "market": "Points",
-      "side": "Over",
-      "line": 26.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Darryn Peterson",
-      "team": "Utah Jazz",
-      "market": "Assists",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Peyton Watson",
-      "team": "Cleveland Cavaliers",
-      "market": "Points",
-      "side": "Under",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Peyton Watson",
-      "team": "Cleveland Cavaliers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Meleek Thomas",
-      "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Toumani Camara",
-      "team": "Portland Trail Blazers",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Josh Giddey",
-      "team": "Chicago Bulls",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 7.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Toumani Camara",
-      "team": "Portland Trail Blazers",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Donovan Mitchell",
-      "team": "Cleveland Cavaliers",
-      "market": "Points",
-      "side": "Under",
-      "line": 26.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Isaac Okoro",
-      "team": "Chicago Bulls",
-      "market": "Points",
-      "side": "Over",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Peyton Watson",
-      "team": "Cleveland Cavaliers",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Patrick Williams",
-      "team": "Chicago Bulls",
-      "market": "Points",
-      "side": "Under",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Darryn Peterson",
-      "team": "Utah Jazz",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Darryn Peterson",
-      "team": "Utah Jazz",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Donovan Mitchell",
-      "team": "Cleveland Cavaliers",
       "market": "Assists",
       "side": "Over",
       "line": 5.5,
@@ -530,11 +957,97 @@
       ]
     },
     {
+      "player": "Sidy Cissoko",
+      "team": "Portland Trail Blazers",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "AJ Dybantsa",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Over",
+      "line": 16.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Josh Giddey",
+      "team": "Chicago Bulls",
+      "market": "Assists",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Over",
+      "line": 29.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Ryan Conwell",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Over",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Tre Jones",
+      "team": "Chicago Bulls",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Matas Buzelis",
+      "team": "Chicago Bulls",
+      "market": "Points",
+      "side": "Over",
+      "line": 19.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
       "player": "James Harden",
       "team": "Cleveland Cavaliers",
-      "market": "Assists",
+      "market": "Rebounds",
       "side": "Under",
-      "line": 6.5,
+      "line": 4.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -543,11 +1056,326 @@
       ]
     },
     {
+      "player": "Tre Jones",
+      "team": "Chicago Bulls",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Ryan Conwell",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Patrick Williams",
+      "team": "Chicago Bulls",
+      "market": "Points",
+      "side": "Over",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Ace Bailey",
+      "team": "Utah Jazz",
+      "market": "Points",
+      "side": "Over",
+      "line": 14.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
+      "market": "Points",
+      "side": "Under",
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Jrue Holiday",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Over",
+      "line": 14.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Klay Thompson",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Jarrett Allen",
+      "team": "Cleveland Cavaliers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Peyton Watson",
+      "team": "Cleveland Cavaliers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Darryn Peterson",
+      "team": "Utah Jazz",
+      "market": "Assists",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Toumani Camara",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Over",
+      "line": 11.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Andrew Wiggins",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Keyonte George",
+      "team": "Utah Jazz",
+      "market": "Points",
+      "side": "Over",
+      "line": 20.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Donovan Clingan",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Assists",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Keyonte George",
+      "team": "Utah Jazz",
+      "market": "Points",
+      "side": "Under",
+      "line": 20.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Assists",
+      "side": "Under",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Scoot Henderson",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Under",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Josh Giddey",
+      "team": "Chicago Bulls",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "volatile_minutes"
+      ]
+    },
+    {
       "player": "Toumani Camara",
       "team": "Portland Trail Blazers",
       "market": "Points",
       "side": "Under",
       "line": 11.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Isaac Okoro",
+      "team": "Chicago Bulls",
+      "market": "Points",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Peyton Watson",
+      "team": "Cleveland Cavaliers",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Ace Bailey",
+      "team": "Utah Jazz",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Darryn Peterson",
+      "team": "Utah Jazz",
+      "market": "Assists",
+      "side": "Under",
+      "line": 3.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -567,8 +1395,44 @@
       ]
     },
     {
-      "player": "Sidy Cissoko",
-      "team": "Portland Trail Blazers",
+      "player": "Patrick Williams",
+      "team": "Chicago Bulls",
+      "market": "Points",
+      "side": "Under",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Matas Buzelis",
+      "team": "Chicago Bulls",
+      "market": "Points",
+      "side": "Under",
+      "line": 19.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Jarrett Allen",
+      "team": "Cleveland Cavaliers",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Ryan Conwell",
+      "team": "Miami Heat",
       "market": "Points",
       "side": "Under",
       "line": 7.5,
@@ -592,11 +1456,11 @@
       ]
     },
     {
-      "player": "Jarrett Allen",
-      "team": "Cleveland Cavaliers",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 9.5,
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Under",
+      "line": 29.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -606,14 +1470,86 @@
     {
       "player": "James Harden",
       "team": "Cleveland Cavaliers",
-      "market": "Points",
+      "market": "Assists",
       "side": "Under",
-      "line": 20.5,
+      "line": 6.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
         "unresolved_injury"
+      ]
+    },
+    {
+      "player": "Patrick Williams",
+      "team": "Chicago Bulls",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Donovan Clingan",
+      "team": "Portland Trail Blazers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 11.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "AJ Dybantsa",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Under",
+      "line": 16.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Sidy Cissoko",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Under",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Under",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
+      ]
+    },
+    {
+      "player": "Anthony Davis",
+      "team": "Washington Wizards",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
       ]
     },
     {
@@ -630,52 +1566,15 @@
       ]
     },
     {
-      "player": "Patrick Williams",
-      "team": "Chicago Bulls",
+      "player": "Sidy Cissoko",
+      "team": "Portland Trail Blazers",
       "market": "Rebounds",
       "side": "Under",
-      "line": 2.5,
+      "line": 3.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Jarrett Allen",
-      "team": "Cleveland Cavaliers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Isaac Okoro",
-      "team": "Chicago Bulls",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Jalen Smith",
-      "team": "Chicago Bulls",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "volatile_minutes"
       ]
     },
     {
@@ -692,16 +1591,41 @@
       ]
     },
     {
-      "player": "Jaylon Tyson",
+      "player": "James Harden",
       "team": "Cleveland Cavaliers",
       "market": "Points",
-      "side": "Over",
-      "line": 9.5,
+      "side": "Under",
+      "line": 19.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "unresolved_injury"
+      ]
+    },
+    {
+      "player": "Jaxson Hayes",
+      "team": "Utah Jazz",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 5.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
         "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Under",
+      "line": 10.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent"
       ]
     },
     {
@@ -741,52 +1665,15 @@
       ]
     },
     {
-      "player": "Isaac Okoro",
-      "team": "Chicago Bulls",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
       "player": "Davion Mitchell",
       "team": "Miami Heat",
-      "market": "Assists",
+      "market": "Points",
       "side": "Under",
-      "line": 8.5,
+      "line": 13.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Meleek Thomas",
-      "team": "Cleveland Cavaliers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent"
-      ]
-    },
-    {
-      "player": "Bam Adebayo",
-      "team": "Miami Heat",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "volatile_minutes"
       ]
     }
   ]
