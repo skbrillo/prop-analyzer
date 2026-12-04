@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-03T22:42:51.054858+00:00",
+  "generated_at_utc": "2026-12-04T10:13:31.434671+00:00",
   "regular_season_only": true,
-  "games_validated": 322,
-  "accepted_rows": 7094,
-  "explicit_dnp_rows": 1367,
+  "games_validated": 325,
+  "accepted_rows": 7159,
+  "explicit_dnp_rows": 1380,
   "rejection_counts": {
     "non_regular_season_game": 67,
     "invalid_stats_or_minutes": 26
@@ -3229,6 +3229,36 @@
       ],
       "player_logs": 19,
       "explicit_dnps": 6
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": "401910086",
+      "teams": [
+        "MIA",
+        "WSH"
+      ],
+      "player_logs": 21,
+      "explicit_dnps": 7
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": "401910087",
+      "teams": [
+        "CHI",
+        "CLE"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 1
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": "401910089",
+      "teams": [
+        "POR",
+        "UTAH"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 5
     }
   ],
   "status": "accepted"

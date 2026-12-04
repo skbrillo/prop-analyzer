@@ -7192,19 +7192,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-03T18:51:02.114747+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 3.0,
+      "actual_minutes": 27.0,
+      "outcome": "loss",
+      "profit": -100.0,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "POR"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "POR",
+      "verified_opponent": "UTA"
     },
     "2026-12-03|davionmitchell|points": {
       "prediction_id": "b00955bf3092098431c6ce9e",
@@ -7227,19 +7229,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 9,
       "locked_at": "2026-12-03T22:42:54.813765+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 16.0,
+      "actual_minutes": 37.0,
+      "outcome": "win",
+      "profit": 81.3,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "MIA"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "MIA",
+      "verified_opponent": "WAS"
     },
     "2026-12-03|joshokogie|rebounds": {
       "prediction_id": "7f808b280875d686efbcb6f7",
@@ -7262,19 +7266,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-03T22:42:54.813765+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 3.0,
+      "actual_minutes": 17.0,
+      "outcome": "loss",
+      "profit": -100.0,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "UTA"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "UTA",
+      "verified_opponent": "POR"
     },
     "2026-12-03|donovanmitchell|rebounds": {
       "prediction_id": "12ee5270a6d69aaedcb12ed2",
@@ -7297,20 +7303,22 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 9,
       "locked_at": "2026-12-03T22:42:54.813765+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 6.0,
+      "actual_minutes": 36.0,
+      "outcome": "loss",
+      "profit": -100.0,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "CLE"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "CLE",
+      "verified_opponent": "CHI"
     }
   },
-  "updated_at": "2026-12-03T22:42:54.813765+00:00"
+  "updated_at": "2026-12-04T10:13:33.045981+00:00"
 }
