@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:13:33.703616+00:00",
+  "generated_at": "2026-12-04T10:52:21.159426+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -4323,7 +4323,75 @@
       ]
     }
   },
-  "preview_months": {},
+  "preview_months": {
+    "2026-12": {
+      "summary": {
+        "picks": 2,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "dnp": 0,
+        "invalid": 0,
+        "pending": 2,
+        "settled": 0,
+        "win_rate": null,
+        "roi": null,
+        "profit_units": 0
+      },
+      "days": [
+        {
+          "date": "2026-12-04",
+          "picks": 2,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 2,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        }
+      ],
+      "picks": [
+        {
+          "date": "2026-12-04",
+          "rank": 1,
+          "player": "VJ Edgecombe",
+          "team": "Philadelphia 76ers",
+          "opponent": "Atlanta Hawks",
+          "market": "Assists",
+          "side": "Over",
+          "line": 4.5,
+          "odds": 105,
+          "edge_score": 72.1,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-04T10:52:20.762831+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-04",
+          "rank": 2,
+          "player": "Julian Champagnie",
+          "team": "San Antonio Spurs",
+          "opponent": "Dallas Mavericks",
+          "market": "Points",
+          "side": "Over",
+          "line": 9.5,
+          "odds": 103,
+          "edge_score": 62.1,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-04T10:52:20.762831+00:00",
+          "official": false
+        }
+      ]
+    }
+  },
   "archive_audit": [
     {
       "date": "2026-11-11",
