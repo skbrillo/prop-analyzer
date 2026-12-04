@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:47:54.163216+00:00",
+  "generated_at": "2026-12-04T18:48:11.830185+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -39,8 +39,8 @@
   "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
-    "O": 75,
-    "T": 25,
+    "O": 76,
+    "T": 24,
     "U": 1
   },
   "players": [
@@ -376,13 +376,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542219",
+      "injury_record_id": "-61846",
       "name": "Quenton Jackson",
       "team": "IND",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Foot | day-to-day",
-      "date": "2026-12-03T15:09Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Fracture | Foot | out",
+      "date": "2026-12-04T18:37Z",
       "team_match": "feed"
     },
     {
