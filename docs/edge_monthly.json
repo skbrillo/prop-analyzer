@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:56:34.163006+00:00",
+  "generated_at": "2026-12-04T22:55:07.251293+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -2742,19 +2742,33 @@
     },
     "2026-12": {
       "summary": {
-        "picks": 24,
+        "picks": 26,
         "wins": 14,
         "losses": 10,
         "pushes": 0,
         "dnp": 0,
         "invalid": 0,
-        "pending": 0,
+        "pending": 2,
         "settled": 24,
         "win_rate": 58.33,
         "roi": 13.96,
         "profit_units": 3.351
       },
       "days": [
+        {
+          "date": "2026-12-04",
+          "picks": 2,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 2,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        },
         {
           "date": "2026-12-03",
           "picks": 3,
@@ -3182,6 +3196,38 @@
           "actual": 3.0,
           "profit_units": 1.07,
           "saved_at": "2026-12-03T22:42:54.924514+00:00"
+        },
+        {
+          "date": "2026-12-04",
+          "rank": 1,
+          "player": "Stephon Castle",
+          "team": "San Antonio Spurs",
+          "opponent": "Dallas Mavericks",
+          "market": "Assists",
+          "side": "Over",
+          "line": 6.5,
+          "odds": -101,
+          "edge_score": 88.0,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-04T22:55:06.730608+00:00"
+        },
+        {
+          "date": "2026-12-04",
+          "rank": 2,
+          "player": "Devin Vassell",
+          "team": "San Antonio Spurs",
+          "opponent": "Dallas Mavericks",
+          "market": "Assists",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -116,
+          "edge_score": 52.0,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-04T22:55:06.730608+00:00"
         }
       ]
     }
@@ -4323,75 +4369,7 @@
       ]
     }
   },
-  "preview_months": {
-    "2026-12": {
-      "summary": {
-        "picks": 2,
-        "wins": 0,
-        "losses": 0,
-        "pushes": 0,
-        "dnp": 0,
-        "invalid": 0,
-        "pending": 2,
-        "settled": 0,
-        "win_rate": null,
-        "roi": null,
-        "profit_units": 0
-      },
-      "days": [
-        {
-          "date": "2026-12-04",
-          "picks": 2,
-          "wins": 0,
-          "losses": 0,
-          "pushes": 0,
-          "dnp": 0,
-          "invalid": 0,
-          "pending": 2,
-          "settled": 0,
-          "win_rate": null,
-          "roi": null,
-          "profit_units": 0
-        }
-      ],
-      "picks": [
-        {
-          "date": "2026-12-04",
-          "rank": 1,
-          "player": "VJ Edgecombe",
-          "team": "Philadelphia 76ers",
-          "opponent": "Atlanta Hawks",
-          "market": "Assists",
-          "side": "Over",
-          "line": 4.5,
-          "odds": 105,
-          "edge_score": 72.1,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
-          "saved_at": "2026-12-04T10:52:20.762831+00:00",
-          "official": false
-        },
-        {
-          "date": "2026-12-04",
-          "rank": 2,
-          "player": "Julian Champagnie",
-          "team": "San Antonio Spurs",
-          "opponent": "Dallas Mavericks",
-          "market": "Points",
-          "side": "Over",
-          "line": 9.5,
-          "odds": 103,
-          "edge_score": 62.1,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
-          "saved_at": "2026-12-04T10:52:20.762831+00:00",
-          "official": false
-        }
-      ]
-    }
-  },
+  "preview_months": {},
   "archive_audit": [
     {
       "date": "2026-11-11",
@@ -4504,6 +4482,11 @@
       "date": "2026-12-03",
       "classification": "official",
       "count": 3
+    },
+    {
+      "date": "2026-12-04",
+      "classification": "official",
+      "count": 2
     }
   ],
   "validation_errors": 0
