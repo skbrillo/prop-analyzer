@@ -2360,56 +2360,6 @@
    "outside_hash": "61e7d1bbb13b",
    "result": "pending"
   },
-  "nfl-receiver|58dd719a354d53728fa850696f6dc9aa|rome odunze|receptions": {
-   "locked_at": "2026-12-03T20:54:03+00:00",
-   "event_id": "58dd719a354d53728fa850696f6dc9aa",
-   "matchup": "Jacksonville Jaguars @ Chicago Bears",
-   "commence_time": "2026-12-06T18:00:00Z",
-   "player": "Rome Odunze",
-   "player_key": "rome odunze",
-   "market": "receptions",
-   "market_label": "Receptions",
-   "side": "Over",
-   "book": "betmgm",
-   "line": 3.5,
-   "odds": 100,
-   "dk_line": 3.5,
-   "dk_odds": -103,
-   "model_prob": 0.622,
-   "edge": 0.156,
-   "ev": 0.244,
-   "projection": 4.0,
-   "avg_l10": 4.0,
-   "hits_l5": "5/5",
-   "hits_l10": "6/10",
-   "def_delta": 0.3,
-   "def_rank": 30,
-   "def_of": 32,
-   "opponent": "JAX",
-   "pos": "WR",
-   "def_tier": "wr",
-   "proj_tgt": 6.2,
-   "role_scale": 1.01,
-   "vacated_tgt": 0.0,
-   "tgt_l5": 6.2,
-   "tgt_l5_list": [
-    9,
-    4,
-    7,
-    6,
-    5
-   ],
-   "tgt_l10": 6.1,
-   "tgt_share_l5": 0.189,
-   "fp_proj": 3.9,
-   "fp_adj": 3.7,
-   "matchup_scale": 1.0,
-   "matchup_note": "vs blitz 0.15, no blitz 0.16; JAX blitz 30%",
-   "model_version": "nfl-receiver",
-   "model_rev": 3,
-   "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
-  },
   "nfl-receiver|eaab0390ce88e78e4488f06677ffb009|khalil shakir|rec_yds": {
    "locked_at": "2026-12-03T20:54:03+00:00",
    "event_id": "eaab0390ce88e78e4488f06677ffb009",
@@ -2608,7 +2558,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 52.0,
+   "profit_units": 0.8849557522123894,
+   "dk_result": "win",
+   "dk_profit_units": 0.885
   },
   "nfl-receiver|97211470b20b3342a3f72e0cdf5a68e6|caleb douglas|rec_yds": {
    "locked_at": "2026-12-03T20:54:03+00:00",
@@ -3308,7 +3262,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "loss",
+   "actual": 14.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|97211470b20b3342a3f72e0cdf5a68e6|greg dulcich|receptions": {
    "locked_at": "2026-12-03T20:54:03+00:00",
@@ -3861,13 +3819,13 @@
    "result": "pending"
   }
  },
- "updated_at": "2026-12-03T20:54:03+00:00",
+ "updated_at": "2026-12-04T10:55:44+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
   "fp_cal": {
-   "receptions": 1.0666666666666667,
-   "rec_yds": 1.2049586776859504
+   "receptions": 1.064102564102564,
+   "rec_yds": 1.2049484746454442
   }
  }
 }
