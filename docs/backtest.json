@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:52:22.810533+00:00",
+  "generated_at": "2026-12-04T18:56:35.626973+00:00",
   "model": "Version 4 - Smarter Minutes",
   "method": "Paired historical walk-forward comparison of Version 3 and Version 4 minutes projections. Both versions use identical earlier-game data.",
   "markets": {
@@ -11,7 +11,7 @@
     },
     "rebounds": {
       "predictions_tested": 2746,
-      "mean_absolute_error": 1.963,
+      "mean_absolute_error": 1.962,
       "root_mean_squared_error": 2.552,
       "mean_signed_error": -0.022
     },
@@ -19,7 +19,7 @@
       "predictions_tested": 2746,
       "mean_absolute_error": 1.422,
       "root_mean_squared_error": 1.899,
-      "mean_signed_error": -0.044
+      "mean_signed_error": -0.043
     }
   },
   "comparison": {
@@ -43,13 +43,13 @@
     "rebounds": {
       "version3": {
         "predictions_tested": 2746,
-        "mean_absolute_error": 1.963,
+        "mean_absolute_error": 1.962,
         "root_mean_squared_error": 2.551,
         "mean_signed_error": -0.033
       },
       "version4": {
         "predictions_tested": 2746,
-        "mean_absolute_error": 1.963,
+        "mean_absolute_error": 1.962,
         "root_mean_squared_error": 2.552,
         "mean_signed_error": -0.022
       },
@@ -68,7 +68,7 @@
         "predictions_tested": 2746,
         "mean_absolute_error": 1.422,
         "root_mean_squared_error": 1.899,
-        "mean_signed_error": -0.044
+        "mean_signed_error": -0.043
       },
       "winner": "Version 3",
       "mae_improvement": -0.002,
