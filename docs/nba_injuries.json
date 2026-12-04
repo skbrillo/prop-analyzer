@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T01:32:18.454695+00:00",
+  "generated_at": "2026-12-04T03:23:13.851483+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -19,6 +19,7 @@
     "LAC",
     "LAL",
     "MEM",
+    "MIA",
     "MIL",
     "MIN",
     "NOP",
@@ -34,12 +35,12 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 28,
-  "players_with_team": 100,
+  "teams_count": 29,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
     "O": 76,
-    "T": 23,
+    "T": 24,
     "U": 1
   },
   "players": [
@@ -558,6 +559,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-11-07T17:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542317",
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Sprain | Ankle | day-to-day",
+      "date": "2026-12-04T02:15Z",
       "team_match": "feed"
     },
     {
