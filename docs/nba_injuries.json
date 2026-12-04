@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:42:54.393879+00:00",
+  "generated_at": "2026-12-04T06:40:00.173973+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -39,8 +39,8 @@
   "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
-    "O": 76,
-    "T": 24,
+    "O": 75,
+    "T": 25,
     "U": 1
   },
   "players": [
@@ -1069,13 +1069,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542147",
+      "injury_record_id": "-61845",
       "name": "Josh Green",
       "team": "UTA",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Sprain | Ankle | out",
-      "date": "2026-12-03T01:12Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Sprain | Ankle | day-to-day",
+      "date": "2026-12-04T05:50Z",
       "team_match": "feed"
     },
     {
