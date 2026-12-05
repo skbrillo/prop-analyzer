@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T22:24:58.531371+00:00",
+  "generated_at": "2026-12-05T23:06:54.520094+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 95,
+  "player_count": 93,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -16,7 +16,6 @@
     "GSW",
     "IND",
     "LAC",
-    "LAL",
     "MEM",
     "MIA",
     "MIL",
@@ -34,11 +33,11 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 28,
-  "players_with_team": 95,
+  "teams_count": 27,
+  "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "T": 18,
+    "T": 16,
     "O": 76,
     "U": 1
   },
@@ -463,17 +462,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61818",
-      "name": "Matisse Thybulle",
-      "team": "LAL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ribs | day-to-day",
-      "date": "2026-12-03T05:42Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "540870",
       "name": "Scotty Pippen Jr.",
       "team": "MEM",
@@ -661,13 +649,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61872",
+      "injury_record_id": "542461",
       "name": "Jordan Clarkson",
       "team": "NYK",
       "status": "O",
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-12-05T22:12Z",
+      "date": "2026-12-05T22:13Z",
       "team_match": "feed"
     },
     {
@@ -690,17 +678,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Ankle | day-to-day",
       "date": "2026-12-05T16:09Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542186",
-      "name": "Ajay Mitchell",
-      "team": "OKC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Undisclosed | day-to-day",
-      "date": "2026-12-03T04:05Z",
       "team_match": "feed"
     },
     {
