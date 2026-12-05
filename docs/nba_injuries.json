@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T23:06:54.520094+00:00",
+  "generated_at": "2026-12-05T23:49:23.125796+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 93,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -14,6 +14,7 @@
     "DEN",
     "DET",
     "GSW",
+    "HOU",
     "IND",
     "LAC",
     "MEM",
@@ -33,11 +34,11 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 27,
-  "players_with_team": 93,
+  "teams_count": 28,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "T": 16,
+    "T": 18,
     "O": 76,
     "U": 1
   },
@@ -348,6 +349,28 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-10-16T16:11Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542466",
+      "name": "Tari Eason",
+      "team": "HOU",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-05T23:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542465",
+      "name": "Isaiah Crawford",
+      "team": "HOU",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-12-05T23:18Z",
       "team_match": "feed"
     },
     {
@@ -814,13 +837,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542204",
+      "injury_record_id": "542467",
       "name": "Dejounte Murray",
       "team": "PHX",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Ankle | out",
-      "date": "2026-12-03T05:32Z",
+      "reason": "Not Injury Related | out",
+      "date": "2026-12-05T23:29Z",
       "team_match": "feed"
     },
     {
