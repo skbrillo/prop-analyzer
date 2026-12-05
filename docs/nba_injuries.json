@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:47:40.640676+00:00",
+  "generated_at": "2026-12-05T08:05:38.649797+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -38,20 +38,20 @@
   "players_with_team": 100,
   "players_without_team": 0,
   "status_counts": {
-    "O": 78,
-    "T": 21,
+    "T": 22,
+    "O": 77,
     "U": 1
   },
   "players": [
     {
       "id": "",
-      "injury_record_id": "542387",
+      "injury_record_id": "-61855",
       "name": "Luguentz Dort",
       "team": "ATL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Bruise | Shoulder | out",
-      "date": "2026-12-05T01:32Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Bruise | Shoulder | day-to-day",
+      "date": "2026-12-05T07:00Z",
       "team_match": "feed"
     },
     {
