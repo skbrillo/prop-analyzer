@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:39:59.009537+00:00",
+  "generated_at": "2026-12-05T22:24:58.531371+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -162,6 +162,17 @@
       "raw_status": "Out",
       "reason": "Hand | out",
       "date": "2026-11-12T21:35Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542457",
+      "name": "Jarrett Allen",
+      "team": "CLE",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Strain | Oblique | day-to-day",
+      "date": "2026-12-05T22:07Z",
       "team_match": "feed"
     },
     {
@@ -562,24 +573,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61831",
-      "name": "Rudy Gobert",
-      "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Foot | day-to-day",
-      "date": "2026-12-03T06:04Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542012",
+      "injury_record_id": "542458",
       "name": "LaMelo Ball",
       "team": "MIN",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-12-02T15:51Z",
+      "date": "2026-12-05T22:10Z",
       "team_match": "feed"
     },
     {
@@ -661,35 +661,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542441",
+      "injury_record_id": "-61872",
       "name": "Jordan Clarkson",
-      "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Foot | day-to-day",
-      "date": "2026-12-05T18:38Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542440",
-      "name": "Karl-Anthony Towns",
-      "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Achilles | day-to-day",
-      "date": "2026-12-05T18:36Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542439",
-      "name": "Andre Drummond",
       "team": "NYK",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Not Specified | Concussion | out",
-      "date": "2026-12-05T18:36Z",
+      "reason": "Plantar Fasciitis | Foot | out",
+      "date": "2026-12-05T22:12Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542456",
+      "name": "OG Anunoby",
+      "team": "NYK",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Hamstring | day-to-day",
+      "date": "2026-12-05T22:06Z",
       "team_match": "feed"
     },
     {
@@ -1002,13 +991,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61866",
+      "injury_record_id": "542454",
       "name": "Josh Green",
       "team": "UTA",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-12-05T21:26Z",
+      "date": "2026-12-05T21:34Z",
       "team_match": "feed"
     },
     {
@@ -1042,6 +1031,17 @@
       "raw_status": "Out",
       "reason": "Not Specified | Knee | out",
       "date": "2026-10-27T19:25Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542455",
+      "name": "Deandre Ayton",
+      "team": "WAS",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-05T21:48Z",
       "team_match": "feed"
     },
     {
