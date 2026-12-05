@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-04T22:55:02.422027+00:00",
+  "generated_at_utc": "2026-12-05T09:50:08.800725+00:00",
   "regular_season_only": true,
-  "games_validated": 325,
-  "accepted_rows": 7159,
-  "explicit_dnp_rows": 1380,
+  "games_validated": 327,
+  "accepted_rows": 7197,
+  "explicit_dnp_rows": 1391,
   "rejection_counts": {
     "non_regular_season_game": 67,
     "invalid_stats_or_minutes": 26
@@ -3259,6 +3259,26 @@
       ],
       "player_logs": 19,
       "explicit_dnps": 5
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "401909450",
+      "teams": [
+        "ATL",
+        "PHI"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 5
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "401909451",
+      "teams": [
+        "DAL",
+        "SA"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 6
     }
   ],
   "status": "accepted"

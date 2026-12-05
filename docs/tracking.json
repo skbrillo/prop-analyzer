@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-04T22:55:05.253401+00:00",
+  "updated_at": "2026-12-05T09:50:08.926575+00:00",
   "notes": "1-unit flat stake per prediction. Both sides are tracked independently; do not combine as a betting strategy. ROI excludes pushes. No closing-line data.",
   "summary": {
     "predictions": 8006,
-    "settled": 7399,
-    "pending": 607,
-    "wins": 3532,
-    "losses": 3867,
+    "settled": 7480,
+    "pending": 526,
+    "wins": 3574,
+    "losses": 3906,
     "pushes": 0,
-    "win_rate": 0.4774,
-    "profit_units": -542.001,
-    "roi": -0.0733
+    "win_rate": 0.4778,
+    "profit_units": -541.186,
+    "roi": -0.0724
   },
   "positive_ev": {
     "predictions": 2231,
-    "settled": 2041,
-    "pending": 190,
-    "wins": 1018,
-    "losses": 1023,
+    "settled": 2062,
+    "pending": 169,
+    "wins": 1025,
+    "losses": 1037,
     "pushes": 0,
-    "win_rate": 0.4988,
-    "profit_units": -59.941,
-    "roi": -0.0294
+    "win_rate": 0.4971,
+    "profit_units": -67.24,
+    "roi": -0.0326
   },
   "by_market": {
     "points": {
       "predictions": 3778,
-      "settled": 3514,
-      "pending": 264,
-      "wins": 1758,
-      "losses": 1756,
+      "settled": 3545,
+      "pending": 233,
+      "wins": 1774,
+      "losses": 1771,
       "pushes": 0,
-      "win_rate": 0.5003,
-      "profit_units": -178.961,
-      "roi": -0.0509
+      "win_rate": 0.5004,
+      "profit_units": -179.545,
+      "roi": -0.0506
     },
     "rebounds": {
       "predictions": 2369,
-      "settled": 2185,
-      "pending": 184,
-      "wins": 1028,
-      "losses": 1157,
+      "settled": 2215,
+      "pending": 154,
+      "wins": 1043,
+      "losses": 1172,
       "pushes": 0,
-      "win_rate": 0.4705,
-      "profit_units": -154.574,
-      "roi": -0.0707
+      "win_rate": 0.4709,
+      "profit_units": -155.587,
+      "roi": -0.0702
     },
     "assists": {
       "predictions": 1859,
-      "settled": 1700,
-      "pending": 159,
-      "wins": 746,
-      "losses": 954,
+      "settled": 1720,
+      "pending": 139,
+      "wins": 757,
+      "losses": 963,
       "pushes": 0,
-      "win_rate": 0.4388,
-      "profit_units": -208.466,
-      "roi": -0.1226
+      "win_rate": 0.4401,
+      "profit_units": -206.055,
+      "roi": -0.1198
     }
   },
   "by_side": {
     "over": {
       "predictions": 4103,
-      "settled": 3790,
-      "pending": 313,
-      "wins": 1735,
-      "losses": 2055,
+      "settled": 3829,
+      "pending": 274,
+      "wins": 1754,
+      "losses": 2075,
       "pushes": 0,
-      "win_rate": 0.4578,
-      "profit_units": -414.112,
-      "roi": -0.1093
+      "win_rate": 0.4581,
+      "profit_units": -416.388,
+      "roi": -0.1087
     },
     "under": {
       "predictions": 3903,
-      "settled": 3609,
-      "pending": 294,
-      "wins": 1797,
-      "losses": 1812,
+      "settled": 3651,
+      "pending": 252,
+      "wins": 1820,
+      "losses": 1831,
       "pushes": 0,
-      "win_rate": 0.4979,
-      "profit_units": -127.889,
-      "roi": -0.0354
+      "win_rate": 0.4985,
+      "profit_units": -124.798,
+      "roi": -0.0342
     }
   },
   "predictions": [
@@ -173924,9 +173924,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.05,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -173945,9 +173946,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -173966,9 +173968,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.06,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -173987,9 +173990,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174008,9 +174012,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174029,9 +174034,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 0.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174050,9 +174056,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174071,9 +174078,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 17.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174092,9 +174100,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 40.0,
+      "profit_units": 0.9523809523809523,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174113,9 +174122,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174134,9 +174144,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174155,9 +174166,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.8333333333333334,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174176,9 +174188,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 0.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174197,9 +174210,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.9523809523809523,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174218,9 +174232,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174239,9 +174254,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174260,9 +174276,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.8928571428571429,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174281,9 +174298,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174302,9 +174320,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174323,9 +174342,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 32.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174344,9 +174364,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 28.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174365,9 +174386,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 1.02,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174386,9 +174408,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 28.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174407,9 +174430,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 32.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174428,9 +174452,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 0.0,
+      "profit_units": 1.06,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174449,9 +174474,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 1.08,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174470,9 +174496,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174491,9 +174518,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.2,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174512,9 +174540,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174533,9 +174562,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174554,9 +174584,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174575,9 +174606,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 0.0,
+      "profit_units": 0.9345794392523364,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174596,9 +174628,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174617,9 +174650,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174638,9 +174672,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.8,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174659,9 +174694,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 40.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174680,9 +174716,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 17.0,
+      "profit_units": 0.8333333333333334,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174701,9 +174738,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.11,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174722,9 +174760,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174743,9 +174782,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174764,9 +174804,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174785,9 +174826,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174806,9 +174848,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174827,9 +174870,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.12,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174848,9 +174892,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 11.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174869,9 +174914,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.847457627118644,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174890,9 +174936,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174911,9 +174958,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T10:52:19.383339+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.15,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174932,9 +174980,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 21.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174953,9 +175002,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -174974,9 +175024,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -174995,9 +175046,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 1.07,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175016,9 +175068,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 0.8403361344537815,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175037,9 +175090,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.8064516129032258,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175058,9 +175112,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175079,9 +175134,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.9009009009009009,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175100,9 +175156,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 1.11,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175121,9 +175178,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 1.05,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175142,9 +175200,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175163,9 +175222,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 21.0,
+      "profit_units": 0.8130081300813008,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175184,9 +175244,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.8695652173913043,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175205,9 +175266,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175226,9 +175288,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T18:56:32.485231+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175247,9 +175310,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175268,9 +175332,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175289,9 +175354,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 24.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175310,9 +175376,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175331,9 +175398,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 28.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175352,9 +175420,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 15.0,
+      "profit_units": 0.8771929824561403,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175373,9 +175442,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.8,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175394,9 +175464,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 19.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175415,9 +175486,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175436,9 +175508,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175457,9 +175530,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 19.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175478,9 +175552,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175499,9 +175574,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175520,9 +175596,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 28.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175541,9 +175618,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 15.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175562,9 +175640,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.8130081300813008,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "34a8d68891cddf3ed4127655e38ee829",
@@ -175583,9 +175662,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Dallas Mavericks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 1.02,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     },
     {
       "event_id": "8cb70b76df89729e0316a68da9ed4bd4",
@@ -175604,9 +175684,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
       "predicted_at": "2026-12-04T22:55:05.057813+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 24.0,
+      "profit_units": 0.8849557522123894,
+      "settled_at": "2026-12-05T09:50:08.926575+00:00"
     }
   ]
 }

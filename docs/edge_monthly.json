@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:55:07.251293+00:00",
+  "generated_at": "2026-12-05T09:50:10.425412+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -2744,30 +2744,30 @@
       "summary": {
         "picks": 26,
         "wins": 14,
-        "losses": 10,
+        "losses": 12,
         "pushes": 0,
         "dnp": 0,
         "invalid": 0,
-        "pending": 2,
-        "settled": 24,
-        "win_rate": 58.33,
-        "roi": 13.96,
-        "profit_units": 3.351
+        "pending": 0,
+        "settled": 26,
+        "win_rate": 53.85,
+        "roi": 5.2,
+        "profit_units": 1.351
       },
       "days": [
         {
           "date": "2026-12-04",
           "picks": 2,
           "wins": 0,
-          "losses": 0,
+          "losses": 2,
           "pushes": 0,
           "dnp": 0,
           "invalid": 0,
-          "pending": 2,
-          "settled": 0,
-          "win_rate": null,
-          "roi": null,
-          "profit_units": 0
+          "pending": 0,
+          "settled": 2,
+          "win_rate": 0.0,
+          "roi": -100.0,
+          "profit_units": -2
         },
         {
           "date": "2026-12-03",
@@ -3208,9 +3208,9 @@
           "line": 6.5,
           "odds": -101,
           "edge_score": 88.0,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
+          "result": "loss",
+          "actual": 4.0,
+          "profit_units": -1,
           "saved_at": "2026-12-04T22:55:06.730608+00:00"
         },
         {
@@ -3224,9 +3224,9 @@
           "line": 2.5,
           "odds": -116,
           "edge_score": 52.0,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
+          "result": "loss",
+          "actual": 2.0,
+          "profit_units": -1,
           "saved_at": "2026-12-04T22:55:06.730608+00:00"
         }
       ]
