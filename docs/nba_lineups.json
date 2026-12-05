@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:41:41.563691+00:00",
+  "generated_at": "2026-12-05T08:01:30.092491+00:00",
   "source": "RotoWire",
   "games": {
     "401910086": {
@@ -572,18 +572,92 @@
       "tipoff": "2026-12-06T00:30:00+00:00",
       "home": "DET",
       "away": "BOS",
-      "checked_at": "2026-12-05T06:41:41.563691+00:00",
-      "minutes_before_tipoff": 1068.3,
+      "checked_at": "2026-12-05T08:01:30.092491+00:00",
+      "minutes_before_tipoff": 988.5,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
       "home_starters": [],
       "away_starters": [],
-      "home_projected": [],
-      "away_projected": [],
-      "home_out": [],
+      "home_projected": [
+        {
+          "name": "Daniss Jenkins",
+          "team": "DET"
+        },
+        {
+          "name": "Isaiah Joe",
+          "team": "DET"
+        },
+        {
+          "name": "Duncan Robinson",
+          "team": "DET"
+        },
+        {
+          "name": "Ausar Thompson",
+          "team": "DET"
+        },
+        {
+          "name": "John Collins",
+          "team": "DET"
+        }
+      ],
+      "away_projected": [
+        {
+          "name": "Derrick White",
+          "team": "BOS"
+        },
+        {
+          "name": "Hugo Gonzalez",
+          "team": "BOS"
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "BOS"
+        },
+        {
+          "name": "Paul George",
+          "team": "BOS"
+        },
+        {
+          "name": "Neemias Queta",
+          "team": "BOS"
+        }
+      ],
+      "home_out": [
+        {
+          "name": "Cade Cunningham",
+          "team": "DET",
+          "status": "out"
+        },
+        {
+          "name": "Jalen Duren",
+          "team": "DET",
+          "status": "out"
+        },
+        {
+          "name": "Taurean Prince",
+          "team": "DET",
+          "status": "out"
+        }
+      ],
       "away_out": [],
-      "out_players": [],
+      "out_players": [
+        {
+          "name": "Cade Cunningham",
+          "team": "DET",
+          "status": "out"
+        },
+        {
+          "name": "Jalen Duren",
+          "team": "DET",
+          "status": "out"
+        },
+        {
+          "name": "Taurean Prince",
+          "team": "DET",
+          "status": "out"
+        }
+      ],
       "source": "RotoWire"
     },
     "401909453": {
@@ -592,18 +666,143 @@
       "tipoff": "2026-12-06T03:00:00+00:00",
       "home": "POR",
       "away": "MEM",
-      "checked_at": "2026-12-05T06:41:41.563691+00:00",
-      "minutes_before_tipoff": 1218.3,
+      "checked_at": "2026-12-05T08:01:30.092491+00:00",
+      "minutes_before_tipoff": 1138.5,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
       "home_starters": [],
       "away_starters": [],
-      "home_projected": [],
-      "away_projected": [],
-      "home_out": [],
-      "away_out": [],
-      "out_players": [],
+      "home_projected": [
+        {
+          "name": "Ja Morant",
+          "team": "POR"
+        },
+        {
+          "name": "Sidy Cissoko",
+          "team": "POR"
+        },
+        {
+          "name": "Toumani Camara",
+          "team": "POR"
+        },
+        {
+          "name": "Deni Avdija",
+          "team": "POR"
+        },
+        {
+          "name": "Donovan Clingan",
+          "team": "POR"
+        }
+      ],
+      "away_projected": [
+        {
+          "name": "Ty Jerome",
+          "team": "MEM"
+        },
+        {
+          "name": "Cedric Coward",
+          "team": "MEM"
+        },
+        {
+          "name": "Jaylen Wells",
+          "team": "MEM"
+        },
+        {
+          "name": "Kris Murray",
+          "team": "MEM"
+        },
+        {
+          "name": "Zach Edey",
+          "team": "MEM"
+        }
+      ],
+      "home_out": [
+        {
+          "name": "Yang Hansen",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Vit Krejci",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Damian Lillard",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Shaedon Sharpe",
+          "team": "POR",
+          "status": "out"
+        }
+      ],
+      "away_out": [
+        {
+          "name": "Cameron Boozer",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "Jerami Grant",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "GG Jackson",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "Scotty Pippen",
+          "team": "MEM",
+          "status": "out"
+        }
+      ],
+      "out_players": [
+        {
+          "name": "Yang Hansen",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Vit Krejci",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Damian Lillard",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Shaedon Sharpe",
+          "team": "POR",
+          "status": "out"
+        },
+        {
+          "name": "Cameron Boozer",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "Jerami Grant",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "GG Jackson",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "Scotty Pippen",
+          "team": "MEM",
+          "status": "out"
+        }
+      ],
       "source": "RotoWire"
     }
   }
