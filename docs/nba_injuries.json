@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T16:11:29.112817+00:00",
+  "generated_at": "2026-12-05T16:55:48.499238+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 100,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
-    "T": 22,
+    "T": 23,
     "O": 77,
     "U": 1
   },
@@ -679,6 +679,17 @@
       "raw_status": "Day-To-Day",
       "reason": "Knee | day-to-day",
       "date": "2026-11-25T16:11Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61856",
+      "name": "Jaden Akins",
+      "team": "NYK",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Ankle | day-to-day",
+      "date": "2026-12-05T16:09Z",
       "team_match": "feed"
     },
     {
