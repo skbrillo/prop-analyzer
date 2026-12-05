@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T20:59:11.446555+00:00",
+  "generated_at": "2026-12-05T21:39:59.009537+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 96,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 96,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "T": 20,
-    "O": 75,
+    "T": 18,
+    "O": 76,
     "U": 1
   },
   "players": [
@@ -298,13 +298,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541727",
+      "injury_record_id": "542453",
       "name": "Stephen Curry",
       "team": "GSW",
       "status": "O",
       "raw_status": "Out",
       "reason": "Abdomen | out",
-      "date": "2026-11-30T20:31Z",
+      "date": "2026-12-05T21:07Z",
       "team_match": "feed"
     },
     {
@@ -870,6 +870,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542451",
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Shoulder | out",
+      "date": "2026-12-05T21:00Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542386",
       "name": "Yang Hansen",
       "team": "POR",
@@ -877,28 +888,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
       "date": "2026-12-05T01:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542385",
-      "name": "Robert Williams III",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Illness | out",
-      "date": "2026-12-05T01:10Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542384",
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Shoulder | day-to-day",
-      "date": "2026-12-05T01:09Z",
       "team_match": "feed"
     },
     {
@@ -1013,13 +1002,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61845",
+      "injury_record_id": "-61866",
       "name": "Josh Green",
       "team": "UTA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-04T05:50Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-05T21:26Z",
       "team_match": "feed"
     },
     {
