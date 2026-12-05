@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:47:00.668667+00:00",
+  "generated_at": "2026-12-05T02:20:53.952134+00:00",
   "source": "RotoWire",
   "games": {
     "401910086": {
@@ -312,8 +312,8 @@
       "tipoff": "2026-12-05T00:00:00+00:00",
       "home": "ATL",
       "away": "PHI",
-      "checked_at": "2026-12-05T00:47:00.668667+00:00",
-      "minutes_before_tipoff": -47.0,
+      "checked_at": "2026-12-05T02:20:53.952134+00:00",
+      "minutes_before_tipoff": -140.9,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -365,6 +365,11 @@
       "away_projected": [],
       "home_out": [
         {
+          "name": "Luguentz Dort",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
           "name": "Mouhamed Gueye",
           "team": "ATL",
           "status": "out"
@@ -393,6 +398,11 @@
         }
       ],
       "out_players": [
+        {
+          "name": "Luguentz Dort",
+          "team": "ATL",
+          "status": "out"
+        },
         {
           "name": "Mouhamed Gueye",
           "team": "ATL",
@@ -427,14 +437,12 @@
       "tipoff": "2026-12-05T02:30:00+00:00",
       "home": "DAL",
       "away": "SAS",
-      "checked_at": "2026-12-05T00:47:00.668667+00:00",
-      "minutes_before_tipoff": 103.0,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-05T02:20:53.952134+00:00",
+      "minutes_before_tipoff": 9.1,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Kyrie Irving",
           "team": "DAL"
@@ -456,9 +464,13 @@
           "team": "DAL"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "De'Aaron Fox",
+          "team": "SAS"
+        },
+        {
+          "name": "Dylan Harper",
           "team": "SAS"
         },
         {
@@ -470,14 +482,12 @@
           "team": "SAS"
         },
         {
-          "name": "Julian Champagnie",
-          "team": "SAS"
-        },
-        {
           "name": "Victor Wembanyama",
           "team": "SAS"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Tarik Biberovic",
@@ -491,6 +501,16 @@
         },
         {
           "name": "Dereck Lively",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Caleb Martin",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Marcus Sasser",
           "team": "DAL",
           "status": "out"
         }
@@ -520,6 +540,16 @@
         },
         {
           "name": "Dereck Lively",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Caleb Martin",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Marcus Sasser",
           "team": "DAL",
           "status": "out"
         },
