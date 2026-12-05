@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:50:10.425412+00:00",
+  "generated_at": "2026-12-05T10:47:02.095680+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -4369,7 +4369,58 @@
       ]
     }
   },
-  "preview_months": {},
+  "preview_months": {
+    "2026-12": {
+      "summary": {
+        "picks": 1,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "dnp": 0,
+        "invalid": 0,
+        "pending": 1,
+        "settled": 0,
+        "win_rate": null,
+        "roi": null,
+        "profit_units": 0
+      },
+      "days": [
+        {
+          "date": "2026-12-05",
+          "picks": 1,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 1,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        }
+      ],
+      "picks": [
+        {
+          "date": "2026-12-05",
+          "rank": 1,
+          "player": "Neemias Queta",
+          "team": "Boston Celtics",
+          "opponent": "Detroit Pistons",
+          "market": "Points",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -111,
+          "edge_score": 60.4,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-05T10:47:01.692564+00:00",
+          "official": false
+        }
+      ]
+    }
+  },
   "archive_audit": [
     {
       "date": "2026-11-11",

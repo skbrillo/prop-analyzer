@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-04T22:55:09.496196+00:00",
+  "generated_at": "2026-12-05T10:47:03.769608+00:00",
   "model": "Version 4 - Smarter Minutes",
   "method": "Paired historical walk-forward comparison of Version 3 and Version 4 minutes projections. Both versions use identical earlier-game data.",
   "markets": {
     "points": {
-      "predictions_tested": 2746,
-      "mean_absolute_error": 4.876,
-      "root_mean_squared_error": 6.317,
-      "mean_signed_error": -0.28
+      "predictions_tested": 2782,
+      "mean_absolute_error": 4.886,
+      "root_mean_squared_error": 6.329,
+      "mean_signed_error": -0.274
     },
     "rebounds": {
-      "predictions_tested": 2746,
-      "mean_absolute_error": 1.962,
-      "root_mean_squared_error": 2.552,
-      "mean_signed_error": -0.022
+      "predictions_tested": 2782,
+      "mean_absolute_error": 1.969,
+      "root_mean_squared_error": 2.562,
+      "mean_signed_error": -0.018
     },
     "assists": {
-      "predictions_tested": 2746,
-      "mean_absolute_error": 1.422,
-      "root_mean_squared_error": 1.899,
+      "predictions_tested": 2782,
+      "mean_absolute_error": 1.427,
+      "root_mean_squared_error": 1.906,
       "mean_signed_error": -0.043
     }
   },
   "comparison": {
     "points": {
       "version3": {
-        "predictions_tested": 2746,
-        "mean_absolute_error": 4.856,
-        "root_mean_squared_error": 6.302,
-        "mean_signed_error": -0.325
+        "predictions_tested": 2782,
+        "mean_absolute_error": 4.865,
+        "root_mean_squared_error": 6.314,
+        "mean_signed_error": -0.319
       },
       "version4": {
-        "predictions_tested": 2746,
-        "mean_absolute_error": 4.876,
-        "root_mean_squared_error": 6.317,
-        "mean_signed_error": -0.28
+        "predictions_tested": 2782,
+        "mean_absolute_error": 4.886,
+        "root_mean_squared_error": 6.329,
+        "mean_signed_error": -0.274
       },
       "winner": "Version 3",
-      "mae_improvement": -0.02,
-      "mae_improvement_percent": -0.41
+      "mae_improvement": -0.021,
+      "mae_improvement_percent": -0.43
     },
     "rebounds": {
       "version3": {
-        "predictions_tested": 2746,
-        "mean_absolute_error": 1.962,
-        "root_mean_squared_error": 2.551,
-        "mean_signed_error": -0.033
+        "predictions_tested": 2782,
+        "mean_absolute_error": 1.969,
+        "root_mean_squared_error": 2.561,
+        "mean_signed_error": -0.03
       },
       "version4": {
-        "predictions_tested": 2746,
-        "mean_absolute_error": 1.962,
-        "root_mean_squared_error": 2.552,
-        "mean_signed_error": -0.022
+        "predictions_tested": 2782,
+        "mean_absolute_error": 1.969,
+        "root_mean_squared_error": 2.562,
+        "mean_signed_error": -0.018
       },
       "winner": "Tie",
       "mae_improvement": 0.0,
@@ -59,34 +59,34 @@
     },
     "assists": {
       "version3": {
-        "predictions_tested": 2746,
-        "mean_absolute_error": 1.42,
-        "root_mean_squared_error": 1.899,
+        "predictions_tested": 2782,
+        "mean_absolute_error": 1.424,
+        "root_mean_squared_error": 1.906,
         "mean_signed_error": -0.054
       },
       "version4": {
-        "predictions_tested": 2746,
-        "mean_absolute_error": 1.422,
-        "root_mean_squared_error": 1.899,
+        "predictions_tested": 2782,
+        "mean_absolute_error": 1.427,
+        "root_mean_squared_error": 1.906,
         "mean_signed_error": -0.043
       },
       "winner": "Version 3",
-      "mae_improvement": -0.002,
-      "mae_improvement_percent": -0.14
+      "mae_improvement": -0.003,
+      "mae_improvement_percent": -0.21
     }
   },
   "minutes_comparison": {
     "version3": {
-      "predictions_tested": 2746,
-      "mean_absolute_error": 4.442,
-      "root_mean_squared_error": 5.77,
-      "mean_signed_error": -0.225
+      "predictions_tested": 2782,
+      "mean_absolute_error": 4.457,
+      "root_mean_squared_error": 5.798,
+      "mean_signed_error": -0.224
     },
     "version4": {
-      "predictions_tested": 2746,
-      "mean_absolute_error": 4.439,
-      "root_mean_squared_error": 5.772,
-      "mean_signed_error": -0.129
+      "predictions_tested": 2782,
+      "mean_absolute_error": 4.454,
+      "root_mean_squared_error": 5.803,
+      "mean_signed_error": -0.126
     },
     "winner": "Version 4",
     "mae_improvement": 0.003,
