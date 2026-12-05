@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:23:39.891713+00:00",
+  "generated_at": "2026-12-05T20:15:02.835039+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -617,6 +617,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542445",
+      "name": "Jalen Green",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-05T19:31Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61822",
       "name": "Herbert Jones",
       "team": "NOP",
@@ -634,17 +645,6 @@
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Foot | day-to-day",
-      "date": "2026-12-03T05:51Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61820",
-      "name": "Jalen Green",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
       "date": "2026-12-03T05:51Z",
       "team_match": "feed"
     },
