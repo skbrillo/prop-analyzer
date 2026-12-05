@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T17:36:34.261494+00:00",
+  "generated_at": "2026-12-05T18:24:59.880338+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 96,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 100,
+  "players_with_team": 96,
   "players_without_team": 0,
   "status_counts": {
-    "T": 23,
-    "O": 76,
+    "T": 20,
+    "O": 75,
     "U": 1
   },
   "players": [
@@ -261,17 +261,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Thumb | out",
       "date": "2026-12-02T22:45Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542379",
-      "name": "Ebuka Okorie",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Oblique | out",
-      "date": "2026-12-04T22:19Z",
       "team_match": "feed"
     },
     {
@@ -529,13 +518,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542317",
+      "injury_record_id": "542427",
       "name": "Pelle Larsson",
       "team": "MIA",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-04T02:15Z",
+      "date": "2026-12-05T17:41Z",
       "team_match": "feed"
     },
     {
@@ -991,6 +980,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542430",
+      "name": "RJ Barrett",
+      "team": "TOR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-12-05T17:57Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542374",
       "name": "Kawhi Leonard",
       "team": "TOR",
@@ -1002,17 +1002,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61830",
-      "name": "Collin Murray-Boyles",
-      "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Lower Leg | day-to-day",
-      "date": "2026-12-03T05:55Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "-61829",
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
@@ -1020,39 +1009,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Sprain | Ankle | day-to-day",
       "date": "2026-12-03T05:54Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61827",
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Knee | day-to-day",
-      "date": "2026-12-03T05:54Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61825",
-      "name": "Immanuel Quickley",
-      "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Foot | day-to-day",
-      "date": "2026-12-03T05:53Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541959",
-      "name": "RJ Barrett",
-      "team": "TOR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-12-02T00:20Z",
       "team_match": "feed"
     },
     {
