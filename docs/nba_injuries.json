@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T00:34:48.235148+00:00",
+  "generated_at": "2026-12-06T01:55:28.214191+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 94,
+  "player_count": 91,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 94,
+  "players_with_team": 91,
   "players_without_team": 0,
   "status_counts": {
-    "T": 17,
+    "T": 14,
     "O": 76,
     "U": 1
   },
@@ -426,39 +426,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Toe | out",
       "date": "2026-12-04T20:51Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542217",
-      "name": "Darius Garland",
-      "team": "LAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Groin | day-to-day",
-      "date": "2026-12-03T15:05Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61833",
-      "name": "Brandon Ingram",
-      "team": "LAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Achilles | day-to-day",
-      "date": "2026-12-03T06:04Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61832",
-      "name": "Rui Hachimura",
-      "team": "LAC",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-12-03T06:04Z",
       "team_match": "feed"
     },
     {
