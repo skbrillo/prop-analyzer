@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T20:15:20.703227+00:00",
+  "generated_at": "2026-12-06T21:14:30.226826+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 93,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,10 +34,10 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 93,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "T": 17,
+    "T": 19,
     "O": 75,
     "U": 1
   },
@@ -99,13 +99,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "541768",
+      "injury_record_id": "542530",
+      "name": "Egor Demin",
+      "team": "BKN",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Back | day-to-day",
+      "date": "2026-12-06T20:41Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542529",
       "name": "Moritz Wagner",
       "team": "BKN",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Knee | out",
-      "date": "2026-11-30T23:18Z",
+      "date": "2026-12-06T20:36Z",
       "team_match": "feed"
     },
     {
@@ -517,13 +528,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542427",
+      "injury_record_id": "542532",
       "name": "Pelle Larsson",
       "team": "MIA",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-05T17:41Z",
+      "date": "2026-12-06T20:52Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542531",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Toe | day-to-day",
+      "date": "2026-12-06T20:51Z",
       "team_match": "feed"
     },
     {
@@ -533,7 +555,7 @@
       "team": "MIL",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Coach's Decision | out",
+      "reason": "out",
       "date": "2026-12-05T23:55Z",
       "team_match": "feed"
     },
