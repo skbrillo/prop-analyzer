@@ -2424,13 +2424,14 @@
    "outside_hash": "61e7d1bbb13b",
    "result": "pending",
    "close_main_book": "draftkings",
-   "close_main_line": 36.5,
-   "close_main_odds": -111,
-   "line_move": 0.0,
+   "close_main_line": 37.5,
+   "close_main_odds": -114,
+   "line_move": 1.0,
    "close_book": "draftkings",
    "close_line": 36.5,
    "close_odds": -111,
-   "price_clv": -0.0292
+   "price_clv": -0.0292,
+   "moved_our_way": true
   },
   "nfl-receiver|20651086720585d058276e2bd05e29d7|dalton schultz|receptions": {
    "locked_at": "2026-12-03T20:54:03+00:00",
@@ -3731,7 +3732,7 @@
    "result": "pending",
    "close_main_book": "betmgm",
    "close_main_line": 4.5,
-   "close_main_odds": 120,
+   "close_main_odds": 125,
    "line_move": 1.0,
    "close_book": "draftkings",
    "close_line": 3.5,
@@ -4433,13 +4434,13 @@
    "price_clv": -0.0305
   }
  },
- "updated_at": "2026-12-06T20:31:54+00:00",
+ "updated_at": "2026-12-06T21:14:03+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
   "fp_cal": {
-   "receptions": 1.0461538461538462,
-   "rec_yds": 1.2612244897959184
+   "receptions": 1.0873015873015874,
+   "rec_yds": 1.248390022675737
   }
  }
 }
