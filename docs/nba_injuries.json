@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T21:58:13.024476+00:00",
+  "generated_at": "2026-12-06T22:37:45.182889+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 93,
+  "player_count": 91,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 93,
+  "players_with_team": 91,
   "players_without_team": 0,
   "status_counts": {
-    "T": 16,
-    "O": 76,
+    "T": 13,
+    "O": 77,
     "U": 1
   },
   "players": [
@@ -132,13 +132,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "540867",
-      "name": "Dennis Schroder",
+      "injury_record_id": "-61906",
+      "name": "Coby White",
       "team": "CHA",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-11-24T22:32Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Back | day-to-day",
+      "date": "2026-12-06T22:19Z",
       "team_match": "feed"
     },
     {
@@ -176,24 +176,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542513",
+      "injury_record_id": "542543",
       "name": "Meleek Thomas",
       "team": "CLE",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-06T17:49Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542457",
-      "name": "Jarrett Allen",
-      "team": "CLE",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Strain | Oblique | day-to-day",
-      "date": "2026-12-05T22:07Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-12-06T22:12Z",
       "team_match": "feed"
     },
     {
@@ -396,6 +385,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542545",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-12-06T22:20Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542373",
       "name": "Quenton Jackson",
       "team": "IND",
@@ -403,28 +403,6 @@
       "raw_status": "Out",
       "reason": "Fracture | Foot | out",
       "date": "2026-12-04T18:42Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61816",
-      "name": "T.J. McConnell",
-      "team": "IND",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-12-03T05:38Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542085",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-12-02T18:24Z",
       "team_match": "feed"
     },
     {
@@ -561,13 +539,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542510",
+      "injury_record_id": "-61907",
       "name": "Jaden McDaniels",
       "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-06T17:27Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-12-06T22:24Z",
       "team_match": "feed"
     },
     {
