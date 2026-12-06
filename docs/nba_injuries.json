@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:56:46.765842+00:00",
+  "generated_at": "2026-12-06T17:34:43.562882+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -38,8 +38,8 @@
   "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "T": 17,
-    "O": 75,
+    "T": 16,
+    "O": 76,
     "U": 1
   },
   "players": [
@@ -1013,13 +1013,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542455",
+      "injury_record_id": "542509",
       "name": "Deandre Ayton",
       "team": "WAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-05T21:48Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-12-06T17:18Z",
       "team_match": "feed"
     },
     {
