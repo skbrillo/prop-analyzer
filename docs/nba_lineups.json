@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:29:04.736261+00:00",
+  "generated_at": "2026-12-06T22:24:44.276563+00:00",
   "source": "RotoWire",
   "games": {
     "401909452": {
@@ -267,8 +267,8 @@
       "tipoff": "2026-12-06T20:30:00+00:00",
       "home": "HOU",
       "away": "PHX",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": -59.1,
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": -114.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -351,14 +351,12 @@
       "tipoff": "2026-12-06T22:00:00+00:00",
       "home": "UTA",
       "away": "MIL",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": 30.9,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": -24.7,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Keyonte George",
           "team": "UTA"
@@ -380,7 +378,7 @@
           "team": "UTA"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Ryan Rollins",
           "team": "MIL"
@@ -402,6 +400,8 @@
           "team": "MIL"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Josh Green",
@@ -466,8 +466,8 @@
       "tipoff": "2026-12-06T23:00:00+00:00",
       "home": "CLE",
       "away": "ORL",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": 90.9,
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": 35.3,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -524,6 +524,11 @@
           "status": "out"
         },
         {
+          "name": "Meleek Thomas",
+          "team": "CLE",
+          "status": "out"
+        },
+        {
           "name": "Nae'Qwan Tomlin",
           "team": "CLE",
           "status": "out"
@@ -554,6 +559,11 @@
       "out_players": [
         {
           "name": "Evan Mobley",
+          "team": "CLE",
+          "status": "out"
+        },
+        {
+          "name": "Meleek Thomas",
           "team": "CLE",
           "status": "out"
         },
@@ -591,8 +601,8 @@
       "tipoff": "2026-12-06T23:00:00+00:00",
       "home": "NYK",
       "away": "WAS",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": 90.9,
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": 35.3,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -644,6 +654,11 @@
       ],
       "home_out": [
         {
+          "name": "OG Anunoby",
+          "team": "NYK",
+          "status": "out"
+        },
+        {
           "name": "Jordan Clarkson",
           "team": "NYK",
           "status": "out"
@@ -672,6 +687,11 @@
         }
       ],
       "out_players": [
+        {
+          "name": "OG Anunoby",
+          "team": "NYK",
+          "status": "out"
+        },
         {
           "name": "Jordan Clarkson",
           "team": "NYK",
@@ -706,8 +726,8 @@
       "tipoff": "2026-12-07T00:00:00+00:00",
       "home": "MIN",
       "away": "LAC",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": 150.9,
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": 95.3,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -715,7 +735,7 @@
       "away_starters": [],
       "home_projected": [
         {
-          "name": "Terrence Shannon",
+          "name": "Bones Hyland",
           "team": "MIN"
         },
         {
@@ -723,11 +743,11 @@
           "team": "MIN"
         },
         {
-          "name": "Jonathan Kuminga",
+          "name": "Terrence Shannon",
           "team": "MIN"
         },
         {
-          "name": "Jaden McDaniels",
+          "name": "Jonathan Kuminga",
           "team": "MIN"
         },
         {
@@ -777,6 +797,11 @@
           "name": "Anthony Edwards",
           "team": "MIN",
           "status": "out"
+        },
+        {
+          "name": "Jaden McDaniels",
+          "team": "MIN",
+          "status": "out"
         }
       ],
       "away_out": [
@@ -818,6 +843,11 @@
           "status": "out"
         },
         {
+          "name": "Jaden McDaniels",
+          "team": "MIN",
+          "status": "out"
+        },
+        {
           "name": "Bradley Beal",
           "team": "LAC",
           "status": "out"
@@ -841,8 +871,8 @@
       "tipoff": "2026-12-07T00:00:00+00:00",
       "home": "OKC",
       "away": "LAL",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": 150.9,
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": 95.3,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -955,8 +985,8 @@
       "tipoff": "2026-12-07T02:00:00+00:00",
       "home": "DEN",
       "away": "SAC",
-      "checked_at": "2026-12-06T21:29:04.736261+00:00",
-      "minutes_before_tipoff": 270.9,
+      "checked_at": "2026-12-06T22:24:44.276563+00:00",
+      "minutes_before_tipoff": 215.3,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
