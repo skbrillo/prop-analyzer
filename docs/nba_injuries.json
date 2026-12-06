@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:35:02.840051+00:00",
+  "generated_at": "2026-12-06T15:25:24.024568+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -38,8 +38,8 @@
   "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "T": 15,
-    "O": 77,
+    "T": 17,
+    "O": 75,
     "U": 1
   },
   "players": [
@@ -276,6 +276,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61884",
+      "name": "Javonte Green",
+      "team": "DET",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Groin | day-to-day",
+      "date": "2026-12-06T14:59Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542476",
       "name": "Paul Reed",
       "team": "DET",
@@ -283,17 +294,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Ankle | day-to-day",
       "date": "2026-12-06T04:12Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542473",
-      "name": "Javonte Green",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Groin | out",
-      "date": "2026-12-06T02:03Z",
       "team_match": "feed"
     },
     {
@@ -837,13 +837,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542451",
+      "injury_record_id": "-61885",
       "name": "Jrue Holiday",
       "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Shoulder | out",
-      "date": "2026-12-05T21:00Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Shoulder | day-to-day",
+      "date": "2026-12-06T15:16Z",
       "team_match": "feed"
     },
     {
