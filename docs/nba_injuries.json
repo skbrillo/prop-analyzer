@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T21:14:30.226826+00:00",
+  "generated_at": "2026-12-06T21:58:13.024476+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 95,
+  "player_count": 93,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 95,
+  "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "T": 19,
-    "O": 75,
+    "T": 16,
+    "O": 76,
     "U": 1
   },
   "players": [
@@ -550,17 +550,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "542468",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "out",
-      "date": "2026-12-05T23:55Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541707",
       "name": "Myles Turner",
       "team": "MIL",
@@ -627,35 +616,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542445",
-      "name": "Jalen Green",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-05T19:31Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61822",
-      "name": "Herbert Jones",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Tendinitis | Knee | day-to-day",
-      "date": "2026-12-03T05:52Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61821",
+      "injury_record_id": "542539",
       "name": "Bennedict Mathurin",
       "team": "NOP",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Foot | day-to-day",
-      "date": "2026-12-03T05:51Z",
+      "date": "2026-12-06T21:29Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542538",
+      "name": "Karlo Matkovic",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Achilles | day-to-day",
+      "date": "2026-12-06T21:27Z",
       "team_match": "feed"
     },
     {
@@ -671,6 +649,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542540",
+      "name": "OG Anunoby",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Hamstring | out",
+      "date": "2026-12-06T21:31Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542461",
       "name": "Jordan Clarkson",
       "team": "NYK",
@@ -678,17 +667,6 @@
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
       "date": "2026-12-05T22:13Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542456",
-      "name": "OG Anunoby",
-      "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Hamstring | day-to-day",
-      "date": "2026-12-05T22:06Z",
       "team_match": "feed"
     },
     {
@@ -957,13 +935,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542430",
+      "injury_record_id": "542535",
+      "name": "Trayce Jackson-Davis",
+      "team": "TOR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-06T21:14Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542534",
       "name": "RJ Barrett",
       "team": "TOR",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-12-05T17:57Z",
+      "date": "2026-12-06T21:14Z",
       "team_match": "feed"
     },
     {
@@ -975,17 +964,6 @@
       "raw_status": "Out",
       "reason": "Inflammation | Knee | out",
       "date": "2026-12-04T20:43Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61829",
-      "name": "Trayce Jackson-Davis",
-      "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-03T05:54Z",
       "team_match": "feed"
     },
     {
