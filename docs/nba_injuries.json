@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T17:34:43.562882+00:00",
+  "generated_at": "2026-12-06T18:23:47.985021+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 93,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 93,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "T": 16,
+    "T": 18,
     "O": 76,
     "U": 1
   },
@@ -162,6 +162,17 @@
       "raw_status": "Out",
       "reason": "Hand | out",
       "date": "2026-11-12T21:35Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542513",
+      "name": "Meleek Thomas",
+      "team": "CLE",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-06T17:49Z",
       "team_match": "feed"
     },
     {
@@ -558,6 +569,17 @@
       "raw_status": "Out",
       "reason": "Sprain | Knee | out",
       "date": "2026-11-30T19:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542510",
+      "name": "Jaden McDaniels",
+      "team": "MIN",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-06T17:27Z",
       "team_match": "feed"
     },
     {
