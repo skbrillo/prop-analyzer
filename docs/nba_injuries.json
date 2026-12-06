@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T23:49:23.125796+00:00",
+  "generated_at": "2026-12-06T00:34:48.235148+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 95,
+  "player_count": 94,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 95,
+  "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
-    "T": 18,
+    "T": 17,
     "O": 76,
     "U": 1
   },
@@ -551,24 +551,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542240",
+      "injury_record_id": "542468",
       "name": "Kasparas Jakucionis",
       "team": "MIL",
       "status": "O",
       "raw_status": "Out",
       "reason": "Coach's Decision | out",
-      "date": "2026-12-03T15:34Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61768",
-      "name": "Cormac Ryan",
-      "team": "MIL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Ankle | day-to-day",
-      "date": "2026-12-02T16:01Z",
+      "date": "2026-12-05T23:55Z",
       "team_match": "feed"
     },
     {
@@ -991,6 +980,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542469",
+      "name": "Svi Mykhailiuk",
+      "team": "UTA",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Calf | out",
+      "date": "2026-12-06T00:07Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542454",
       "name": "Josh Green",
       "team": "UTA",
@@ -998,17 +998,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
       "date": "2026-12-05T21:34Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542145",
-      "name": "Svi Mykhailiuk",
-      "team": "UTA",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Calf | out",
-      "date": "2026-12-03T01:05Z",
       "team_match": "feed"
     },
     {
