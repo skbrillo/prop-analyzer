@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-05T22:45:54.161990+00:00",
+  "generated_at_utc": "2026-12-06T09:50:08.466317+00:00",
   "regular_season_only": true,
-  "games_validated": 327,
-  "accepted_rows": 7197,
-  "explicit_dnp_rows": 1391,
+  "games_validated": 329,
+  "accepted_rows": 7246,
+  "explicit_dnp_rows": 1394,
   "rejection_counts": {
     "non_regular_season_game": 67,
     "invalid_stats_or_minutes": 26
@@ -3279,6 +3279,26 @@
       ],
       "player_logs": 19,
       "explicit_dnps": 6
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "401909452",
+      "teams": [
+        "DET",
+        "BOS"
+      ],
+      "player_logs": 24,
+      "explicit_dnps": 3
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "401909453",
+      "teams": [
+        "POR",
+        "MEM"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 0
     }
   ],
   "status": "accepted"

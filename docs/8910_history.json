@@ -7525,20 +7525,22 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-05T10:47:01.583434+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 10.0,
+      "actual_minutes": 19.0,
+      "outcome": "win",
+      "profit": 90.09,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "BOS"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "BOS",
+      "verified_opponent": "DET"
     }
   },
-  "updated_at": "2026-12-05T22:45:57.796926+00:00"
+  "updated_at": "2026-12-06T09:50:09.905553+00:00"
 }
