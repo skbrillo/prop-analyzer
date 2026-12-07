@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T14:52:22.733351+00:00",
+  "generated_at": "2026-12-07T15:51:29.159297+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 91,
+  "player_count": 92,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 91,
+  "players_with_team": 92,
   "players_without_team": 0,
   "status_counts": {
     "T": 17,
-    "O": 73,
+    "O": 74,
     "U": 1
   },
   "players": [
@@ -220,6 +220,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542606",
+      "name": "Dereck Lively II",
+      "team": "DAL",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Surgery | Foot | out",
+      "date": "2026-12-07T15:11Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61889",
       "name": "Marcus Sasser",
       "team": "DAL",
@@ -249,17 +260,6 @@
       "raw_status": "Out",
       "reason": "Inflammation | Heel | out",
       "date": "2026-12-01T23:22Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541553",
-      "name": "Dereck Lively II",
-      "team": "DAL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Surgery | Foot | out",
-      "date": "2026-11-29T22:57Z",
       "team_match": "feed"
     },
     {
@@ -337,6 +337,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Knee | out",
       "date": "2026-11-24T18:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542605",
+      "name": "Gary Payton II",
+      "team": "GSW",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-12-07T14:59Z",
       "team_match": "feed"
     },
     {
