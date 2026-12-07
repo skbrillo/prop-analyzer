@@ -1,6 +1,10 @@
 {
- "updated_at": "2026-12-07T01:17:37+00:00",
+ "updated_at": "2026-12-07T11:08:22+00:00",
  "teams": {
+  "Seattle Seahawks": "SEA",
+  "Dallas Cowboys": "DAL",
+  "Los Angeles Rams": "LAR",
+  "Kansas City Chiefs": "KC",
   "Atlanta Falcons": "ATL",
   "Detroit Lions": "DET",
   "Chicago Bears": "CHI",
@@ -25,22 +29,12 @@
   "Buffalo Bills": "BUF",
   "Pittsburgh Steelers": "PIT",
   "Houston Texans": "HOU",
-  "Los Angeles Rams": "LAR",
-  "Kansas City Chiefs": "KC",
-  "Seattle Seahawks": "SEA",
-  "Dallas Cowboys": "DAL",
   "New York Jets": "NYJ",
   "Indianapolis Colts": "IND",
   "Baltimore Ravens": "BAL",
   "Las Vegas Raiders": "LV"
  },
  "games": [
-  {
-   "espn_id": "401873107",
-   "home": "PIT",
-   "away": "HOU",
-   "commence_time": "2026-12-07T01:20Z"
-  },
   {
    "espn_id": "401873108",
    "home": "SEA",
@@ -139,110 +133,6 @@
   }
  ],
  "injuries": {
-  "PIT": [
-   {
-    "player": "Drew Allar",
-    "player_id": "4714771",
-    "status": "Out"
-   },
-   {
-    "player": "Jack Sawyer",
-    "player_id": "4431590",
-    "status": "Out"
-   },
-   {
-    "player": "Kaden Wetjen",
-    "player_id": "5081338",
-    "status": "Out"
-   },
-   {
-    "player": "Esezi Otomewo",
-    "player_id": "4240759",
-    "status": "Out"
-   },
-   {
-    "player": "Eli Heidenreich",
-    "player_id": "5081508",
-    "status": "Out"
-   },
-   {
-    "player": "Drew Allar",
-    "player_id": "4714771",
-    "status": "Out"
-   },
-   {
-    "player": "Jack Sawyer",
-    "player_id": "4431590",
-    "status": "Out"
-   },
-   {
-    "player": "Kaden Wetjen",
-    "player_id": "5081338",
-    "status": "Out"
-   },
-   {
-    "player": "Esezi Otomewo",
-    "player_id": "4240759",
-    "status": "Out"
-   },
-   {
-    "player": "Eli Heidenreich",
-    "player_id": "5081508",
-    "status": "Out"
-   }
-  ],
-  "HOU": [
-   {
-    "player": "Nikko Remigio",
-    "player_id": "4372716",
-    "status": "Out"
-   },
-   {
-    "player": "Braden Smith",
-    "player_id": "3121595",
-    "status": "Out"
-   },
-   {
-    "player": "Wyatt Teller",
-    "player_id": "3045474",
-    "status": "Out"
-   },
-   {
-    "player": "Blake Fisher",
-    "player_id": "4432699",
-    "status": "Out"
-   },
-   {
-    "player": "Jake Hansen",
-    "player_id": "4033812",
-    "status": "Out"
-   },
-   {
-    "player": "Nikko Remigio",
-    "player_id": "4372716",
-    "status": "Out"
-   },
-   {
-    "player": "Braden Smith",
-    "player_id": "3121595",
-    "status": "Out"
-   },
-   {
-    "player": "Wyatt Teller",
-    "player_id": "3045474",
-    "status": "Out"
-   },
-   {
-    "player": "Blake Fisher",
-    "player_id": "4432699",
-    "status": "Out"
-   },
-   {
-    "player": "Jake Hansen",
-    "player_id": "4033812",
-    "status": "Out"
-   }
-  ],
   "SEA": [
    {
     "player": "Anthony Bradford",
@@ -727,6 +617,33 @@
     "status": "Out"
    }
   ],
+  "HOU": [
+   {
+    "player": "Aireontae Ersery",
+    "player_id": "4429693",
+    "status": "Questionable"
+   },
+   {
+    "player": "Nikko Remigio",
+    "player_id": "4372716",
+    "status": "Out"
+   },
+   {
+    "player": "Braden Smith",
+    "player_id": "3121595",
+    "status": "Out"
+   },
+   {
+    "player": "Wyatt Teller",
+    "player_id": "3045474",
+    "status": "Out"
+   },
+   {
+    "player": "Blake Fisher",
+    "player_id": "4432699",
+    "status": "Out"
+   }
+  ],
   "CAR": [
    {
     "player": "Ja'Tavion Sanders",
@@ -999,6 +916,11 @@
   ],
   "BUF": [
    {
+    "player": "Keon Coleman",
+    "player_id": "4635008",
+    "status": "Out"
+   },
+   {
     "player": "Terrel Bernard",
     "player_id": "4259166",
     "status": "Questionable"
@@ -1006,11 +928,6 @@
    {
     "player": "T.J. Sanders",
     "player_id": "4684527",
-    "status": "Out"
-   },
-   {
-    "player": "Keon Coleman",
-    "player_id": "4635008",
     "status": "Out"
    },
    {
@@ -1048,6 +965,33 @@
    {
     "player": "Albert Regis",
     "player_id": "4612298",
+    "status": "Out"
+   }
+  ],
+  "PIT": [
+   {
+    "player": "Rico Dowdle",
+    "player_id": "4038815",
+    "status": "Questionable"
+   },
+   {
+    "player": "Drew Allar",
+    "player_id": "4714771",
+    "status": "Out"
+   },
+   {
+    "player": "Jack Sawyer",
+    "player_id": "4431590",
+    "status": "Out"
+   },
+   {
+    "player": "Kaden Wetjen",
+    "player_id": "5081338",
+    "status": "Out"
+   },
+   {
+    "player": "Esezi Otomewo",
+    "player_id": "4240759",
     "status": "Out"
    }
   ]
