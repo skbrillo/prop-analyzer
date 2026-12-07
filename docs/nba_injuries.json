@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:48:23.380138+00:00",
+  "generated_at": "2026-12-07T17:50:42.180310+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -37,8 +37,8 @@
   "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "O": 75,
-    "T": 17,
+    "O": 77,
+    "T": 15,
     "U": 1
   },
   "players": [
@@ -154,13 +154,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542524",
+      "injury_record_id": "542660",
       "name": "Norman Powell",
       "team": "CHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-12-06T19:08Z",
+      "date": "2026-12-07T17:36Z",
       "team_match": "feed"
     },
     {
@@ -550,6 +550,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "542658",
+      "name": "Jaylen Clark",
+      "team": "MIN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-12-07T17:24Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542656",
+      "name": "Donte DiVincenzo",
+      "team": "MIN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Surgery | Achilles | out",
+      "date": "2026-12-07T17:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61912",
       "name": "Jaden McDaniels",
       "team": "MIN",
@@ -572,28 +594,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "541497",
-      "name": "Jaylen Clark",
-      "team": "MIN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-11-29T19:07Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "540827",
-      "name": "Donte DiVincenzo",
-      "team": "MIN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Surgery | Achilles | out",
-      "date": "2026-11-24T17:10Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "536718",
       "name": "Anthony Edwards",
       "team": "MIN",
@@ -605,24 +605,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542539",
-      "name": "Bennedict Mathurin",
+      "injury_record_id": "542662",
+      "name": "Karlo Matkovic",
       "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Foot | day-to-day",
-      "date": "2026-12-06T21:29Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Achilles | out",
+      "date": "2026-12-07T17:38Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "542538",
-      "name": "Karlo Matkovic",
+      "injury_record_id": "542661",
+      "name": "Bennedict Mathurin",
       "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Achilles | day-to-day",
-      "date": "2026-12-06T21:27Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Foot | out",
+      "date": "2026-12-07T17:38Z",
       "team_match": "feed"
     },
     {
