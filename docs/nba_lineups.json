@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:27:09.262409+00:00",
+  "generated_at": "2026-12-07T02:39:44.335841+00:00",
   "source": "RotoWire",
   "games": {
     "401909452": {
@@ -267,8 +267,8 @@
       "tipoff": "2026-12-06T20:30:00+00:00",
       "home": "HOU",
       "away": "PHX",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": -297.2,
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -369.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -341,8 +341,8 @@
       "tipoff": "2026-12-06T22:00:00+00:00",
       "home": "UTA",
       "away": "MIL",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": -207.2,
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -279.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -407,11 +407,6 @@
           "name": "Lauri Markkanen",
           "team": "UTA",
           "status": "out"
-        },
-        {
-          "name": "Svi Mykhailiuk",
-          "team": "UTA",
-          "status": "out"
         }
       ],
       "away_out": [
@@ -438,11 +433,6 @@
           "status": "out"
         },
         {
-          "name": "Svi Mykhailiuk",
-          "team": "UTA",
-          "status": "out"
-        },
-        {
           "name": "Myles Turner",
           "team": "MIL",
           "status": "out"
@@ -456,8 +446,8 @@
       "tipoff": "2026-12-06T23:00:00+00:00",
       "home": "CLE",
       "away": "ORL",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": -147.2,
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -219.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -591,8 +581,8 @@
       "tipoff": "2026-12-06T23:00:00+00:00",
       "home": "NYK",
       "away": "WAS",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": -147.2,
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -219.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -716,8 +706,8 @@
       "tipoff": "2026-12-07T00:00:00+00:00",
       "home": "MIN",
       "away": "LAC",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": -87.2,
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -159.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -861,8 +851,8 @@
       "tipoff": "2026-12-07T00:00:00+00:00",
       "home": "OKC",
       "away": "LAL",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": -87.2,
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -159.7,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -975,14 +965,12 @@
       "tipoff": "2026-12-07T02:00:00+00:00",
       "home": "DEN",
       "away": "SAC",
-      "checked_at": "2026-12-07T01:27:09.262409+00:00",
-      "minutes_before_tipoff": 32.8,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-07T02:39:44.335841+00:00",
+      "minutes_before_tipoff": -39.7,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Jamal Murray",
           "team": "DEN"
@@ -1004,13 +992,9 @@
           "team": "DEN"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Darius Acuff",
-          "team": "SAC"
-        },
-        {
-          "name": "Emanuel Sharp",
           "team": "SAC"
         },
         {
@@ -1022,10 +1006,16 @@
           "team": "SAC"
         },
         {
+          "name": "Precious Achiuwa",
+          "team": "SAC"
+        },
+        {
           "name": "Domantas Sabonis",
           "team": "SAC"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Spencer Jones",
