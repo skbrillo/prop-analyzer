@@ -1,10 +1,6 @@
 {
- "updated_at": "2026-12-07T00:22:23+00:00",
+ "updated_at": "2026-12-07T01:17:37+00:00",
  "teams": {
-  "Minnesota Vikings": "MIN",
-  "Carolina Panthers": "CAR",
-  "New England Patriots": "NE",
-  "Buffalo Bills": "BUF",
   "Atlanta Falcons": "ATL",
   "Detroit Lions": "DET",
   "Chicago Bears": "CHI",
@@ -23,6 +19,10 @@
   "Miami Dolphins": "MIA",
   "Arizona Cardinals": "ARI",
   "Philadelphia Eagles": "PHI",
+  "Minnesota Vikings": "MIN",
+  "Carolina Panthers": "CAR",
+  "New England Patriots": "NE",
+  "Buffalo Bills": "BUF",
   "Pittsburgh Steelers": "PIT",
   "Houston Texans": "HOU",
   "Los Angeles Rams": "LAR",
@@ -35,18 +35,6 @@
   "Las Vegas Raiders": "LV"
  },
  "games": [
-  {
-   "espn_id": "401873106",
-   "home": "MIN",
-   "away": "CAR",
-   "commence_time": "2026-12-06T21:25Z"
-  },
-  {
-   "espn_id": "401873105",
-   "home": "NE",
-   "away": "BUF",
-   "commence_time": "2026-12-06T21:25Z"
-  },
   {
    "espn_id": "401873107",
    "home": "PIT",
@@ -151,214 +139,6 @@
   }
  ],
  "injuries": {
-  "MIN": [
-   {
-    "player": "Andrew Van Ginkel",
-    "player_id": "3133487",
-    "status": "Questionable"
-   },
-   {
-    "player": "Myles Price",
-    "player_id": "4430656",
-    "status": "Out"
-   },
-   {
-    "player": "Carson Wentz",
-    "player_id": "2573079",
-    "status": "Out"
-   },
-   {
-    "player": "Isaiah Rodgers",
-    "player_id": "4044540",
-    "status": "Out"
-   },
-   {
-    "player": "Henry Byrd",
-    "player_id": "4367995",
-    "status": "Out"
-   },
-   {
-    "player": "Andrew Van Ginkel",
-    "player_id": "3133487",
-    "status": "Questionable"
-   },
-   {
-    "player": "Myles Price",
-    "player_id": "4430656",
-    "status": "Out"
-   },
-   {
-    "player": "Carson Wentz",
-    "player_id": "2573079",
-    "status": "Out"
-   },
-   {
-    "player": "Isaiah Rodgers",
-    "player_id": "4044540",
-    "status": "Out"
-   },
-   {
-    "player": "Henry Byrd",
-    "player_id": "4367995",
-    "status": "Out"
-   }
-  ],
-  "CAR": [
-   {
-    "player": "Ja'Tavion Sanders",
-    "player_id": "4431588",
-    "status": "Out"
-   },
-   {
-    "player": "Haynes King",
-    "player_id": "4428993",
-    "status": "Out"
-   },
-   {
-    "player": "Aaron Hall",
-    "player_id": "4602967",
-    "status": "Out"
-   },
-   {
-    "player": "Sam Hecht",
-    "player_id": "4874515",
-    "status": "Out"
-   },
-   {
-    "player": "TeRah Edwards",
-    "player_id": "4431077",
-    "status": "Out"
-   },
-   {
-    "player": "Ja'Tavion Sanders",
-    "player_id": "4431588",
-    "status": "Out"
-   },
-   {
-    "player": "Haynes King",
-    "player_id": "4428993",
-    "status": "Out"
-   },
-   {
-    "player": "Aaron Hall",
-    "player_id": "4602967",
-    "status": "Out"
-   },
-   {
-    "player": "Sam Hecht",
-    "player_id": "4874515",
-    "status": "Out"
-   },
-   {
-    "player": "TeRah Edwards",
-    "player_id": "4431077",
-    "status": "Out"
-   }
-  ],
-  "NE": [
-   {
-    "player": "Karon Prunty",
-    "player_id": "4606666",
-    "status": "Out"
-   },
-   {
-    "player": "Drake Maye",
-    "player_id": "4431452",
-    "status": "Out"
-   },
-   {
-    "player": "Marcus Bryant",
-    "player_id": "4565293",
-    "status": "Out"
-   },
-   {
-    "player": "Dametrious Crownover",
-    "player_id": "4431526",
-    "status": "Out"
-   },
-   {
-    "player": "Carlton Davis III",
-    "player_id": "3916923",
-    "status": "Out"
-   },
-   {
-    "player": "Karon Prunty",
-    "player_id": "4606666",
-    "status": "Out"
-   },
-   {
-    "player": "Drake Maye",
-    "player_id": "4431452",
-    "status": "Out"
-   },
-   {
-    "player": "Marcus Bryant",
-    "player_id": "4565293",
-    "status": "Out"
-   },
-   {
-    "player": "Dametrious Crownover",
-    "player_id": "4431526",
-    "status": "Out"
-   },
-   {
-    "player": "Carlton Davis III",
-    "player_id": "3916923",
-    "status": "Out"
-   }
-  ],
-  "BUF": [
-   {
-    "player": "Terrel Bernard",
-    "player_id": "4259166",
-    "status": "Questionable"
-   },
-   {
-    "player": "T.J. Sanders",
-    "player_id": "4684527",
-    "status": "Out"
-   },
-   {
-    "player": "Keon Coleman",
-    "player_id": "4635008",
-    "status": "Out"
-   },
-   {
-    "player": "Jalon Kilgore",
-    "player_id": "5076951",
-    "status": "Out"
-   },
-   {
-    "player": "Mike Danna",
-    "player_id": "3915487",
-    "status": "Out"
-   },
-   {
-    "player": "Terrel Bernard",
-    "player_id": "4259166",
-    "status": "Questionable"
-   },
-   {
-    "player": "T.J. Sanders",
-    "player_id": "4684527",
-    "status": "Out"
-   },
-   {
-    "player": "Keon Coleman",
-    "player_id": "4635008",
-    "status": "Out"
-   },
-   {
-    "player": "Jalon Kilgore",
-    "player_id": "5076951",
-    "status": "Out"
-   },
-   {
-    "player": "Mike Danna",
-    "player_id": "3915487",
-    "status": "Out"
-   }
-  ],
   "PIT": [
    {
     "player": "Drew Allar",
@@ -539,6 +319,60 @@
    {
     "player": "Jake Ferguson",
     "player_id": "4242355",
+    "status": "Out"
+   }
+  ],
+  "NE": [
+   {
+    "player": "Karon Prunty",
+    "player_id": "4606666",
+    "status": "Out"
+   },
+   {
+    "player": "Drake Maye",
+    "player_id": "4431452",
+    "status": "Out"
+   },
+   {
+    "player": "Marcus Bryant",
+    "player_id": "4565293",
+    "status": "Out"
+   },
+   {
+    "player": "Dametrious Crownover",
+    "player_id": "4431526",
+    "status": "Out"
+   },
+   {
+    "player": "Carlton Davis III",
+    "player_id": "3916923",
+    "status": "Out"
+   }
+  ],
+  "MIN": [
+   {
+    "player": "Andrew Van Ginkel",
+    "player_id": "3133487",
+    "status": "Questionable"
+   },
+   {
+    "player": "Myles Price",
+    "player_id": "4430656",
+    "status": "Out"
+   },
+   {
+    "player": "Carson Wentz",
+    "player_id": "2573079",
+    "status": "Out"
+   },
+   {
+    "player": "Isaiah Rodgers",
+    "player_id": "4044540",
+    "status": "Out"
+   },
+   {
+    "player": "Henry Byrd",
+    "player_id": "4367995",
     "status": "Out"
    }
   ],
@@ -893,6 +727,33 @@
     "status": "Out"
    }
   ],
+  "CAR": [
+   {
+    "player": "Ja'Tavion Sanders",
+    "player_id": "4431588",
+    "status": "Out"
+   },
+   {
+    "player": "Haynes King",
+    "player_id": "4428993",
+    "status": "Out"
+   },
+   {
+    "player": "Aaron Hall",
+    "player_id": "4602967",
+    "status": "Out"
+   },
+   {
+    "player": "Sam Hecht",
+    "player_id": "4874515",
+    "status": "Out"
+   },
+   {
+    "player": "TeRah Edwards",
+    "player_id": "4431077",
+    "status": "Out"
+   }
+  ],
   "NO": [
    {
     "player": "Barion Brown",
@@ -1133,6 +994,33 @@
    {
     "player": "Benjamin St-Juste",
     "player_id": "4258206",
+    "status": "Out"
+   }
+  ],
+  "BUF": [
+   {
+    "player": "Terrel Bernard",
+    "player_id": "4259166",
+    "status": "Questionable"
+   },
+   {
+    "player": "T.J. Sanders",
+    "player_id": "4684527",
+    "status": "Out"
+   },
+   {
+    "player": "Keon Coleman",
+    "player_id": "4635008",
+    "status": "Out"
+   },
+   {
+    "player": "Jalon Kilgore",
+    "player_id": "5076951",
+    "status": "Out"
+   },
+   {
+    "player": "Mike Danna",
+    "player_id": "3915487",
     "status": "Out"
    }
   ],
