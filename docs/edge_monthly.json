@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:27:21.366548+00:00",
+  "generated_at": "2026-12-07T10:04:25.858580+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -4498,19 +4498,33 @@
   "preview_months": {
     "2026-12": {
       "summary": {
-        "picks": 2,
+        "picks": 6,
         "wins": 1,
         "losses": 1,
         "pushes": 0,
         "dnp": 0,
         "invalid": 0,
-        "pending": 0,
+        "pending": 4,
         "settled": 2,
         "win_rate": 50.0,
         "roi": -8.35,
         "profit_units": -0.167
       },
       "days": [
+        {
+          "date": "2026-12-07",
+          "picks": 4,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 4,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        },
         {
           "date": "2026-12-05",
           "picks": 2,
@@ -4559,6 +4573,74 @@
           "actual": 5.0,
           "profit_units": 0.83333,
           "saved_at": "2026-12-05T18:43:43.308971+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 1,
+          "player": "Andrew Nembhard",
+          "team": "Indiana Pacers",
+          "opponent": "Miami Heat",
+          "market": "Assists",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 107,
+          "edge_score": 69.5,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-07T10:04:25.322998+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 2,
+          "player": "Derik Queen",
+          "team": "New Orleans Pelicans",
+          "opponent": "Golden State Warriors",
+          "market": "Rebounds",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 106,
+          "edge_score": 64.4,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-07T10:04:25.322998+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 3,
+          "player": "Herbert Jones",
+          "team": "New Orleans Pelicans",
+          "opponent": "Golden State Warriors",
+          "market": "Rebounds",
+          "side": "Over",
+          "line": 2.5,
+          "odds": 109,
+          "edge_score": 64.3,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-07T10:04:25.322998+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 4,
+          "player": "Moussa Diabate",
+          "team": "Charlotte Hornets",
+          "opponent": "Toronto Raptors",
+          "market": "Rebounds",
+          "side": "Over",
+          "line": 9.5,
+          "odds": -102,
+          "edge_score": 49.2,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-07T10:04:25.322998+00:00",
           "official": false
         }
       ]
