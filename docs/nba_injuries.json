@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T17:50:42.180310+00:00",
+  "generated_at": "2026-12-07T18:49:57.782798+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 93,
+  "player_count": 91,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 93,
+  "players_with_team": 91,
   "players_without_team": 0,
   "status_counts": {
     "O": 77,
-    "T": 15,
+    "T": 13,
     "U": 1
   },
   "players": [
@@ -95,17 +95,6 @@
       "raw_status": "Out",
       "reason": "Knee | out",
       "date": "2026-09-21T19:50Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542530",
-      "name": "Egor Demin",
-      "team": "BKN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Back | day-to-day",
-      "date": "2026-12-06T20:41Z",
       "team_match": "feed"
     },
     {
@@ -671,17 +660,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61856",
-      "name": "Jaden Akins",
-      "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-12-05T16:09Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "541947",
       "name": "Jaylin Williams",
       "team": "OKC",
@@ -781,24 +759,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542305",
+      "injury_record_id": "542669",
       "name": "Dean Wade",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-12-03T22:07Z",
+      "reason": "Illness | out",
+      "date": "2026-12-07T17:57Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "542302",
+      "injury_record_id": "542668",
       "name": "Jaylen Brown",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Hamstring | out",
-      "date": "2026-12-03T22:04Z",
+      "date": "2026-12-07T17:56Z",
       "team_match": "feed"
     },
     {
