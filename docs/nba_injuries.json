@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T15:51:29.159297+00:00",
+  "generated_at": "2026-12-07T16:48:23.380138+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 92,
+  "player_count": 93,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,23 +34,23 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 92,
+  "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
+    "O": 75,
     "T": 17,
-    "O": 74,
     "U": 1
   },
   "players": [
     {
       "id": "",
-      "injury_record_id": "-61855",
+      "injury_record_id": "542627",
       "name": "Luguentz Dort",
       "team": "ATL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Bruise | Shoulder | day-to-day",
-      "date": "2026-12-05T07:00Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Shoulder | out",
+      "date": "2026-12-07T16:08Z",
       "team_match": "feed"
     },
     {
@@ -517,13 +517,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542532",
+      "injury_record_id": "542635",
       "name": "Pelle Larsson",
       "team": "MIA",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-06T20:52Z",
+      "date": "2026-12-07T16:23Z",
       "team_match": "feed"
     },
     {
@@ -634,6 +634,17 @@
       "raw_status": "Day-To-Day",
       "reason": "Knee | day-to-day",
       "date": "2026-11-25T16:11Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61915",
+      "name": "Dalton Knecht",
+      "team": "NYK",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-12-07T16:31Z",
       "team_match": "feed"
     },
     {
@@ -924,13 +935,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542535",
+      "injury_record_id": "542622",
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-12-06T21:14Z",
+      "date": "2026-12-07T15:38Z",
       "team_match": "feed"
     },
     {
