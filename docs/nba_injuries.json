@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T22:27:32.629430+00:00",
+  "generated_at": "2026-12-07T23:27:15.636983+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 92,
+  "player_count": 94,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 92,
+  "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
-    "O": 77,
-    "T": 14,
+    "O": 78,
+    "T": 15,
     "U": 1
   },
   "players": [
@@ -139,6 +139,17 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-11-08T22:31Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542696",
+      "name": "Josh Giddey",
+      "team": "CHI",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-12-07T23:03Z",
       "team_match": "feed"
     },
     {
@@ -462,13 +473,46 @@
     },
     {
       "id": "",
-      "injury_record_id": "540870",
+      "injury_record_id": "542700",
+      "name": "Cedric Coward",
+      "team": "MEM",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Calf | day-to-day",
+      "date": "2026-12-07T23:14Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542699",
+      "name": "Jerami Grant",
+      "team": "MEM",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Calf | out",
+      "date": "2026-12-07T23:09Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542698",
       "name": "Scotty Pippen Jr.",
       "team": "MEM",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Back | out",
-      "date": "2026-11-24T23:04Z",
+      "date": "2026-12-07T23:08Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542697",
+      "name": "Ty Jerome",
+      "team": "MEM",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-12-07T23:07Z",
       "team_match": "feed"
     },
     {
@@ -480,17 +524,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
       "date": "2026-11-23T23:07Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61336",
-      "name": "Jerami Grant",
-      "team": "MEM",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Not Specified | Calf | out",
-      "date": "2026-11-23T04:04Z",
       "team_match": "feed"
     },
     {
@@ -517,24 +550,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542635",
-      "name": "Pelle Larsson",
-      "team": "MIA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Sprain | Ankle | day-to-day",
-      "date": "2026-12-07T16:23Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542531",
+      "injury_record_id": "542695",
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Toe | day-to-day",
-      "date": "2026-12-06T20:51Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Toe | out",
+      "date": "2026-12-07T23:03Z",
       "team_match": "feed"
     },
     {
@@ -902,13 +924,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542523",
+      "injury_record_id": "542694",
       "name": "Tobias Harris",
       "team": "SAS",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Calf | out",
-      "date": "2026-12-06T18:52Z",
+      "date": "2026-12-07T22:59Z",
       "team_match": "feed"
     },
     {
@@ -924,6 +946,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542693",
+      "name": "RJ Barrett",
+      "team": "TOR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Hamstring | out",
+      "date": "2026-12-07T22:57Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542622",
       "name": "Trayce Jackson-Davis",
       "team": "TOR",
@@ -931,17 +964,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
       "date": "2026-12-07T15:38Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542534",
-      "name": "RJ Barrett",
-      "team": "TOR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-12-06T21:14Z",
       "team_match": "feed"
     },
     {
