@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T17:44:16.415438+00:00",
+  "generated_at": "2026-12-08T18:34:10.323050+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 93,
+  "player_count": 94,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 93,
+  "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
-    "O": 73,
-    "T": 19,
+    "O": 75,
+    "T": 18,
     "U": 1
   },
   "players": [
@@ -451,6 +451,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542792",
+      "name": "Ty Jerome",
+      "team": "MEM",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-12-08T17:55Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542700",
       "name": "Cedric Coward",
       "team": "MEM",
@@ -480,17 +491,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Back | out",
       "date": "2026-12-07T23:08Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542697",
-      "name": "Ty Jerome",
-      "team": "MEM",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-12-07T23:07Z",
       "team_match": "feed"
     },
     {
@@ -781,24 +781,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542669",
+      "injury_record_id": "542790",
       "name": "Dean Wade",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
-      "reason": "Illness | out",
-      "date": "2026-12-07T17:57Z",
+      "reason": "Hamstring | out",
+      "date": "2026-12-08T17:50Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "542668",
+      "injury_record_id": "542789",
       "name": "Jaylen Brown",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Hamstring | out",
-      "date": "2026-12-07T17:56Z",
+      "date": "2026-12-08T17:45Z",
       "team_match": "feed"
     },
     {
@@ -909,6 +909,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Achilles | out",
       "date": "2026-10-21T04:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542794",
+      "name": "Luke Kornet",
+      "team": "SAS",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Personal | out",
+      "date": "2026-12-08T18:19Z",
       "team_match": "feed"
     },
     {
