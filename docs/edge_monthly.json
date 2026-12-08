@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:11:13.100628+00:00",
+  "generated_at": "2026-12-08T10:54:21.707791+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -4720,19 +4720,33 @@
   "preview_months": {
     "2026-12": {
       "summary": {
-        "picks": 2,
+        "picks": 5,
         "wins": 1,
         "losses": 1,
         "pushes": 0,
         "dnp": 0,
         "invalid": 0,
-        "pending": 0,
+        "pending": 3,
         "settled": 2,
         "win_rate": 50.0,
         "roi": -8.35,
         "profit_units": -0.167
       },
       "days": [
+        {
+          "date": "2026-12-08",
+          "picks": 3,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "dnp": 0,
+          "invalid": 0,
+          "pending": 3,
+          "settled": 0,
+          "win_rate": null,
+          "roi": null,
+          "profit_units": 0
+        },
         {
           "date": "2026-12-05",
           "picks": 2,
@@ -4781,6 +4795,57 @@
           "actual": 5.0,
           "profit_units": 0.83333,
           "saved_at": "2026-12-05T18:43:43.308971+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-08",
+          "rank": 1,
+          "player": "Stephon Castle",
+          "team": "San Antonio Spurs",
+          "opponent": "Memphis Grizzlies",
+          "market": "Assists",
+          "side": "Over",
+          "line": 6.5,
+          "odds": 108,
+          "edge_score": 62.4,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-08T10:54:21.397330+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-08",
+          "rank": 2,
+          "player": "Baylor Scheierman",
+          "team": "Boston Celtics",
+          "opponent": "Atlanta Hawks",
+          "market": "Rebounds",
+          "side": "Over",
+          "line": 2.5,
+          "odds": -110,
+          "edge_score": 53.9,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-08T10:54:21.397330+00:00",
+          "official": false
+        },
+        {
+          "date": "2026-12-08",
+          "rank": 3,
+          "player": "Sam Hauser",
+          "team": "Boston Celtics",
+          "opponent": "Atlanta Hawks",
+          "market": "Points",
+          "side": "Over",
+          "line": 5.5,
+          "odds": -120,
+          "edge_score": 50.2,
+          "result": "pending",
+          "actual": null,
+          "profit_units": 0,
+          "saved_at": "2026-12-08T10:54:21.397330+00:00",
           "official": false
         }
       ]
