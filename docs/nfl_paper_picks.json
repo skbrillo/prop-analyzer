@@ -2317,7 +2317,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "fanduel",
+   "close_main_line": 24.5,
+   "close_main_odds": -113,
+   "line_move": 0.0,
+   "close_book": "fanduel",
+   "close_line": 24.5,
+   "close_odds": -113,
+   "price_clv": -0.0327,
+   "moved_our_way": false
   },
   "nfl-receiver|eaab0390ce88e78e4488f06677ffb009|hunter henry|receptions": {
    "locked_at": "2026-12-03T20:54:03+00:00",
@@ -4628,7 +4637,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "betmgm",
+   "close_main_line": 7.5,
+   "close_main_odds": -150,
+   "line_move": 0.0,
+   "close_book": "betmgm",
+   "close_line": 7.5,
+   "close_odds": -150,
+   "price_clv": 0.002,
+   "moved_our_way": true
   },
   "nfl-receiver|20651086720585d058276e2bd05e29d7|dk metcalf|receptions": {
    "locked_at": "2026-12-07T00:22:31+00:00",
@@ -4740,10 +4758,15 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "betmgm",
+   "close_main_line": 25.5,
+   "close_main_odds": -111,
+   "line_move": -2.0,
+   "moved_our_way": true
   }
  },
- "updated_at": "2026-12-07T11:08:27+00:00",
+ "updated_at": "2026-12-08T00:15:34+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
