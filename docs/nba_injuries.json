@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T23:27:15.636983+00:00",
+  "generated_at": "2026-12-08T00:16:29.422552+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 94,
+  "player_count": 92,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 94,
+  "players_with_team": 92,
   "players_without_team": 0,
   "status_counts": {
     "O": 78,
-    "T": 15,
+    "T": 13,
     "U": 1
   },
   "players": [
@@ -121,17 +121,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "542547",
-      "name": "Coby White",
-      "team": "CHA",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Back | day-to-day",
-      "date": "2026-12-06T22:22Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "538194",
       "name": "Kon Knueppel",
       "team": "CHA",
@@ -143,13 +132,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542696",
+      "injury_record_id": "542701",
       "name": "Josh Giddey",
       "team": "CHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
-      "date": "2026-12-07T23:03Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Hamstring | out",
+      "date": "2026-12-07T23:30Z",
       "team_match": "feed"
     },
     {
@@ -359,17 +348,6 @@
       "raw_status": "Out",
       "reason": "Knee | out",
       "date": "2026-12-07T14:59Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542453",
-      "name": "Stephen Curry",
-      "team": "GSW",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Abdomen | out",
-      "date": "2026-12-05T21:07Z",
       "team_match": "feed"
     },
     {
