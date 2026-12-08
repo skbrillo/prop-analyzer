@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T20:31:47.343730+00:00",
+  "generated_at": "2026-12-08T21:29:45.672807+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 94,
+  "player_count": 96,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -16,6 +16,7 @@
     "GSW",
     "IND",
     "LAC",
+    "LAL",
     "MEM",
     "MIA",
     "MIL",
@@ -33,12 +34,12 @@
     "UTA",
     "WAS"
   ],
-  "teams_count": 27,
-  "players_with_team": 94,
+  "teams_count": 28,
+  "players_with_team": 96,
   "players_without_team": 0,
   "status_counts": {
     "O": 75,
-    "T": 18,
+    "T": 20,
     "U": 1
   },
   "players": [
@@ -121,13 +122,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "538194",
+      "injury_record_id": "542807",
       "name": "Kon Knueppel",
       "team": "CHA",
       "status": "O",
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
-      "date": "2026-11-08T22:31Z",
+      "date": "2026-12-08T20:35Z",
       "team_match": "feed"
     },
     {
@@ -447,6 +448,28 @@
       "raw_status": "Out",
       "reason": "Surgery | Shoulder | out",
       "date": "2026-08-26T20:04Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542809",
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Calf | day-to-day",
+      "date": "2026-12-08T20:48Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542808",
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Heel | day-to-day",
+      "date": "2026-12-08T20:43Z",
       "team_match": "feed"
     },
     {
@@ -814,13 +837,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542525",
+      "injury_record_id": "542810",
       "name": "Dejounte Murray",
       "team": "PHX",
       "status": "O",
       "raw_status": "Out",
       "reason": "Not Injury Related | out",
-      "date": "2026-12-06T19:12Z",
+      "date": "2026-12-08T21:00Z",
       "team_match": "feed"
     },
     {
