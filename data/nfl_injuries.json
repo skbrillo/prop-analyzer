@@ -1,8 +1,6 @@
 {
- "updated_at": "2026-12-08T00:15:27+00:00",
+ "updated_at": "2026-12-08T10:55:22+00:00",
  "teams": {
-  "Seattle Seahawks": "SEA",
-  "Dallas Cowboys": "DAL",
   "Los Angeles Rams": "LAR",
   "Kansas City Chiefs": "KC",
   "Atlanta Falcons": "ATL",
@@ -29,18 +27,14 @@
   "Buffalo Bills": "BUF",
   "Pittsburgh Steelers": "PIT",
   "Houston Texans": "HOU",
+  "Seattle Seahawks": "SEA",
+  "Dallas Cowboys": "DAL",
   "New York Jets": "NYJ",
   "Indianapolis Colts": "IND",
   "Baltimore Ravens": "BAL",
   "Las Vegas Raiders": "LV"
  },
  "games": [
-  {
-   "espn_id": "401873108",
-   "home": "SEA",
-   "away": "DAL",
-   "commence_time": "2026-12-08T01:15Z"
-  },
   {
    "espn_id": "401873109",
    "home": "NE",
@@ -133,86 +127,17 @@
   }
  ],
  "injuries": {
-  "SEA": [
-   {
-    "player": "Abraham Lucas",
-    "player_id": "4245171",
-    "status": "Out"
-   },
-   {
-    "player": "Chase Lundt",
-    "player_id": "4427843",
-    "status": "Out"
-   },
-   {
-    "player": "Nick Mullens",
-    "player_id": "3059989",
-    "status": "Out"
-   },
-   {
-    "player": "Jadarian Price",
-    "player_id": "4685512",
-    "status": "Out"
-   },
-   {
-    "player": "Jarran Reed",
-    "player_id": "3115312",
-    "status": "Out"
-   },
-   {
-    "player": "Abraham Lucas",
-    "player_id": "4245171",
-    "status": "Out"
-   },
-   {
-    "player": "Chase Lundt",
-    "player_id": "4427843",
-    "status": "Out"
-   },
-   {
-    "player": "Nick Mullens",
-    "player_id": "3059989",
-    "status": "Out"
-   },
-   {
-    "player": "Jadarian Price",
-    "player_id": "4685512",
-    "status": "Out"
-   },
-   {
-    "player": "Jarran Reed",
-    "player_id": "3115312",
-    "status": "Out"
-   }
-  ],
-  "DAL": [
-   {
-    "player": "KaVontae Turpin",
-    "player_id": "3676833",
-    "status": "Out"
-   },
-   {
-    "player": "Elijah Klein",
-    "player_id": "4362066",
-    "status": "Out"
-   },
-   {
-    "player": "Jonathan Mingo",
-    "player_id": "4426485",
-    "status": "Out"
-   },
-   {
-    "player": "Devin Moore",
-    "player_id": "4702577",
-    "status": "Out"
-   },
-   {
-    "player": "Jake Ferguson",
-    "player_id": "4242355",
-    "status": "Out"
-   }
-  ],
   "NE": [
+   {
+    "player": "Marcus Jones",
+    "player_id": "4241720",
+    "status": "Questionable"
+   },
+   {
+    "player": "Christian Elliss",
+    "player_id": "4245273",
+    "status": "Questionable"
+   },
    {
     "player": "DeMario Douglas",
     "player_id": "4427095",
@@ -227,19 +152,24 @@
     "player": "Morgan Moses",
     "player_id": "16771",
     "status": "Questionable"
-   },
-   {
-    "player": "Marcus Jones",
-    "player_id": "4241720",
-    "status": "Questionable"
-   },
-   {
-    "player": "Christian Elliss",
-    "player_id": "4245273",
-    "status": "Questionable"
    }
   ],
   "MIN": [
+   {
+    "player": "Andrew Van Ginkel",
+    "player_id": "3133487",
+    "status": "Questionable"
+   },
+   {
+    "player": "Blake Cashman",
+    "player_id": "3728281",
+    "status": "Out"
+   },
+   {
+    "player": "Myles Price",
+    "player_id": "4430656",
+    "status": "Out"
+   },
    {
     "player": "Charles Demmings",
     "player_id": "5091793",
@@ -249,21 +179,6 @@
     "player": "Joe Huber",
     "player_id": "4690210",
     "status": "Questionable"
-   },
-   {
-    "player": "Christian Darrisaw",
-    "player_id": "4361985",
-    "status": "Questionable"
-   },
-   {
-    "player": "Jordan Addison",
-    "player_id": "4429205",
-    "status": "Questionable"
-   },
-   {
-    "player": "Isaiah Rodgers",
-    "player_id": "4044540",
-    "status": "Out"
    }
   ],
   "CIN": [
@@ -430,6 +345,11 @@
   ],
   "MIA": [
    {
+    "player": "Rodney McGraw",
+    "player_id": "4433974",
+    "status": "Out"
+   },
+   {
     "player": "Seydou Traore",
     "player_id": "4714379",
     "status": "Out"
@@ -448,14 +368,14 @@
     "player": "Malik Willis",
     "player_id": "4242512",
     "status": "Injured Reserve"
-   },
-   {
-    "player": "Jared Wayne",
-    "player_id": "4430681",
-    "status": "Out"
    }
   ],
   "CHI": [
+   {
+    "player": "Josh Blackwell",
+    "player_id": "4240459",
+    "status": "Questionable"
+   },
    {
     "player": "Colston Loveland",
     "player_id": "4723086",
@@ -464,11 +384,6 @@
    {
     "player": "Caleb Williams",
     "player_id": "4431611",
-    "status": "Questionable"
-   },
-   {
-    "player": "Josh Blackwell",
-    "player_id": "4240459",
     "status": "Questionable"
    },
    {
@@ -483,6 +398,11 @@
    }
   ],
   "NYJ": [
+   {
+    "player": "Anez Cooper",
+    "player_id": "4905597",
+    "status": "Injured Reserve"
+   },
    {
     "player": "Omar Cooper Jr.",
     "player_id": "4723820",
@@ -501,11 +421,6 @@
    {
     "player": "Max Mitchell",
     "player_id": "4373656",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Kiko Mauigoa",
-    "player_id": "4700136",
     "status": "Injured Reserve"
    }
   ],
@@ -798,11 +713,6 @@
   ],
   "SF": [
    {
-    "player": "Deebo Samuel Sr.",
-    "player_id": "3126486",
-    "status": "Out"
-   },
-   {
     "player": "C.J. West",
     "player_id": "4686308",
     "status": "Out"
@@ -810,6 +720,11 @@
    {
     "player": "Malik Mustapha",
     "player_id": "4696211",
+    "status": "Out"
+   },
+   {
+    "player": "Deebo Samuel Sr.",
+    "player_id": "3126486",
     "status": "Out"
    },
    {
@@ -825,6 +740,21 @@
   ],
   "LAR": [
    {
+    "player": "Omar Speights",
+    "player_id": "4428550",
+    "status": "Doubtful"
+   },
+   {
+    "player": "Coleman Shelton",
+    "player_id": "3052180",
+    "status": "Out"
+   },
+   {
+    "player": "Ethan Evans",
+    "player_id": "5125875",
+    "status": "Out"
+   },
+   {
     "player": "Kyren Williams",
     "player_id": "4430737",
     "status": "Questionable"
@@ -833,20 +763,32 @@
     "player": "Myles Garrett",
     "player_id": "3122132",
     "status": "Questionable"
+   }
+  ],
+  "SEA": [
+   {
+    "player": "Nick Mullens",
+    "player_id": "3059989",
+    "status": "Out"
    },
    {
-    "player": "Davante Adams",
-    "player_id": "16800",
-    "status": "Injured Reserve"
+    "player": "Abraham Lucas",
+    "player_id": "4245171",
+    "status": "Out"
    },
    {
-    "player": "Omar Speights",
-    "player_id": "4428550",
-    "status": "Doubtful"
+    "player": "Chase Lundt",
+    "player_id": "4427843",
+    "status": "Out"
    },
    {
-    "player": "Ethan Evans",
-    "player_id": "5125875",
+    "player": "Jadarian Price",
+    "player_id": "4685512",
+    "status": "Out"
+   },
+   {
+    "player": "Jarran Reed",
+    "player_id": "3115312",
     "status": "Out"
    }
   ],
@@ -933,6 +875,11 @@
   ],
   "JAX": [
    {
+    "player": "Matt Dickerson",
+    "player_id": "3134316",
+    "status": "Injured Reserve"
+   },
+   {
     "player": "Brenton Strange",
     "player_id": "4430539",
     "status": "Out"
@@ -951,11 +898,6 @@
     "player": "Wyatt Milum",
     "player_id": "4431463",
     "status": "Out"
-   },
-   {
-    "player": "Cole Van Lanen",
-    "player_id": "4035791",
-    "status": "Questionable"
    }
   ],
   "PIT": [
