@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-07T23:06:36.868654+00:00",
+  "updated_at": "2026-12-08T10:11:11.524151+00:00",
   "notes": "1-unit flat stake per prediction. Both sides are tracked independently; do not combine as a betting strategy. ROI excludes pushes. No closing-line data.",
   "summary": {
     "predictions": 8474,
-    "settled": 7742,
-    "pending": 732,
-    "wins": 3707,
-    "losses": 4035,
+    "settled": 7921,
+    "pending": 553,
+    "wins": 3798,
+    "losses": 4123,
     "pushes": 0,
-    "win_rate": 0.4788,
-    "profit_units": -544.495,
-    "roi": -0.0703
+    "win_rate": 0.4795,
+    "profit_units": -545.976,
+    "roi": -0.0689
   },
   "positive_ev": {
     "predictions": 2359,
-    "settled": 2134,
-    "pending": 225,
-    "wins": 1067,
-    "losses": 1067,
+    "settled": 2182,
+    "pending": 177,
+    "wins": 1091,
+    "losses": 1091,
     "pushes": 0,
     "win_rate": 0.5,
-    "profit_units": -56.968,
-    "roi": -0.0267
+    "profit_units": -58.573,
+    "roi": -0.0268
   },
   "by_market": {
     "points": {
       "predictions": 4005,
-      "settled": 3664,
-      "pending": 341,
-      "wins": 1835,
-      "losses": 1829,
+      "settled": 3757,
+      "pending": 248,
+      "wins": 1885,
+      "losses": 1872,
       "pushes": 0,
-      "win_rate": 0.5008,
-      "profit_units": -182.952,
-      "roi": -0.0499
+      "win_rate": 0.5017,
+      "profit_units": -180.749,
+      "roi": -0.0481
     },
     "rebounds": {
       "predictions": 2507,
-      "settled": 2298,
-      "pending": 209,
-      "wins": 1087,
-      "losses": 1211,
+      "settled": 2348,
+      "pending": 159,
+      "wins": 1111,
+      "losses": 1237,
       "pushes": 0,
-      "win_rate": 0.473,
-      "profit_units": -150.717,
-      "roi": -0.0656
+      "win_rate": 0.4732,
+      "profit_units": -152.718,
+      "roi": -0.065
     },
     "assists": {
       "predictions": 1962,
-      "settled": 1780,
-      "pending": 182,
-      "wins": 785,
-      "losses": 995,
+      "settled": 1816,
+      "pending": 146,
+      "wins": 802,
+      "losses": 1014,
       "pushes": 0,
-      "win_rate": 0.441,
-      "profit_units": -210.825,
-      "roi": -0.1184
+      "win_rate": 0.4416,
+      "profit_units": -212.509,
+      "roi": -0.117
     }
   },
   "by_side": {
     "over": {
       "predictions": 4338,
-      "settled": 3962,
-      "pending": 376,
-      "wins": 1829,
-      "losses": 2133,
+      "settled": 4053,
+      "pending": 285,
+      "wins": 1865,
+      "losses": 2188,
       "pushes": 0,
-      "win_rate": 0.4616,
-      "profit_units": -403.453,
-      "roi": -0.1018
+      "win_rate": 0.4602,
+      "profit_units": -424.124,
+      "roi": -0.1046
     },
     "under": {
       "predictions": 4136,
-      "settled": 3780,
-      "pending": 356,
-      "wins": 1878,
-      "losses": 1902,
+      "settled": 3868,
+      "pending": 268,
+      "wins": 1933,
+      "losses": 1935,
       "pushes": 0,
-      "win_rate": 0.4968,
-      "profit_units": -141.042,
-      "roi": -0.0373
+      "win_rate": 0.4997,
+      "profit_units": -121.852,
+      "roi": -0.0315
     }
   },
   "predictions": [
@@ -181911,9 +181911,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -181932,9 +181933,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 1.09,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -181953,9 +181955,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -181974,9 +181977,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 11.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -181995,9 +181999,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182016,9 +182021,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182037,9 +182043,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 20.0,
+      "profit_units": 0.970873786407767,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182079,9 +182086,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182100,9 +182108,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 1.11,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182121,9 +182130,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182142,9 +182152,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182163,9 +182174,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182184,9 +182196,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 12.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182205,9 +182218,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182226,9 +182240,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 14.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182247,9 +182262,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 18.0,
+      "profit_units": 0.8403361344537815,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182268,9 +182284,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182289,9 +182306,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182310,9 +182328,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 22.0,
+      "profit_units": 0.8064516129032258,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182331,9 +182350,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.01,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182352,9 +182372,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -182373,9 +182394,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182394,9 +182416,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182415,9 +182438,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182436,9 +182460,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182457,9 +182482,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.8695652173913043,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182478,9 +182504,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182499,9 +182526,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 1.15,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182520,9 +182548,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.8130081300813008,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182541,9 +182570,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182562,9 +182592,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 22.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182583,9 +182614,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 1.13,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182604,9 +182636,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.9523809523809523,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182625,9 +182658,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 0.0,
+      "profit_units": 1.15,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182646,9 +182680,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.08,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182667,9 +182702,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -182688,9 +182724,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 1.08,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182709,9 +182746,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 18.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182730,9 +182768,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 1.04,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182751,9 +182790,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182772,9 +182812,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 14.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182793,9 +182834,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 0.9345794392523364,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182814,9 +182856,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 1.04,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -182835,9 +182878,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 12.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182856,9 +182900,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.17,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -182877,9 +182922,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -182919,9 +182965,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 20.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -182961,9 +183008,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -182982,9 +183030,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183003,9 +183052,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.9900990099009901,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183024,9 +183074,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T10:04:23.584670+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183045,9 +183096,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 1.01,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -183066,9 +183118,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 11.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183087,9 +183140,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183108,9 +183162,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183129,9 +183184,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 19.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183150,9 +183206,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183171,9 +183228,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 24.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183213,9 +183271,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183234,9 +183293,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183255,9 +183315,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183276,9 +183337,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 0.8928571428571429,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183297,9 +183359,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 1.23,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183318,9 +183381,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183339,9 +183403,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 13.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183360,9 +183425,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 12.0,
+      "profit_units": 0.8130081300813008,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183381,9 +183447,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.8771929824561403,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183402,9 +183469,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.970873786407767,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183423,9 +183491,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 22.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183444,9 +183513,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.9900990099009901,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183465,9 +183535,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183486,9 +183557,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 14.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -183507,9 +183579,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 20.0,
+      "profit_units": 0.8547008547008547,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183528,9 +183601,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 14.0,
+      "profit_units": 0.970873786407767,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183549,9 +183623,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.27,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183570,9 +183645,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183591,9 +183667,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 14.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183612,9 +183689,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.9900990099009901,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -183633,9 +183711,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 20.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183654,9 +183733,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 1.02,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183675,9 +183755,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.01,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183696,9 +183777,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 22.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -183717,9 +183799,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.19,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183738,9 +183821,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183759,9 +183843,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183780,9 +183865,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183801,9 +183887,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 13.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183822,9 +183909,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.01,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183843,9 +183931,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 12.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183864,9 +183953,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183885,9 +183975,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -183927,9 +184018,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183948,9 +184040,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 24.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -183969,9 +184062,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 11.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -183990,9 +184084,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.9009009009009009,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184011,9 +184106,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 19.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184032,9 +184128,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.8928571428571429,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184053,9 +184150,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 11.0,
+      "profit_units": 0.8547008547008547,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184074,9 +184172,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T19:02:30.170576+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184095,9 +184194,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 29.0,
+      "profit_units": 0.847457627118644,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184116,9 +184216,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 16.0,
+      "profit_units": 0.9900990099009901,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184137,9 +184238,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184158,9 +184260,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 11.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184179,9 +184282,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184200,9 +184304,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 17.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184221,9 +184326,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 54.0,
+      "profit_units": 0.8695652173913043,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184242,9 +184348,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.9174311926605505,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184263,9 +184370,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 0.8333333333333334,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184284,9 +184392,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 14.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184305,9 +184414,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 20.0,
+      "profit_units": 0.8771929824561403,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184326,9 +184436,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 24.0,
+      "profit_units": 0.8695652173913043,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184347,9 +184458,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184368,9 +184480,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.970873786407767,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184389,9 +184502,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.8403361344537815,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184410,9 +184524,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184431,9 +184546,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 12.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184452,9 +184568,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 21.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184473,9 +184590,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184494,9 +184612,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184515,9 +184634,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184536,9 +184656,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.8849557522123894,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184557,9 +184678,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 1.24,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184578,9 +184700,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184599,9 +184722,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184620,9 +184744,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 11.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184641,9 +184766,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184662,9 +184788,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184683,9 +184810,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 1.09,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184704,9 +184832,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184725,9 +184854,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 13.0,
+      "profit_units": 0.847457627118644,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184746,9 +184876,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.8333333333333334,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184767,9 +184898,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 22.0,
+      "profit_units": 0.9433962264150944,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184788,9 +184920,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184809,9 +184942,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184830,9 +184964,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184851,9 +184986,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.9900990099009901,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184872,9 +185008,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 22.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -184893,9 +185030,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -184914,9 +185052,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 13.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184935,9 +185074,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -184956,9 +185096,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184977,9 +185118,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -184998,9 +185140,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 11.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185019,9 +185162,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 0.8928571428571429,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185061,9 +185205,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.847457627118644,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185082,9 +185227,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.8,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185103,9 +185249,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185124,9 +185271,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.8928571428571429,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185145,9 +185293,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 21.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -185166,9 +185315,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185187,9 +185337,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185208,9 +185359,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185229,9 +185381,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 1.06,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -185250,9 +185403,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 12.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185271,9 +185425,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 1.02,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185292,9 +185447,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185313,9 +185469,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185334,9 +185491,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185355,9 +185513,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 16.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185376,9 +185535,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185397,9 +185557,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 24.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185418,9 +185579,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185439,9 +185601,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 20.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185460,9 +185623,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 14.0,
+      "profit_units": 0.847457627118644,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185481,9 +185645,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.16,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185502,9 +185667,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185523,9 +185689,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185544,9 +185711,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 0.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185565,9 +185733,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 11.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185586,9 +185755,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185607,9 +185777,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 17.0,
+      "profit_units": 0.8547008547008547,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185628,9 +185799,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 54.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185649,9 +185821,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "63cd50b9d8cecc44c2cc58cb7b382df5",
@@ -185670,9 +185843,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Miami Heat @ Indiana Pacers",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "c89a666a9d73eee6199d4f06701f236d",
@@ -185691,9 +185865,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Brooklyn Nets @ Chicago Bulls",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 1.13,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185712,9 +185887,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -185733,9 +185909,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 1.08,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "bd89317330ba24e319e4b9aaca0704fe",
@@ -185754,9 +185931,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Charlotte Hornets @ Toronto Raptors",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     },
     {
       "event_id": "e9a282884a92c0ee44dc1821c63aaaf8",
@@ -185775,9 +185953,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Golden State Warriors @ New Orleans Pelicans",
       "predicted_at": "2026-12-07T23:06:36.740511+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 29.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-08T10:11:11.524151+00:00"
     }
   ]
 }

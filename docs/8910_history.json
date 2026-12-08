@@ -7969,19 +7969,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-07T19:02:31.338689+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 7.0,
+      "actual_minutes": 15.0,
+      "outcome": "loss",
+      "profit": -100.0,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "NOP"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "NOP",
+      "verified_opponent": "GSW"
     },
     "2026-12-07|zionwilliamson|points": {
       "prediction_id": "a9e6380f26276e7ec499919f",
@@ -8004,19 +8006,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-07T23:06:38.017637+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 29.0,
+      "actual_minutes": 32.0,
+      "outcome": "win",
+      "profit": 84.75,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "NOP"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "NOP",
+      "verified_opponent": "GSW"
     },
     "2026-12-07|kellyoubrejr|points": {
       "prediction_id": "aba0afaed039475cf8ffcc0c",
@@ -8039,19 +8043,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 9,
       "locked_at": "2026-12-07T23:06:38.017637+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 16.0,
+      "actual_minutes": 32.0,
+      "outcome": "win",
+      "profit": 99.01,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "IND"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "IND",
+      "verified_opponent": "MIA"
     },
     "2026-12-07|jalensmith|assists": {
       "prediction_id": "e62bdd8272ebe40ebd17e7d0",
@@ -8074,20 +8080,22 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-07T23:06:38.017637+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 1.0,
+      "actual_minutes": 18.0,
+      "outcome": "loss",
+      "profit": -100.0,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "CHI"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "CHI",
+      "verified_opponent": "BKN"
     }
   },
-  "updated_at": "2026-12-07T23:06:38.017637+00:00"
+  "updated_at": "2026-12-08T10:11:12.602097+00:00"
 }

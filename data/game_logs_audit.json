@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-07T23:06:33.894135+00:00",
+  "generated_at_utc": "2026-12-08T10:11:11.383175+00:00",
   "regular_season_only": true,
-  "games_validated": 336,
-  "accepted_rows": 7400,
-  "explicit_dnp_rows": 1420,
+  "games_validated": 340,
+  "accepted_rows": 7493,
+  "explicit_dnp_rows": 1431,
   "rejection_counts": {
     "non_regular_season_game": 67,
     "invalid_stats_or_minutes": 26
@@ -3369,6 +3369,46 @@
       ],
       "player_logs": 21,
       "explicit_dnps": 5
+    },
+    {
+      "date": "2026-12-07",
+      "game_id": "401937103",
+      "teams": [
+        "IND",
+        "MIA"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 3
+    },
+    {
+      "date": "2026-12-07",
+      "game_id": "401937104",
+      "teams": [
+        "TOR",
+        "CHA"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 5
+    },
+    {
+      "date": "2026-12-07",
+      "game_id": "401937105",
+      "teams": [
+        "CHI",
+        "BKN"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 0
+    },
+    {
+      "date": "2026-12-07",
+      "game_id": "401937106",
+      "teams": [
+        "NO",
+        "GS"
+      ],
+      "player_logs": 23,
+      "explicit_dnps": 3
     }
   ],
   "status": "accepted"
