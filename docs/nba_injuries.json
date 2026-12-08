@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:52:38.917102+00:00",
+  "generated_at": "2026-12-08T08:17:38.833123+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -37,8 +37,8 @@
   "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "O": 77,
-    "T": 15,
+    "O": 76,
+    "T": 16,
     "U": 1
   },
   "players": [
@@ -132,13 +132,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542701",
+      "injury_record_id": "-61936",
       "name": "Josh Giddey",
       "team": "CHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-12-07T23:30Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-12-08T06:48Z",
       "team_match": "feed"
     },
     {
