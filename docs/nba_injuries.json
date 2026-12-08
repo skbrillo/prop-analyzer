@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:49:15.051560+00:00",
+  "generated_at": "2026-12-08T16:53:38.255658+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -37,8 +37,8 @@
   "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "O": 74,
-    "T": 18,
+    "O": 73,
+    "T": 19,
     "U": 1
   },
   "players": [
@@ -341,13 +341,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542605",
+      "injury_record_id": "-61940",
       "name": "Gary Payton II",
       "team": "GSW",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Knee | out",
-      "date": "2026-12-07T14:59Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-12-08T15:41Z",
       "team_match": "feed"
     },
     {
