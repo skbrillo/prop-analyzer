@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T01:48:03.105337+00:00",
+  "generated_at": "2026-12-08T02:46:11.014199+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 92,
+  "player_count": 93,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -34,11 +34,11 @@
     "WAS"
   ],
   "teams_count": 27,
-  "players_with_team": 92,
+  "players_with_team": 93,
   "players_without_team": 0,
   "status_counts": {
-    "O": 78,
-    "T": 13,
+    "O": 77,
+    "T": 15,
     "U": 1
   },
   "players": [
@@ -528,13 +528,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542695",
+      "injury_record_id": "-61935",
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Toe | out",
-      "date": "2026-12-07T23:03Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Toe | day-to-day",
+      "date": "2026-12-08T02:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-61934",
+      "name": "Klay Thompson",
+      "team": "MIA",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Ankle | day-to-day",
+      "date": "2026-12-08T02:21Z",
       "team_match": "feed"
     },
     {
