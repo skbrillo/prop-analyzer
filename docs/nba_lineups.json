@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:40:13.905932+00:00",
+  "generated_at": "2026-12-08T08:11:47.343455+00:00",
   "source": "RotoWire",
   "games": {
     "401937096": {
@@ -1149,18 +1149,102 @@
       "tipoff": "2026-12-09T00:00:00+00:00",
       "home": "ATL",
       "away": "BOS",
-      "checked_at": "2026-12-08T06:40:13.905932+00:00",
-      "minutes_before_tipoff": 1039.8,
+      "checked_at": "2026-12-08T08:11:47.343455+00:00",
+      "minutes_before_tipoff": 948.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
       "home_starters": [],
       "away_starters": [],
-      "home_projected": [],
-      "away_projected": [],
-      "home_out": [],
+      "home_projected": [
+        {
+          "name": "Kingston Flemings",
+          "team": "ATL"
+        },
+        {
+          "name": "Nickeil Alexander-Walker",
+          "team": "ATL"
+        },
+        {
+          "name": "Dyson Daniels",
+          "team": "ATL"
+        },
+        {
+          "name": "Jalen Johnson",
+          "team": "ATL"
+        },
+        {
+          "name": "Onyeka Okongwu",
+          "team": "ATL"
+        }
+      ],
+      "away_projected": [
+        {
+          "name": "Derrick White",
+          "team": "BOS"
+        },
+        {
+          "name": "Jordan Walsh",
+          "team": "BOS"
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "BOS"
+        },
+        {
+          "name": "Paul George",
+          "team": "BOS"
+        },
+        {
+          "name": "Neemias Queta",
+          "team": "BOS"
+        }
+      ],
+      "home_out": [
+        {
+          "name": "Luguentz Dort",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
+          "name": "Mouhamed Gueye",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
+          "name": "CJ McCollum",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
+          "name": "Asa Newell",
+          "team": "ATL",
+          "status": "out"
+        }
+      ],
       "away_out": [],
-      "out_players": [],
+      "out_players": [
+        {
+          "name": "Luguentz Dort",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
+          "name": "Mouhamed Gueye",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
+          "name": "CJ McCollum",
+          "team": "ATL",
+          "status": "out"
+        },
+        {
+          "name": "Asa Newell",
+          "team": "ATL",
+          "status": "out"
+        }
+      ],
       "source": "RotoWire"
     },
     "401937080": {
@@ -1169,18 +1253,103 @@
       "tipoff": "2026-12-09T02:30:00+00:00",
       "home": "MEM",
       "away": "SAS",
-      "checked_at": "2026-12-08T06:40:13.905932+00:00",
-      "minutes_before_tipoff": 1189.8,
+      "checked_at": "2026-12-08T08:11:47.343455+00:00",
+      "minutes_before_tipoff": 1098.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
       "home_starters": [],
       "away_starters": [],
-      "home_projected": [],
-      "away_projected": [],
-      "home_out": [],
-      "away_out": [],
-      "out_players": [],
+      "home_projected": [
+        {
+          "name": "Ty Jerome",
+          "team": "MEM"
+        },
+        {
+          "name": "Cedric Coward",
+          "team": "MEM"
+        },
+        {
+          "name": "Jaylen Wells",
+          "team": "MEM"
+        },
+        {
+          "name": "Kris Murray",
+          "team": "MEM"
+        },
+        {
+          "name": "Zach Edey",
+          "team": "MEM"
+        }
+      ],
+      "away_projected": [
+        {
+          "name": "De'Aaron Fox",
+          "team": "SAS"
+        },
+        {
+          "name": "Stephon Castle",
+          "team": "SAS"
+        },
+        {
+          "name": "Dylan Harper",
+          "team": "SAS"
+        },
+        {
+          "name": "Devin Vassell",
+          "team": "SAS"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "team": "SAS"
+        }
+      ],
+      "home_out": [
+        {
+          "name": "Cameron Boozer",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "GG Jackson",
+          "team": "MEM",
+          "status": "out"
+        }
+      ],
+      "away_out": [
+        {
+          "name": "Tobias Harris",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Jayden Quaintance",
+          "team": "SAS",
+          "status": "out"
+        }
+      ],
+      "out_players": [
+        {
+          "name": "Cameron Boozer",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "GG Jackson",
+          "team": "MEM",
+          "status": "out"
+        },
+        {
+          "name": "Tobias Harris",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Jayden Quaintance",
+          "team": "SAS",
+          "status": "out"
+        }
+      ],
       "source": "RotoWire"
     }
   }
