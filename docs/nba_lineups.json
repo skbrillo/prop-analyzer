@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:44:27.467104+00:00",
+  "generated_at": "2026-12-08T00:42:09.845913+00:00",
   "source": "RotoWire",
   "games": {
     "401937096": {
@@ -730,8 +730,8 @@
       "tipoff": "2026-12-08T00:00:00+00:00",
       "home": "IND",
       "away": "MIA",
-      "checked_at": "2026-12-07T23:44:27.467104+00:00",
-      "minutes_before_tipoff": 15.5,
+      "checked_at": "2026-12-08T00:42:09.845913+00:00",
+      "minutes_before_tipoff": -42.2,
       "status": "confirmed",
       "home_status": "confirmed",
       "away_status": "confirmed",
@@ -835,14 +835,12 @@
       "tipoff": "2026-12-08T00:30:00+00:00",
       "home": "TOR",
       "away": "CHA",
-      "checked_at": "2026-12-07T23:44:27.467104+00:00",
-      "minutes_before_tipoff": 45.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-08T00:42:09.845913+00:00",
+      "minutes_before_tipoff": -12.2,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Immanuel Quickley",
           "team": "TOR"
@@ -864,7 +862,7 @@
           "team": "TOR"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Coby White",
           "team": "CHA"
@@ -886,6 +884,8 @@
           "team": "CHA"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "RJ Barrett",
@@ -940,14 +940,12 @@
       "tipoff": "2026-12-08T01:00:00+00:00",
       "home": "CHI",
       "away": "BKN",
-      "checked_at": "2026-12-07T23:44:27.467104+00:00",
-      "minutes_before_tipoff": 75.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-08T00:42:09.845913+00:00",
+      "minutes_before_tipoff": 17.8,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Tre Jones",
           "team": "CHI"
@@ -969,7 +967,7 @@
           "team": "CHI"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Mikel Brown",
           "team": "BKN"
@@ -991,6 +989,8 @@
           "team": "BKN"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Josh Giddey",
@@ -1055,14 +1055,12 @@
       "tipoff": "2026-12-08T01:00:00+00:00",
       "home": "NOP",
       "away": "GSW",
-      "checked_at": "2026-12-07T23:44:27.467104+00:00",
-      "minutes_before_tipoff": 75.5,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-08T00:42:09.845913+00:00",
+      "minutes_before_tipoff": 17.8,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Jeremiah Fears",
           "team": "NOP"
@@ -1084,7 +1082,7 @@
           "team": "NOP"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "Stephen Curry",
           "team": "GSW"
@@ -1094,18 +1092,20 @@
           "team": "GSW"
         },
         {
+          "name": "Gui Santos",
+          "team": "GSW"
+        },
+        {
           "name": "Yaxel Lendeborg",
           "team": "GSW"
         },
         {
           "name": "Draymond Green",
           "team": "GSW"
-        },
-        {
-          "name": "Charles Bassey",
-          "team": "GSW"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [
         {
           "name": "Bennedict Mathurin",
