@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:00:02.142615+00:00",
+  "generated_at": "2026-12-09T09:51:15.272452+00:00",
   "official_start_date": "2026-11-13",
   "methodology": "Only validated immutable 4 PM Central pregame locks count as official.",
   "months": {
@@ -2743,31 +2743,31 @@
     "2026-12": {
       "summary": {
         "picks": 49,
-        "wins": 26,
+        "wins": 29,
         "losses": 20,
         "pushes": 0,
         "dnp": 0,
         "invalid": 0,
-        "pending": 3,
-        "settled": 46,
-        "win_rate": 56.52,
-        "roi": 10.27,
-        "profit_units": 4.723
+        "pending": 0,
+        "settled": 49,
+        "win_rate": 59.18,
+        "roi": 15.93,
+        "profit_units": 7.805
       },
       "days": [
         {
           "date": "2026-12-08",
           "picks": 3,
-          "wins": 0,
+          "wins": 3,
           "losses": 0,
           "pushes": 0,
           "dnp": 0,
           "invalid": 0,
-          "pending": 3,
-          "settled": 0,
-          "win_rate": null,
-          "roi": null,
-          "profit_units": 0
+          "pending": 0,
+          "settled": 3,
+          "win_rate": 100.0,
+          "roi": 102.73,
+          "profit_units": 3.082
         },
         {
           "date": "2026-12-07",
@@ -3602,9 +3602,9 @@
           "line": 16.5,
           "odds": -103,
           "edge_score": 56.5,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
+          "result": "win",
+          "actual": 20.0,
+          "profit_units": 0.97087,
           "saved_at": "2026-12-08T23:00:01.788547+00:00"
         },
         {
@@ -3618,9 +3618,9 @@
           "line": 1.5,
           "odds": 115,
           "edge_score": 51.9,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
+          "result": "win",
+          "actual": 2.0,
+          "profit_units": 1.15,
           "saved_at": "2026-12-08T23:00:01.788547+00:00"
         },
         {
@@ -3634,9 +3634,9 @@
           "line": 2.5,
           "odds": -104,
           "edge_score": 49.1,
-          "result": "pending",
-          "actual": null,
-          "profit_units": 0,
+          "result": "win",
+          "actual": 5.0,
+          "profit_units": 0.96154,
           "saved_at": "2026-12-08T23:00:01.788547+00:00"
         }
       ]

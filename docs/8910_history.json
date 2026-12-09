@@ -8117,19 +8117,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-08T10:54:21.313970+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 4.0,
+      "actual_minutes": 32.0,
+      "outcome": "loss",
+      "profit": -100.0,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "SAS"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "SAS",
+      "verified_opponent": "MEM"
     },
     "2026-12-08|stephoncastle|points": {
       "prediction_id": "a193c8d9b7648066f0094bed",
@@ -8152,19 +8154,21 @@
       "model_version": "v7-live-injury-screen-experimental",
       "bucket": 8,
       "locked_at": "2026-12-08T10:54:21.313970+00:00",
-      "status": "pending",
-      "actual": null,
-      "actual_minutes": null,
-      "outcome": null,
-      "profit": null,
-      "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
-      "diagnostic_teams_found": [],
-      "diagnostic_match_count": 0,
+      "status": "graded",
+      "actual": 20.0,
+      "actual_minutes": 32.0,
+      "outcome": "win",
+      "profit": 81.97,
+      "stake": 100.0,
+      "reason": "",
+      "diagnostic_category": "graded",
+      "diagnostic_teams_found": [
+        "SAS"
+      ],
+      "diagnostic_match_count": 1,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "SAS",
+      "verified_opponent": "MEM"
     },
     "2026-12-08|tyjerome|points": {
       "prediction_id": "4c866f042215ac8f35468463",
@@ -8193,14 +8197,14 @@
       "outcome": null,
       "profit": null,
       "stake": null,
-      "reason": "Waiting for game completion buffer",
-      "diagnostic_category": "waiting",
+      "reason": "Player not found in ESPN game logs",
+      "diagnostic_category": "player_missing",
       "diagnostic_teams_found": [],
       "diagnostic_match_count": 0,
       "team_recovered_from_logs": false,
-      "verified_team": null,
-      "verified_opponent": null
+      "verified_team": "MEM",
+      "verified_opponent": "SAS"
     }
   },
-  "updated_at": "2026-12-08T23:00:01.699899+00:00"
+  "updated_at": "2026-12-09T09:51:14.727683+00:00"
 }

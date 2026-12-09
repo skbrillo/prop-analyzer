@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-08T23:00:00.555536+00:00",
+  "updated_at": "2026-12-09T09:51:13.478967+00:00",
   "notes": "1-unit flat stake per prediction. Both sides are tracked independently; do not combine as a betting strategy. ROI excludes pushes. No closing-line data.",
   "summary": {
     "predictions": 8566,
-    "settled": 7921,
-    "pending": 645,
-    "wins": 3798,
-    "losses": 4123,
+    "settled": 8009,
+    "pending": 557,
+    "wins": 3841,
+    "losses": 4168,
     "pushes": 0,
-    "win_rate": 0.4795,
-    "profit_units": -545.976,
-    "roi": -0.0689
+    "win_rate": 0.4796,
+    "profit_units": -550.201,
+    "roi": -0.0687
   },
   "positive_ev": {
     "predictions": 2378,
-    "settled": 2182,
-    "pending": 196,
-    "wins": 1091,
-    "losses": 1091,
+    "settled": 2200,
+    "pending": 178,
+    "wins": 1100,
+    "losses": 1100,
     "pushes": 0,
     "win_rate": 0.5,
-    "profit_units": -58.573,
+    "profit_units": -59.011,
     "roi": -0.0268
   },
   "by_market": {
     "points": {
       "predictions": 4049,
-      "settled": 3757,
-      "pending": 292,
-      "wins": 1885,
-      "losses": 1872,
+      "settled": 3799,
+      "pending": 250,
+      "wins": 1907,
+      "losses": 1892,
       "pushes": 0,
-      "win_rate": 0.5017,
-      "profit_units": -180.749,
-      "roi": -0.0481
+      "win_rate": 0.502,
+      "profit_units": -180.627,
+      "roi": -0.0475
     },
     "rebounds": {
       "predictions": 2537,
-      "settled": 2348,
-      "pending": 189,
-      "wins": 1111,
-      "losses": 1237,
+      "settled": 2377,
+      "pending": 160,
+      "wins": 1125,
+      "losses": 1252,
       "pushes": 0,
-      "win_rate": 0.4732,
-      "profit_units": -152.718,
-      "roi": -0.065
+      "win_rate": 0.4733,
+      "profit_units": -153.607,
+      "roi": -0.0646
     },
     "assists": {
       "predictions": 1980,
-      "settled": 1816,
-      "pending": 164,
-      "wins": 802,
-      "losses": 1014,
+      "settled": 1833,
+      "pending": 147,
+      "wins": 809,
+      "losses": 1024,
       "pushes": 0,
-      "win_rate": 0.4416,
-      "profit_units": -212.509,
-      "roi": -0.117
+      "win_rate": 0.4414,
+      "profit_units": -215.966,
+      "roi": -0.1178
     }
   },
   "by_side": {
     "over": {
       "predictions": 4389,
-      "settled": 4053,
-      "pending": 336,
-      "wins": 1865,
-      "losses": 2188,
+      "settled": 4101,
+      "pending": 288,
+      "wins": 1888,
+      "losses": 2213,
       "pushes": 0,
-      "win_rate": 0.4602,
-      "profit_units": -424.124,
-      "roi": -0.1046
+      "win_rate": 0.4604,
+      "profit_units": -427.012,
+      "roi": -0.1041
     },
     "under": {
       "predictions": 4177,
-      "settled": 3868,
-      "pending": 309,
-      "wins": 1933,
-      "losses": 1935,
+      "settled": 3908,
+      "pending": 269,
+      "wins": 1953,
+      "losses": 1955,
       "pushes": 0,
       "win_rate": 0.4997,
-      "profit_units": -121.852,
+      "profit_units": -123.189,
       "roi": -0.0315
     }
   },
@@ -185975,9 +185975,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -185996,9 +185997,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 0.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186017,9 +186019,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186038,9 +186041,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186059,9 +186063,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 20.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186080,9 +186085,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186122,9 +186128,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 1.09,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186143,9 +186150,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 15.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186164,9 +186172,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186206,9 +186215,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186227,9 +186237,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 2.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186248,9 +186259,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.07,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186269,9 +186281,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.8,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186290,9 +186303,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 1.02,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186311,9 +186325,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.8928571428571429,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186332,9 +186347,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 11.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186353,9 +186369,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186395,9 +186412,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 11.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186416,9 +186434,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186437,9 +186456,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 1.17,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186458,9 +186478,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186479,9 +186500,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186500,9 +186522,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186521,9 +186544,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186542,9 +186566,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186584,9 +186609,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 15.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186605,9 +186631,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186626,9 +186653,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186647,9 +186675,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.970873786407767,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186668,9 +186697,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 1.08,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186689,9 +186719,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 0.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186710,9 +186741,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 15.0,
+      "profit_units": 1.02,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186731,9 +186763,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 20.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186752,9 +186785,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.05,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186773,9 +186807,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 0.9433962264150944,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186794,9 +186829,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T10:54:20.332573+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 0.8333333333333334,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186815,9 +186851,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 4.0,
+      "profit_units": 1.21,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -186836,9 +186873,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186857,9 +186895,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186878,9 +186917,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.04,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186899,9 +186939,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 10.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186920,9 +186961,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 13.0,
+      "profit_units": 0.8130081300813008,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186941,9 +186983,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186962,9 +187005,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.9803921568627451,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -186983,9 +187027,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187004,9 +187049,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187025,9 +187071,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187046,9 +187093,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 14.0,
+      "profit_units": 1.07,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187067,9 +187115,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.9523809523809523,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187088,9 +187137,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.8403361344537815,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187109,9 +187159,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 1.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187130,9 +187181,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 16.0,
+      "profit_units": 1.01,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187151,9 +187203,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.9090909090909091,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187172,9 +187225,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187193,9 +187247,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 17.0,
+      "profit_units": 0.9259259259259259,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187214,9 +187269,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 3.0,
+      "profit_units": 0.9345794392523364,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187235,9 +187291,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 17.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187256,9 +187313,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 8.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187277,9 +187335,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187298,9 +187357,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 3.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187319,9 +187379,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 7.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187340,9 +187401,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187361,9 +187423,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187382,9 +187445,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187403,9 +187467,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 2.0,
+      "profit_units": 1.14,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187424,9 +187489,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 0.9615384615384616,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187445,9 +187511,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 8.0,
+      "profit_units": 0.9009009009009009,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187466,9 +187533,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 5.0,
+      "profit_units": 0.8064516129032258,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187487,9 +187555,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187508,9 +187577,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 1.0,
+      "profit_units": 0.8695652173913043,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187529,9 +187599,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187550,9 +187621,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 13.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187571,9 +187643,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 10.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187592,9 +187665,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187613,9 +187687,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T18:52:29.642688+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 7.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187634,9 +187709,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 5.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187655,9 +187731,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 35.0,
+      "profit_units": 0.9345794392523364,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187676,9 +187753,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 4.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187697,9 +187775,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 15.0,
+      "profit_units": 0.819672131147541,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187718,9 +187797,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 20.0,
+      "profit_units": 0.8620689655172413,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187739,9 +187819,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 6.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187760,9 +187841,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 9.0,
+      "profit_units": 0.8264462809917356,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187781,9 +187863,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 9.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "2315ebdd7586241f15d8079cbde10367",
@@ -187802,9 +187885,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "Boston Celtics @ Atlanta Hawks",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 20.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187823,9 +187907,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 16.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187844,9 +187929,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 15.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187865,9 +187951,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "loss",
+      "actual": 35.0,
+      "profit_units": -1.0,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     },
     {
       "event_id": "cb1d65f88748898ec90daf11c9785ded",
@@ -187886,9 +187973,10 @@
       "model": "v7-live-injury-screen-experimental",
       "matchup": "San Antonio Spurs @ Memphis Grizzlies",
       "predicted_at": "2026-12-08T23:00:00.438261+00:00",
-      "result": "pending",
-      "actual": null,
-      "profit_units": null
+      "result": "win",
+      "actual": 6.0,
+      "profit_units": 1.01,
+      "settled_at": "2026-12-09T09:51:13.478967+00:00"
     }
   ]
 }

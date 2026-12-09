@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-08T22:59:58.468765+00:00",
+  "generated_at_utc": "2026-12-09T09:51:13.304801+00:00",
   "regular_season_only": true,
-  "games_validated": 340,
-  "accepted_rows": 7493,
-  "explicit_dnp_rows": 1431,
+  "games_validated": 342,
+  "accepted_rows": 7535,
+  "explicit_dnp_rows": 1439,
   "rejection_counts": {
     "non_regular_season_game": 67,
     "invalid_stats_or_minutes": 26
@@ -3409,6 +3409,26 @@
       ],
       "player_logs": 23,
       "explicit_dnps": 3
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "401937079",
+      "teams": [
+        "ATL",
+        "BOS"
+      ],
+      "player_logs": 18,
+      "explicit_dnps": 8
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": "401937080",
+      "teams": [
+        "MEM",
+        "SA"
+      ],
+      "player_logs": 24,
+      "explicit_dnps": 0
     }
   ],
   "status": "accepted"
