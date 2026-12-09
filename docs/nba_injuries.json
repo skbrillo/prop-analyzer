@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T22:02:09.726693+00:00",
+  "generated_at": "2026-12-09T23:15:24.192452+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 94,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 94,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "O": 71,
-    "T": 22,
+    "O": 73,
+    "T": 21,
     "U": 1
   },
   "players": [
@@ -155,13 +155,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61960",
+      "injury_record_id": "542913",
       "name": "Craig Porter Jr.",
       "team": "CLE",
       "status": "O",
       "raw_status": "Out",
       "reason": "Illness | out",
-      "date": "2026-12-09T21:55Z",
+      "date": "2026-12-09T22:09Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542910",
+      "name": "Meleek Thomas",
+      "team": "CLE",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-09T22:05Z",
       "team_match": "feed"
     },
     {
@@ -173,17 +184,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Toe | out",
       "date": "2026-12-09T21:49Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61909",
-      "name": "Meleek Thomas",
-      "team": "CLE",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-07T03:09Z",
       "team_match": "feed"
     },
     {
@@ -210,6 +210,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "542922",
+      "name": "Walter Clayton Jr.",
+      "team": "DAL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Sprain | Knee | day-to-day",
+      "date": "2026-12-09T22:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542919",
+      "name": "P.J. Washington",
+      "team": "DAL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-09T22:19Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542606",
       "name": "Dereck Lively II",
       "team": "DAL",
@@ -217,28 +239,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Foot | out",
       "date": "2026-12-07T15:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61889",
-      "name": "Marcus Sasser",
-      "team": "DAL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Leg | day-to-day",
-      "date": "2026-12-06T19:01Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542389",
-      "name": "Caleb Martin",
-      "team": "DAL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Sprain | Ankle | out",
-      "date": "2026-12-05T01:43Z",
       "team_match": "feed"
     },
     {
@@ -287,46 +287,46 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61884",
-      "name": "Javonte Green",
-      "team": "DET",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Groin | day-to-day",
-      "date": "2026-12-06T14:59Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542476",
-      "name": "Paul Reed",
-      "team": "DET",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-12-06T04:12Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542378",
-      "name": "Cade Cunningham",
-      "team": "DET",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Knee | out",
-      "date": "2026-12-04T22:19Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542098",
+      "injury_record_id": "542926",
       "name": "Jalen Duren",
       "team": "DET",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
-      "date": "2026-12-02T20:03Z",
+      "date": "2026-12-09T22:35Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542920",
+      "name": "Javonte Green",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Groin | out",
+      "date": "2026-12-09T22:19Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542917",
+      "name": "Paul Reed",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-09T22:14Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542912",
+      "name": "Cade Cunningham",
+      "team": "DET",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-12-09T22:08Z",
       "team_match": "feed"
     },
     {
@@ -386,13 +386,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542545",
+      "injury_record_id": "542918",
       "name": "Johnny Furphy",
       "team": "IND",
       "status": "O",
       "raw_status": "Out",
       "reason": "Knee | out",
-      "date": "2026-12-06T22:20Z",
+      "date": "2026-12-09T22:17Z",
       "team_match": "feed"
     },
     {
@@ -617,24 +617,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61938",
-      "name": "Karlo Matkovic",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Achilles | day-to-day",
-      "date": "2026-12-08T15:13Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61937",
+      "injury_record_id": "542909",
       "name": "Bennedict Mathurin",
       "team": "NOP",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Foot | day-to-day",
-      "date": "2026-12-08T15:13Z",
+      "date": "2026-12-09T22:00Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542908",
+      "name": "Karlo Matkovic",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Achilles | day-to-day",
+      "date": "2026-12-09T21:57Z",
       "team_match": "feed"
     },
     {
@@ -650,6 +650,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542914",
+      "name": "Jordan Clarkson",
+      "team": "NYK",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Plantar Fasciitis | Foot | out",
+      "date": "2026-12-09T22:10Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542907",
       "name": "OG Anunoby",
       "team": "NYK",
@@ -657,17 +668,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Soreness | Hamstring | day-to-day",
       "date": "2026-12-09T21:52Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542879",
-      "name": "Jordan Clarkson",
-      "team": "NYK",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Plantar Fasciitis | Foot | out",
-      "date": "2026-12-09T17:58Z",
       "team_match": "feed"
     },
     {
@@ -782,24 +782,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "542867",
-      "name": "Jaylen Brown",
-      "team": "PHI",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Hamstring | out",
-      "date": "2026-12-09T17:27Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542866",
+      "injury_record_id": "542923",
       "name": "Dean Wade",
       "team": "PHI",
       "status": "O",
       "raw_status": "Out",
       "reason": "Hamstring | out",
-      "date": "2026-12-09T17:26Z",
+      "date": "2026-12-09T22:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542916",
+      "name": "Adem Bona",
+      "team": "PHI",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Back | day-to-day",
+      "date": "2026-12-09T22:14Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542915",
+      "name": "Jaylen Brown",
+      "team": "PHI",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Hamstring | out",
+      "date": "2026-12-09T22:11Z",
       "team_match": "feed"
     },
     {
@@ -826,13 +837,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61885",
+      "injury_record_id": "542928",
       "name": "Jrue Holiday",
       "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Shoulder | day-to-day",
-      "date": "2026-12-06T15:16Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Shoulder | out",
+      "date": "2026-12-09T22:59Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542927",
+      "name": "Damian Lillard",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Calf | out",
+      "date": "2026-12-09T22:58Z",
       "team_match": "feed"
     },
     {
@@ -844,17 +866,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
       "date": "2026-12-05T01:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542383",
-      "name": "Damian Lillard",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Calf | out",
-      "date": "2026-12-05T01:06Z",
       "team_match": "feed"
     },
     {
@@ -958,6 +969,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542925",
+      "name": "RJ Barrett",
+      "team": "TOR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-12-09T22:32Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542897",
       "name": "Kawhi Leonard",
       "team": "TOR",
@@ -965,17 +987,6 @@
       "raw_status": "Out",
       "reason": "Inflammation | Knee | out",
       "date": "2026-12-09T19:14Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542875",
-      "name": "RJ Barrett",
-      "team": "TOR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-12-09T17:53Z",
       "team_match": "feed"
     },
     {
