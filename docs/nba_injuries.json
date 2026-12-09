@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:59:58.000873+00:00",
+  "generated_at": "2026-12-09T22:02:09.726693+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
@@ -38,8 +38,8 @@
   "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
-    "O": 70,
-    "T": 23,
+    "O": 71,
+    "T": 22,
     "U": 1
   },
   "players": [
@@ -100,13 +100,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542529",
+      "injury_record_id": "542905",
       "name": "Moritz Wagner",
       "team": "BKN",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Knee | out",
-      "date": "2026-12-06T20:36Z",
+      "date": "2026-12-09T21:34Z",
       "team_match": "feed"
     },
     {
@@ -155,6 +155,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61960",
+      "name": "Craig Porter Jr.",
+      "team": "CLE",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-12-09T21:55Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542906",
+      "name": "Evan Mobley",
+      "team": "CLE",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Toe | out",
+      "date": "2026-12-09T21:49Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "-61909",
       "name": "Meleek Thomas",
       "team": "CLE",
@@ -184,17 +206,6 @@
       "raw_status": "Out",
       "reason": "Back | out",
       "date": "2026-11-30T18:16Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "541676",
-      "name": "Evan Mobley",
-      "team": "CLE",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Sprain | Toe | out",
-      "date": "2026-11-30T18:11Z",
       "team_match": "feed"
     },
     {
@@ -331,13 +342,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-61940",
+      "injury_record_id": "542904",
       "name": "Gary Payton II",
       "team": "GSW",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Knee | day-to-day",
-      "date": "2026-12-08T15:41Z",
+      "date": "2026-12-09T21:32Z",
       "team_match": "feed"
     },
     {
@@ -639,6 +650,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "542907",
+      "name": "OG Anunoby",
+      "team": "NYK",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Hamstring | day-to-day",
+      "date": "2026-12-09T21:52Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542879",
       "name": "Jordan Clarkson",
       "team": "NYK",
@@ -646,17 +668,6 @@
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
       "date": "2026-12-09T17:58Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542877",
-      "name": "OG Anunoby",
-      "team": "NYK",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Hamstring | day-to-day",
-      "date": "2026-12-09T17:55Z",
       "team_match": "feed"
     },
     {
@@ -1020,17 +1031,6 @@
       "raw_status": "Out",
       "reason": "Sprain | Ankle | out",
       "date": "2026-12-05T21:34Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61911",
-      "name": "Deandre Ayton",
-      "team": "WAS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-07T03:10Z",
       "team_match": "feed"
     },
     {
