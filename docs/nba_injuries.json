@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T01:48:16.801685+00:00",
+  "generated_at": "2026-12-09T02:54:52.260439+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 96,
+  "player_count": 94,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 96,
+  "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
-    "O": 75,
-    "T": 20,
+    "O": 74,
+    "T": 19,
     "U": 1
   },
   "players": [
@@ -492,28 +492,6 @@
       "raw_status": "Out",
       "reason": "Strain | Hamstring | out",
       "date": "2026-12-08T17:55Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542700",
-      "name": "Cedric Coward",
-      "team": "MEM",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Calf | day-to-day",
-      "date": "2026-12-07T23:14Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542698",
-      "name": "Scotty Pippen Jr.",
-      "team": "MEM",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Soreness | Back | out",
-      "date": "2026-12-07T23:08Z",
       "team_match": "feed"
     },
     {
