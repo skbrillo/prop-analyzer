@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T04:08:54.831323+00:00",
+  "generated_at": "2026-12-09T05:40:17.473550+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 95,
+  "player_count": 96,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 95,
+  "players_with_team": 96,
   "players_without_team": 0,
   "status_counts": {
-    "O": 74,
-    "T": 20,
+    "O": 73,
+    "T": 22,
     "U": 1
   },
   "players": [
@@ -914,6 +914,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "-61954",
+      "name": "Luke Kornet",
+      "team": "SAS",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Personal | day-to-day",
+      "date": "2026-12-09T05:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542824",
+      "name": "Keldon Johnson",
+      "team": "SAS",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-12-09T05:03Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542822",
       "name": "Dylan Harper",
       "team": "SAS",
@@ -921,17 +943,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Ankle | day-to-day",
       "date": "2026-12-09T03:43Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542794",
-      "name": "Luke Kornet",
-      "team": "SAS",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Personal | out",
-      "date": "2026-12-08T18:19Z",
       "team_match": "feed"
     },
     {
