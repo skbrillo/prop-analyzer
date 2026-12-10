@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T14:49:13.753519+00:00",
+  "generated_at": "2026-12-10T16:26:14.522806+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 95,
+  "player_count": 94,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 95,
+  "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
-    "O": 74,
-    "T": 20,
+    "O": 72,
+    "T": 21,
     "U": 1
   },
   "players": [
@@ -375,17 +375,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "542918",
-      "name": "Johnny Furphy",
-      "team": "IND",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Knee | out",
-      "date": "2026-12-09T22:17Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "542373",
       "name": "Quenton Jackson",
       "team": "IND",
@@ -617,6 +606,28 @@
     },
     {
       "id": "",
+      "injury_record_id": "542949",
+      "name": "DeAndre Jordan",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-10T15:43Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542948",
+      "name": "Karlo Matkovic",
+      "team": "NOP",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Achilles | day-to-day",
+      "date": "2026-12-10T15:39Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542909",
       "name": "Bennedict Mathurin",
       "team": "NOP",
@@ -624,17 +635,6 @@
       "raw_status": "Day-To-Day",
       "reason": "Foot | day-to-day",
       "date": "2026-12-09T22:00Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542908",
-      "name": "Karlo Matkovic",
-      "team": "NOP",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Achilles | day-to-day",
-      "date": "2026-12-09T21:57Z",
       "team_match": "feed"
     },
     {
@@ -859,17 +859,6 @@
     },
     {
       "id": "",
-      "injury_record_id": "542386",
-      "name": "Yang Hansen",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Sprain | Ankle | out",
-      "date": "2026-12-05T01:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
       "injury_record_id": "538628",
       "name": "Vit Krejci",
       "team": "POR",
@@ -930,7 +919,7 @@
       "team": "SAS",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Hamstring | day-to-day",
+      "reason": "Strain | Hamstring | day-to-day",
       "date": "2026-12-09T05:03Z",
       "team_match": "feed"
     },
