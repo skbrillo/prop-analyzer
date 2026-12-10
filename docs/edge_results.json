@@ -1,13 +1,13 @@
 {
   "model": "edge-v2-7pct-threshold",
-  "generated_at": "2026-12-10T18:22:18.667204+00:00",
+  "generated_at": "2026-12-10T22:19:23.711505+00:00",
   "prediction_model": "v7-live-injury-screen-experimental",
-  "prediction_generated_at": "2026-12-10T18:22:18.603041+00:00",
+  "prediction_generated_at": "2026-12-10T22:19:23.659461+00:00",
   "status": "experimental_not_validated",
   "warning": "Scores and probabilities are not calibrated. RotoWire lineup statuses may change.",
   "lineup_source": "RotoWire",
   "lineup_counts": {
-    "U": 200
+    "U": 198
   },
   "filters": {
     "minimum_ev": 0.02,
@@ -20,9 +20,9 @@
     "exclude_rotowire_out": true
   },
   "counts": {
-    "outcomes": 200,
+    "outcomes": 198,
     "eligible": 0,
-    "rejected": 200,
+    "rejected": 198,
     "top25": 0,
     "qualifying": 0
   },
@@ -31,107 +31,8 @@
   "eligible": [],
   "rejected": [
     {
-      "player": "Collin Sexton",
-      "team": "Los Angeles Lakers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Austin Reaves",
-      "team": "Los Angeles Lakers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "LeBron James",
-      "team": "Philadelphia 76ers",
-      "market": "Points",
-      "side": "Over",
-      "line": 17.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Marcus Smart",
-      "team": "Houston Rockets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Brayden Burries",
-      "team": "Milwaukee Bucks",
-      "market": "Points",
-      "side": "Over",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Moussa Diabate",
-      "team": "Charlotte Hornets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jamal Murray",
-      "team": "Denver Nuggets",
-      "market": "Assists",
-      "side": "Under",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Noah Clowney",
-      "team": "Brooklyn Nets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Charles Bassey",
-      "team": "Golden State Warriors",
-      "market": "Points",
-      "side": "Over",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "De'Anthony Melton",
-      "team": "Golden State Warriors",
+      "player": "Kris Dunn",
+      "team": "Los Angeles Clippers",
       "market": "Rebounds",
       "side": "Over",
       "line": 3.5,
@@ -141,23 +42,133 @@
       ]
     },
     {
-      "player": "Cameron Johnson",
-      "team": "Denver Nuggets",
-      "market": "Assists",
+      "player": "RJ Barrett",
+      "team": "Toronto Raptors",
+      "market": "Points",
       "side": "Over",
-      "line": 2.5,
+      "line": 16.5,
       "lineup_status": "U",
       "reasons": [
-        "edge_below_7_percentage_points",
         "injury_feed_not_fresh"
       ]
     },
     {
-      "player": "John Collins",
-      "team": "Detroit Pistons",
+      "player": "Brayden Burries",
+      "team": "Milwaukee Bucks",
       "market": "Rebounds",
-      "side": "Under",
-      "line": 5.5,
+      "side": "Over",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Zion Williamson",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Over",
+      "line": 21.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Over",
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kelly Oubre Jr.",
+      "team": "Indiana Pacers",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Over",
+      "line": 27.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Collin Gillespie",
+      "team": "Phoenix Suns",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Jarrett Allen",
+      "team": "Cleveland Cavaliers",
+      "market": "Assists",
+      "side": "Over",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Keyonte George",
+      "team": "Utah Jazz",
+      "market": "Points",
+      "side": "Over",
+      "line": 19.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Deni Avdija",
+      "team": "Portland Trail Blazers",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Herbert Jones",
+      "team": "New Orleans Pelicans",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Donovan Mitchell",
+      "team": "Cleveland Cavaliers",
+      "market": "Points",
+      "side": "Over",
+      "line": 25.5,
       "lineup_status": "U",
       "reasons": [
         "injury_feed_not_fresh"
@@ -176,38 +187,14 @@
       ]
     },
     {
-      "player": "Anthony Black",
-      "team": "Orlando Magic",
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
       "market": "Rebounds",
       "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Isaiah Hartenstein",
-      "team": "Oklahoma City Thunder",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 11.5,
+      "line": 5.5,
       "lineup_status": "U",
       "reasons": [
         "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Alperen Sengun",
-      "team": "Houston Rockets",
-      "market": "Points",
-      "side": "Over",
-      "line": 20.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh",
-        "volatile_minutes"
       ]
     },
     {
@@ -216,17 +203,6 @@
       "market": "Assists",
       "side": "Over",
       "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Tre Jones",
-      "team": "Chicago Bulls",
-      "market": "Assists",
-      "side": "Over",
-      "line": 4.5,
       "lineup_status": "U",
       "reasons": [
         "injury_feed_not_fresh"
@@ -245,10 +221,44 @@
       ]
     },
     {
-      "player": "De'Anthony Melton",
-      "team": "Golden State Warriors",
+      "player": "Quentin Grimes",
+      "team": "Los Angeles Lakers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Joel Embiid",
+      "team": "Philadelphia 76ers",
+      "market": "Points",
+      "side": "Under",
+      "line": 23.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "VJ Edgecombe",
+      "team": "Philadelphia 76ers",
       "market": "Points",
       "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Day'Ron Sharpe",
+      "team": "Brooklyn Nets",
+      "market": "Rebounds",
+      "side": "Under",
       "line": 8.5,
       "lineup_status": "U",
       "reasons": [
@@ -257,11 +267,23 @@
       ]
     },
     {
-      "player": "Jalen Brunson",
-      "team": "New York Knicks",
+      "player": "Jalen Green",
+      "team": "New Orleans Pelicans",
       "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Pascal Siakam",
+      "team": "Indiana Pacers",
+      "market": "Rebounds",
       "side": "Under",
-      "line": 27.5,
+      "line": 5.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -269,47 +291,23 @@
       ]
     },
     {
-      "player": "Josh Hart",
-      "team": "New York Knicks",
-      "market": "Assists",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Karl-Anthony Towns",
-      "team": "New York Knicks",
-      "market": "Points",
-      "side": "Over",
-      "line": 19.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Naz Reid",
-      "team": "Charlotte Hornets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jaime Jaquez Jr.",
+      "player": "Kel'el Ware",
       "team": "Milwaukee Bucks",
+      "market": "Assists",
+      "side": "Over",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
       "market": "Rebounds",
       "side": "Over",
-      "line": 4.5,
+      "line": 12.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -317,27 +315,16 @@
       ]
     },
     {
-      "player": "Julius Randle",
-      "team": "Brooklyn Nets",
+      "player": "Isaiah Joe",
+      "team": "Detroit Pistons",
       "market": "Points",
       "side": "Over",
-      "line": 22.5,
+      "line": 16.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Daniss Jenkins",
-      "team": "Detroit Pistons",
-      "market": "Assists",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
+        "injury_feed_not_fresh",
+        "volatile_minutes"
       ]
     },
     {
@@ -353,48 +340,11 @@
       ]
     },
     {
-      "player": "Stephen Curry",
-      "team": "Golden State Warriors",
-      "market": "Assists",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Terrence Shannon Jr.",
-      "team": "Minnesota Timberwolves",
-      "market": "Assists",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Landry Shamet",
-      "team": "New York Knicks",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Donovan Clingan",
-      "team": "Portland Trail Blazers",
+      "player": "Tari Eason",
+      "team": "Houston Rockets",
       "market": "Points",
       "side": "Over",
-      "line": 11.5,
+      "line": 7.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -402,8 +352,32 @@
       ]
     },
     {
-      "player": "Matas Buzelis",
-      "team": "Chicago Bulls",
+      "player": "Kentavious Caldwell-Pope",
+      "team": "Philadelphia 76ers",
+      "market": "Points",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Andrew Nembhard",
+      "team": "Indiana Pacers",
+      "market": "Points",
+      "side": "Under",
+      "line": 13.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Jeremiah Fears",
+      "team": "New Orleans Pelicans",
       "market": "Points",
       "side": "Over",
       "line": 15.5,
@@ -414,110 +388,46 @@
       ]
     },
     {
-      "player": "Charles Bassey",
-      "team": "Golden State Warriors",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Mikel Brown Jr.",
-      "team": "Brooklyn Nets",
+      "player": "Darius Garland",
+      "team": "Los Angeles Clippers",
       "market": "Assists",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Kyshawn George",
-      "team": "Washington Wizards",
-      "market": "Points",
-      "side": "Over",
-      "line": 16.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Grayson Allen",
-      "team": "Charlotte Hornets",
-      "market": "Points",
-      "side": "Over",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jalen Green",
-      "team": "New Orleans Pelicans",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Naz Reid",
-      "team": "Charlotte Hornets",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 7.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Daniss Jenkins",
-      "team": "Detroit Pistons",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Josh Giddey",
-      "team": "Chicago Bulls",
-      "market": "Rebounds",
       "side": "Over",
       "line": 6.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
+        "injury_feed_not_fresh"
       ]
     },
     {
-      "player": "Desmond Bane",
-      "team": "Orlando Magic",
-      "market": "Rebounds",
-      "side": "Under",
+      "player": "Jakob Poeltl",
+      "team": "Toronto Raptors",
+      "market": "Points",
+      "side": "Over",
+      "line": 10.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "market": "Assists",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kevin Durant",
+      "team": "Houston Rockets",
+      "market": "Assists",
+      "side": "Over",
       "line": 3.5,
       "lineup_status": "U",
       "reasons": [
@@ -527,11 +437,37 @@
       ]
     },
     {
-      "player": "Jaden McDaniels",
-      "team": "Minnesota Timberwolves",
+      "player": "Trey Murphy III",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Over",
+      "line": 17.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "AJ Dybantsa",
+      "team": "Washington Wizards",
+      "market": "Assists",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "Indiana Pacers",
       "market": "Points",
       "side": "Under",
-      "line": 19.5,
+      "line": 12.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -542,45 +478,6 @@
     {
       "player": "Christian Braun",
       "team": "Denver Nuggets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jalen Green",
-      "team": "New Orleans Pelicans",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Wendell Carter Jr.",
-      "team": "Orlando Magic",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jalen Smith",
-      "team": "Chicago Bulls",
       "market": "Points",
       "side": "Over",
       "line": 12.5,
@@ -594,9 +491,9 @@
     {
       "player": "Ja'Kobe Walter",
       "team": "Toronto Raptors",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 3.5,
+      "market": "Points",
+      "side": "Over",
+      "line": 9.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -605,8 +502,8 @@
       ]
     },
     {
-      "player": "Trae Young",
-      "team": "Washington Wizards",
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
       "market": "Assists",
       "side": "Over",
       "line": 8.5,
@@ -618,51 +515,11 @@
       ]
     },
     {
-      "player": "Joel Embiid",
-      "team": "Philadelphia 76ers",
+      "player": "Jeremiah Fears",
+      "team": "New Orleans Pelicans",
       "market": "Assists",
       "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Caleb Martin",
-      "team": "Dallas Mavericks",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Anthony Davis",
-      "team": "Washington Wizards",
-      "market": "Points",
-      "side": "Over",
-      "line": 24.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Isaiah Hartenstein",
-      "team": "Oklahoma City Thunder",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
+      "line": 5.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -685,6 +542,19 @@
       ]
     },
     {
+      "player": "Danny Wolf",
+      "team": "Brooklyn Nets",
+      "market": "Assists",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
       "player": "Pascal Siakam",
       "team": "Indiana Pacers",
       "market": "Assists",
@@ -698,11 +568,11 @@
       ]
     },
     {
-      "player": "Miles Bridges",
-      "team": "Phoenix Suns",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Under",
+      "line": 7.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -713,127 +583,8 @@
     {
       "player": "Trey Murphy III",
       "team": "New Orleans Pelicans",
-      "market": "Points",
-      "side": "Over",
-      "line": 17.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jeremiah Fears",
-      "team": "New Orleans Pelicans",
-      "market": "Assists",
-      "side": "Over",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Kevin Huerter",
-      "team": "Detroit Pistons",
       "market": "Rebounds",
       "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "Denver Nuggets",
-      "market": "Assists",
-      "side": "Under",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "Denver Nuggets",
-      "market": "Points",
-      "side": "Under",
-      "line": 25.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Precious Achiuwa",
-      "team": "Sacramento Kings",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Pascal Siakam",
-      "team": "Indiana Pacers",
-      "market": "Points",
-      "side": "Over",
-      "line": 21.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Aaron Gordon",
-      "team": "Denver Nuggets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Alperen Sengun",
-      "team": "Houston Rockets",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Bones Hyland",
-      "team": "Minnesota Timberwolves",
-      "market": "Assists",
-      "side": "Under",
       "line": 4.5,
       "lineup_status": "U",
       "reasons": [
@@ -857,11 +608,11 @@
       ]
     },
     {
-      "player": "Noah Clowney",
-      "team": "Brooklyn Nets",
+      "player": "Anthony Davis",
+      "team": "Washington Wizards",
       "market": "Points",
       "side": "Over",
-      "line": 9.5,
+      "line": 25.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -870,90 +621,11 @@
       ]
     },
     {
-      "player": "John Collins",
-      "team": "Detroit Pistons",
+      "player": "Tyrese Maxey",
+      "team": "Philadelphia 76ers",
       "market": "Points",
       "side": "Under",
-      "line": 14.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Yaxel Lendeborg",
-      "team": "Golden State Warriors",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 7.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Bones Hyland",
-      "team": "Minnesota Timberwolves",
-      "market": "Points",
-      "side": "Over",
-      "line": 15.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jonathan Kuminga",
-      "team": "Minnesota Timberwolves",
-      "market": "Points",
-      "side": "Over",
-      "line": 16.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Isaiah Joe",
-      "team": "Detroit Pistons",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Jeremiah Fears",
-      "team": "New Orleans Pelicans",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Gui Santos",
-      "team": "Golden State Warriors",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
+      "line": 22.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -975,11 +647,11 @@
       ]
     },
     {
-      "player": "Mikal Bridges",
-      "team": "New York Knicks",
-      "market": "Rebounds",
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "market": "Points",
       "side": "Over",
-      "line": 3.5,
+      "line": 25.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -988,16 +660,43 @@
       ]
     },
     {
-      "player": "Goga Bitadze",
-      "team": "Orlando Magic",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 6.5,
+      "player": "Egor Demin",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Over",
+      "line": 8.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
         "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Obi Toppin",
+      "team": "Indiana Pacers",
+      "market": "Assists",
+      "side": "Over",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ousmane Dieng",
+      "team": "Milwaukee Bucks",
+      "market": "Assists",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh",
+        "volatile_minutes"
       ]
     },
     {
@@ -1006,6 +705,72 @@
       "market": "Rebounds",
       "side": "Over",
       "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Keegan Murray",
+      "team": "Sacramento Kings",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Keon Ellis",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Jeremiah Fears",
+      "team": "New Orleans Pelicans",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Danny Wolf",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Under",
+      "line": 22.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1027,11 +792,11 @@
       ]
     },
     {
-      "player": "Landry Shamet",
-      "team": "New York Knicks",
+      "player": "Aaron Nesmith",
+      "team": "Indiana Pacers",
       "market": "Points",
-      "side": "Over",
-      "line": 11.5,
+      "side": "Under",
+      "line": 12.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1040,8 +805,113 @@
       ]
     },
     {
-      "player": "Terrence Shannon Jr.",
-      "team": "Minnesota Timberwolves",
+      "player": "Noah Clowney",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Pascal Siakam",
+      "team": "Indiana Pacers",
+      "market": "Points",
+      "side": "Over",
+      "line": 22.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Toumani Camara",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Klay Thompson",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Collin Gillespie",
+      "team": "Phoenix Suns",
+      "market": "Assists",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kyrie Irving",
+      "team": "Dallas Mavericks",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Mikel Brown Jr.",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Under",
+      "line": 14.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ousmane Dieng",
+      "team": "Milwaukee Bucks",
+      "market": "Points",
+      "side": "Under",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Trae Young",
+      "team": "Washington Wizards",
       "market": "Points",
       "side": "Under",
       "line": 16.5,
@@ -1053,76 +923,11 @@
       ]
     },
     {
-      "player": "Yaxel Lendeborg",
-      "team": "Golden State Warriors",
-      "market": "Assists",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Darius Acuff Jr.",
-      "team": "Sacramento Kings",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jaden McDaniels",
-      "team": "Minnesota Timberwolves",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Tyler Herro",
-      "team": "Milwaukee Bucks",
-      "market": "Points",
-      "side": "Over",
-      "line": 20.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Zion Williamson",
-      "team": "New Orleans Pelicans",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Aaron Nesmith",
+      "player": "Andrew Nembhard",
       "team": "Indiana Pacers",
-      "market": "Points",
-      "side": "Under",
-      "line": 11.5,
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1131,11 +936,37 @@
       ]
     },
     {
-      "player": "Danny Wolf",
-      "team": "Brooklyn Nets",
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Under",
+      "line": 19.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "Indiana Pacers",
       "market": "Rebounds",
       "side": "Under",
-      "line": 5.5,
+      "line": 10.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1157,11 +988,11 @@
       ]
     },
     {
-      "player": "P.J. Washington",
-      "team": "Dallas Mavericks",
-      "market": "Points",
-      "side": "Over",
-      "line": 13.5,
+      "player": "Ousmane Dieng",
+      "team": "Milwaukee Bucks",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1171,25 +1002,11 @@
       ]
     },
     {
-      "player": "Collin Murray-Boyles",
-      "team": "Toronto Raptors",
-      "market": "Points",
-      "side": "Over",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "LeBron James",
-      "team": "Philadelphia 76ers",
-      "market": "Assists",
-      "side": "Over",
-      "line": 6.5,
+      "player": "Peyton Watson",
+      "team": "Cleveland Cavaliers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1198,11 +1015,102 @@
       ]
     },
     {
-      "player": "De'Andre Hunter",
-      "team": "Sacramento Kings",
+      "player": "Daniss Jenkins",
+      "team": "Detroit Pistons",
+      "market": "Points",
+      "side": "Under",
+      "line": 14.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
+      "market": "Points",
+      "side": "Over",
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kevin Durant",
+      "team": "Houston Rockets",
+      "market": "Points",
+      "side": "Under",
+      "line": 20.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Aaron Gordon",
+      "team": "Denver Nuggets",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Anthony Davis",
+      "team": "Washington Wizards",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 11.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Zaccharie Risacher",
+      "team": "Dallas Mavericks",
+      "market": "Points",
+      "side": "Under",
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kel'el Ware",
+      "team": "Milwaukee Bucks",
       "market": "Points",
       "side": "Over",
       "line": 13.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1213,9 +1121,35 @@
     {
       "player": "Kyshawn George",
       "team": "Washington Wizards",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Under",
+      "line": 10.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Peyton Watson",
+      "team": "Cleveland Cavaliers",
       "market": "Assists",
       "side": "Over",
-      "line": 4.5,
+      "line": 2.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1224,156 +1158,37 @@
       ]
     },
     {
-      "player": "Precious Achiuwa",
-      "team": "Sacramento Kings",
-      "market": "Points",
-      "side": "Under",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Darius Acuff Jr.",
-      "team": "Sacramento Kings",
-      "market": "Points",
-      "side": "Under",
-      "line": 24.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Coby White",
-      "team": "Charlotte Hornets",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Miles McBride",
-      "team": "New York Knicks",
-      "market": "Points",
-      "side": "Over",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Ausar Thompson",
-      "team": "Detroit Pistons",
-      "market": "Points",
-      "side": "Over",
-      "line": 12.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Shai Gilgeous-Alexander",
-      "team": "Oklahoma City Thunder",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Miles McBride",
-      "team": "New York Knicks",
-      "market": "Points",
-      "side": "Under",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Darius Acuff Jr.",
-      "team": "Sacramento Kings",
-      "market": "Points",
-      "side": "Over",
-      "line": 24.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Precious Achiuwa",
-      "team": "Sacramento Kings",
-      "market": "Points",
-      "side": "Over",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Bilal Coulibaly",
-      "team": "Washington Wizards",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Gui Santos",
-      "team": "Golden State Warriors",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Ivica Zubac",
+      "player": "Obi Toppin",
       "team": "Indiana Pacers",
       "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kel'el Ware",
+      "team": "Milwaukee Bucks",
+      "market": "Points",
+      "side": "Under",
+      "line": 13.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
+      "market": "Points",
       "side": "Over",
-      "line": 11.5,
+      "line": 10.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1395,11 +1210,11 @@
       ]
     },
     {
-      "player": "De'Andre Hunter",
-      "team": "Sacramento Kings",
+      "player": "Sam Merrill",
+      "team": "Cleveland Cavaliers",
       "market": "Points",
       "side": "Under",
-      "line": 13.5,
+      "line": 8.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1408,8 +1223,34 @@
       ]
     },
     {
-      "player": "Josh Hart",
-      "team": "New York Knicks",
+      "player": "Zaccharie Risacher",
+      "team": "Dallas Mavericks",
+      "market": "Points",
+      "side": "Over",
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Assists",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
       "market": "Rebounds",
       "side": "Under",
       "line": 6.5,
@@ -1421,25 +1262,11 @@
       ]
     },
     {
-      "player": "P.J. Washington",
-      "team": "Dallas Mavericks",
+      "player": "Kevin Durant",
+      "team": "Houston Rockets",
       "market": "Points",
-      "side": "Under",
-      "line": 13.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Joel Embiid",
-      "team": "Philadelphia 76ers",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 9.5,
+      "side": "Over",
+      "line": 20.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1448,25 +1275,63 @@
       ]
     },
     {
-      "player": "Collin Murray-Boyles",
-      "team": "Toronto Raptors",
+      "player": "Daniss Jenkins",
+      "team": "Detroit Pistons",
       "market": "Points",
-      "side": "Under",
-      "line": 9.5,
+      "side": "Over",
+      "line": 14.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
+        "injury_feed_not_fresh"
       ]
     },
     {
-      "player": "DeMar DeRozan",
-      "team": "Denver Nuggets",
+      "player": "Obi Toppin",
+      "team": "Indiana Pacers",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Pelle Larsson",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
       "market": "Points",
-      "side": "Under",
-      "line": 9.5,
+      "side": "Over",
+      "line": 19.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Mikel Brown Jr.",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Over",
+      "line": 14.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1488,11 +1353,51 @@
       ]
     },
     {
-      "player": "Tyler Herro",
-      "team": "Milwaukee Bucks",
+      "player": "DeMar DeRozan",
+      "team": "Denver Nuggets",
       "market": "Points",
       "side": "Under",
-      "line": 20.5,
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Tyler Herro",
+      "team": "Milwaukee Bucks",
+      "market": "Assists",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Tre Johnson",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Over",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Trae Young",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Over",
+      "line": 16.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1516,9 +1421,9 @@
     {
       "player": "Ousmane Dieng",
       "team": "Milwaukee Bucks",
-      "market": "Rebounds",
+      "market": "Points",
       "side": "Over",
-      "line": 3.5,
+      "line": 7.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1528,99 +1433,8 @@
       ]
     },
     {
-      "player": "Terrence Shannon Jr.",
-      "team": "Minnesota Timberwolves",
-      "market": "Points",
-      "side": "Over",
-      "line": 16.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Kevin Huerter",
-      "team": "Detroit Pistons",
-      "market": "Points",
-      "side": "Over",
-      "line": 10.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Ja'Kobe Walter",
-      "team": "Toronto Raptors",
-      "market": "Points",
-      "side": "Over",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Landry Shamet",
-      "team": "New York Knicks",
-      "market": "Points",
-      "side": "Under",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Zion Williamson",
-      "team": "New Orleans Pelicans",
-      "market": "Assists",
-      "side": "Over",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Yaxel Lendeborg",
-      "team": "Golden State Warriors",
-      "market": "Assists",
-      "side": "Under",
-      "line": 3.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Trey Murphy III",
-      "team": "New Orleans Pelicans",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Trae Young",
-      "team": "Washington Wizards",
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
       "market": "Rebounds",
       "side": "Over",
       "line": 2.5,
@@ -1632,50 +1446,11 @@
       ]
     },
     {
-      "player": "Jonathan Kuminga",
-      "team": "Minnesota Timberwolves",
+      "player": "Pascal Siakam",
+      "team": "Indiana Pacers",
       "market": "Points",
       "side": "Under",
-      "line": 16.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Keyonte George",
-      "team": "Utah Jazz",
-      "market": "Assists",
-      "side": "Under",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Bones Hyland",
-      "team": "Minnesota Timberwolves",
-      "market": "Points",
-      "side": "Under",
-      "line": 15.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Khaman Maluach",
-      "team": "Phoenix Suns",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 6.5,
+      "line": 22.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1697,6 +1472,229 @@
       ]
     },
     {
+      "player": "Toumani Camara",
+      "team": "Portland Trail Blazers",
+      "market": "Points",
+      "side": "Under",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ousmane Dieng",
+      "team": "Milwaukee Bucks",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Draymond Green",
+      "team": "Golden State Warriors",
+      "market": "Points",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Scoot Henderson",
+      "team": "Portland Trail Blazers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Rudy Gobert",
+      "team": "Minnesota Timberwolves",
+      "market": "Points",
+      "side": "Under",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Noah Clowney",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Under",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Peyton Watson",
+      "team": "Cleveland Cavaliers",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Danny Wolf",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Under",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kyrie Irving",
+      "team": "Dallas Mavericks",
+      "market": "Assists",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Trae Young",
+      "team": "Washington Wizards",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kevin Huerter",
+      "team": "Detroit Pistons",
+      "market": "Points",
+      "side": "Over",
+      "line": 10.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Duncan Robinson",
+      "team": "Detroit Pistons",
+      "market": "Assists",
+      "side": "Over",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh",
+        "volatile_minutes"
+      ]
+    },
+    {
+      "player": "Marcus Smart",
+      "team": "Houston Rockets",
+      "market": "Points",
+      "side": "Over",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Aaron Nesmith",
+      "team": "Indiana Pacers",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "team": "Brooklyn Nets",
+      "market": "Points",
+      "side": "Over",
+      "line": 22.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Cooper Flagg",
+      "team": "Dallas Mavericks",
+      "market": "Points",
+      "side": "Under",
+      "line": 25.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Zaccharie Risacher",
+      "team": "Dallas Mavericks",
+      "market": "Assists",
+      "side": "Over",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
       "player": "Ryan Rollins",
       "team": "Milwaukee Bucks",
       "market": "Assists",
@@ -1710,11 +1708,11 @@
       ]
     },
     {
-      "player": "John Collins",
-      "team": "Detroit Pistons",
+      "player": "Tyrese Maxey",
+      "team": "Philadelphia 76ers",
       "market": "Points",
       "side": "Over",
-      "line": 14.5,
+      "line": 22.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1723,11 +1721,11 @@
       ]
     },
     {
-      "player": "Karl-Anthony Towns",
-      "team": "New York Knicks",
-      "market": "Rebounds",
+      "player": "Egor Demin",
+      "team": "Brooklyn Nets",
+      "market": "Points",
       "side": "Under",
-      "line": 11.5,
+      "line": 8.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1749,25 +1747,37 @@
       ]
     },
     {
-      "player": "Isaiah Joe",
-      "team": "Detroit Pistons",
-      "market": "Assists",
+      "player": "Anthony Davis",
+      "team": "Washington Wizards",
+      "market": "Points",
       "side": "Under",
-      "line": 2.5,
+      "line": 25.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
+        "injury_feed_not_fresh"
       ]
     },
     {
-      "player": "Matas Buzelis",
-      "team": "Chicago Bulls",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
+      "player": "Bilal Coulibaly",
+      "team": "Washington Wizards",
+      "market": "Points",
+      "side": "Over",
+      "line": 7.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1790,50 +1800,11 @@
       ]
     },
     {
-      "player": "Pascal Siakam",
-      "team": "Indiana Pacers",
+      "player": "Duncan Robinson",
+      "team": "Detroit Pistons",
       "market": "Points",
       "side": "Under",
-      "line": 21.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Bones Hyland",
-      "team": "Minnesota Timberwolves",
-      "market": "Assists",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Nikola Jokic",
-      "team": "Denver Nuggets",
-      "market": "Points",
-      "side": "Over",
-      "line": 25.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "P.J. Washington",
-      "team": "Dallas Mavericks",
-      "market": "Assists",
-      "side": "Over",
-      "line": 1.5,
+      "line": 13.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1843,11 +1814,102 @@
       ]
     },
     {
-      "player": "LeBron James",
-      "team": "Philadelphia 76ers",
+      "player": "Jaylon Tyson",
+      "team": "Cleveland Cavaliers",
       "market": "Rebounds",
       "side": "Under",
-      "line": 6.5,
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Peyton Watson",
+      "team": "Cleveland Cavaliers",
+      "market": "Points",
+      "side": "Under",
+      "line": 11.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Devin Booker",
+      "team": "Phoenix Suns",
+      "market": "Assists",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Christian Braun",
+      "team": "Denver Nuggets",
+      "market": "Points",
+      "side": "Under",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Trey Murphy III",
+      "team": "New Orleans Pelicans",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ja'Kobe Walter",
+      "team": "Toronto Raptors",
+      "market": "Points",
+      "side": "Under",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Coby White",
+      "team": "Charlotte Hornets",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "Indiana Pacers",
+      "market": "Points",
+      "side": "Over",
+      "line": 12.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1869,52 +1931,11 @@
       ]
     },
     {
-      "player": "Jalen Smith",
-      "team": "Chicago Bulls",
-      "market": "Points",
-      "side": "Under",
-      "line": 12.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Precious Achiuwa",
-      "team": "Sacramento Kings",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Dennis Schroder",
-      "team": "Charlotte Hornets",
-      "market": "Points",
-      "side": "Under",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Kevin Durant",
+      "player": "Tari Eason",
       "team": "Houston Rockets",
       "market": "Rebounds",
-      "side": "Over",
-      "line": 5.5,
+      "side": "Under",
+      "line": 4.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1923,11 +1944,37 @@
       ]
     },
     {
-      "player": "Anthony Davis",
-      "team": "Washington Wizards",
-      "market": "Points",
+      "player": "Rui Hachimura",
+      "team": "Los Angeles Clippers",
+      "market": "Rebounds",
       "side": "Under",
-      "line": 24.5,
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kelly Oubre Jr.",
+      "team": "Indiana Pacers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Donovan Clingan",
+      "team": "Portland Trail Blazers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 11.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -1949,58 +1996,6 @@
       ]
     },
     {
-      "player": "Brandon Miller",
-      "team": "Charlotte Hornets",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jaden McDaniels",
-      "team": "Minnesota Timberwolves",
-      "market": "Points",
-      "side": "Over",
-      "line": 19.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Joel Embiid",
-      "team": "Philadelphia 76ers",
-      "market": "Assists",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Grayson Allen",
-      "team": "Charlotte Hornets",
-      "market": "Points",
-      "side": "Under",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
       "player": "Miles Bridges",
       "team": "Phoenix Suns",
       "market": "Assists",
@@ -2014,21 +2009,8 @@
       ]
     },
     {
-      "player": "Trae Young",
-      "team": "Washington Wizards",
-      "market": "Assists",
-      "side": "Under",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Caleb Martin",
-      "team": "Dallas Mavericks",
+      "player": "Aaron Nesmith",
+      "team": "Indiana Pacers",
       "market": "Rebounds",
       "side": "Under",
       "line": 3.5,
@@ -2036,55 +2018,15 @@
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Collin Sexton",
-      "team": "Los Angeles Lakers",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
         "injury_feed_not_fresh"
       ]
     },
     {
-      "player": "Donovan Clingan",
-      "team": "Portland Trail Blazers",
-      "market": "Points",
-      "side": "Under",
-      "line": 11.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Kyshawn George",
-      "team": "Washington Wizards",
-      "market": "Points",
-      "side": "Under",
-      "line": 16.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Draymond Green",
-      "team": "Golden State Warriors",
+      "player": "Davion Mitchell",
+      "team": "Miami Heat",
       "market": "Assists",
-      "side": "Over",
-      "line": 6.5,
+      "side": "Under",
+      "line": 8.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -2093,25 +2035,76 @@
       ]
     },
     {
-      "player": "Collin Murray-Boyles",
+      "player": "Jakob Poeltl",
       "team": "Toronto Raptors",
-      "market": "Rebounds",
+      "market": "Points",
       "side": "Under",
-      "line": 4.5,
+      "line": 10.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
+        "injury_feed_not_fresh"
       ]
     },
     {
-      "player": "Bilal Coulibaly",
-      "team": "Washington Wizards",
+      "player": "Jeremiah Fears",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Under",
+      "line": 15.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Andrew Nembhard",
+      "team": "Indiana Pacers",
       "market": "Points",
       "side": "Over",
-      "line": 8.5,
+      "line": 13.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "market": "Assists",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ryan Rollins",
+      "team": "Milwaukee Bucks",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kentavious Caldwell-Pope",
+      "team": "Philadelphia 76ers",
+      "market": "Points",
+      "side": "Under",
+      "line": 5.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -2133,50 +2126,11 @@
       ]
     },
     {
-      "player": "Matas Buzelis",
-      "team": "Chicago Bulls",
+      "player": "Tari Eason",
+      "team": "Houston Rockets",
       "market": "Points",
       "side": "Under",
-      "line": 15.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Christian Braun",
-      "team": "Denver Nuggets",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Julius Randle",
-      "team": "Brooklyn Nets",
-      "market": "Points",
-      "side": "Under",
-      "line": 22.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Charles Bassey",
-      "team": "Golden State Warriors",
-      "market": "Rebounds",
-      "side": "Under",
-      "line": 6.5,
+      "line": 7.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -2198,81 +2152,17 @@
       ]
     },
     {
-      "player": "Kyle Kuzma",
-      "team": "Milwaukee Bucks",
-      "market": "Assists",
-      "side": "Over",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Mikel Brown Jr.",
-      "team": "Brooklyn Nets",
-      "market": "Assists",
-      "side": "Over",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Kel'el Ware",
-      "team": "Milwaukee Bucks",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 10.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jalen Brunson",
-      "team": "New York Knicks",
+      "player": "Isaiah Joe",
+      "team": "Detroit Pistons",
       "market": "Points",
-      "side": "Over",
-      "line": 27.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Saddiq Bey",
-      "team": "New Orleans Pelicans",
-      "market": "Rebounds",
       "side": "Under",
-      "line": 3.5,
+      "line": 16.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
         "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Landry Shamet",
-      "team": "New York Knicks",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
+        "injury_feed_not_fresh",
+        "volatile_minutes"
       ]
     },
     {
@@ -2290,9 +2180,126 @@
       ]
     },
     {
-      "player": "Isaiah Joe",
-      "team": "Detroit Pistons",
+      "player": "Jalen Green",
+      "team": "New Orleans Pelicans",
       "market": "Rebounds",
+      "side": "Under",
+      "line": 2.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Jalen Green",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Under",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Daniss Jenkins",
+      "team": "Detroit Pistons",
+      "market": "Assists",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Donovan Mitchell",
+      "team": "Cleveland Cavaliers",
+      "market": "Points",
+      "side": "Under",
+      "line": 25.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "Miami Heat",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 9.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Toumani Camara",
+      "team": "Portland Trail Blazers",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Brandin Podziemski",
+      "team": "Golden State Warriors",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Joel Embiid",
+      "team": "Philadelphia 76ers",
+      "market": "Points",
+      "side": "Over",
+      "line": 23.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "VJ Edgecombe",
+      "team": "Philadelphia 76ers",
+      "market": "Points",
+      "side": "Under",
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Quentin Grimes",
+      "team": "Los Angeles Lakers",
+      "market": "Assists",
       "side": "Over",
       "line": 3.5,
       "lineup_status": "U",
@@ -2304,90 +2311,11 @@
       ]
     },
     {
-      "player": "Karl-Anthony Towns",
-      "team": "New York Knicks",
-      "market": "Points",
-      "side": "Under",
-      "line": 19.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Zion Williamson",
+      "player": "Herbert Jones",
       "team": "New Orleans Pelicans",
       "market": "Rebounds",
       "side": "Under",
-      "line": 5.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Josh Hart",
-      "team": "New York Knicks",
-      "market": "Assists",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Grayson Allen",
-      "team": "Charlotte Hornets",
-      "market": "Rebounds",
-      "side": "Under",
       "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Kevin Huerter",
-      "team": "Detroit Pistons",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Alperen Sengun",
-      "team": "Houston Rockets",
-      "market": "Points",
-      "side": "Under",
-      "line": 20.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Tre Jones",
-      "team": "Chicago Bulls",
-      "market": "Assists",
-      "side": "Under",
-      "line": 4.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -2409,48 +2337,22 @@
       ]
     },
     {
-      "player": "Ace Bailey",
-      "team": "Utah Jazz",
+      "player": "Giannis Antetokounmpo",
+      "team": "Miami Heat",
+      "market": "Points",
+      "side": "Under",
+      "line": 27.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Deni Avdija",
+      "team": "Portland Trail Blazers",
       "market": "Rebounds",
-      "side": "Under",
-      "line": 4.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Ace Bailey",
-      "team": "Utah Jazz",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Mikal Bridges",
-      "team": "New York Knicks",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Josh Giddey",
-      "team": "Chicago Bulls",
-      "market": "Assists",
       "side": "Under",
       "line": 7.5,
       "lineup_status": "U",
@@ -2462,47 +2364,8 @@
       ]
     },
     {
-      "player": "Charles Bassey",
-      "team": "Golden State Warriors",
-      "market": "Points",
-      "side": "Under",
-      "line": 8.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Brayden Burries",
-      "team": "Milwaukee Bucks",
-      "market": "Points",
-      "side": "Under",
-      "line": 9.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Pascal Siakam",
-      "team": "Indiana Pacers",
-      "market": "Rebounds",
-      "side": "Over",
-      "line": 6.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Karl-Anthony Towns",
-      "team": "New York Knicks",
+      "player": "Ajay Mitchell",
+      "team": "Oklahoma City Thunder",
       "market": "Assists",
       "side": "Under",
       "line": 3.5,
@@ -2514,36 +2377,9 @@
       ]
     },
     {
-      "player": "LeBron James",
-      "team": "Philadelphia 76ers",
-      "market": "Points",
-      "side": "Under",
-      "line": 17.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Dennis Schroder",
-      "team": "Charlotte Hornets",
-      "market": "Assists",
-      "side": "Under",
-      "line": 2.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh",
-        "volatile_minutes"
-      ]
-    },
-    {
-      "player": "Marcus Smart",
-      "team": "Houston Rockets",
-      "market": "Assists",
+      "player": "Scoot Henderson",
+      "team": "Portland Trail Blazers",
+      "market": "Rebounds",
       "side": "Under",
       "line": 2.5,
       "lineup_status": "U",
@@ -2554,21 +2390,8 @@
       ]
     },
     {
-      "player": "Jakob Poeltl",
-      "team": "Toronto Raptors",
-      "market": "Assists",
-      "side": "Under",
-      "line": 1.5,
-      "lineup_status": "U",
-      "reasons": [
-        "edge_below_7_percentage_points",
-        "ev_below_2_percent",
-        "injury_feed_not_fresh"
-      ]
-    },
-    {
-      "player": "Jaxson Hayes",
-      "team": "Utah Jazz",
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
       "market": "Rebounds",
       "side": "Under",
       "line": 5.5,
@@ -2580,11 +2403,141 @@
       ]
     },
     {
-      "player": "Moussa Diabate",
-      "team": "Charlotte Hornets",
+      "player": "Collin Gillespie",
+      "team": "Phoenix Suns",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 3.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Jarrett Allen",
+      "team": "Cleveland Cavaliers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Kelly Oubre Jr.",
+      "team": "Indiana Pacers",
       "market": "Points",
       "side": "Under",
-      "line": 7.5,
+      "line": 12.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "AJ Dybantsa",
+      "team": "Washington Wizards",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 6.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Derik Queen",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Under",
+      "line": 8.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Aaron Nesmith",
+      "team": "Indiana Pacers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Andrew Nembhard",
+      "team": "Indiana Pacers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 5.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Zion Williamson",
+      "team": "New Orleans Pelicans",
+      "market": "Points",
+      "side": "Under",
+      "line": 21.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Ivica Zubac",
+      "team": "Indiana Pacers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "RJ Barrett",
+      "team": "Toronto Raptors",
+      "market": "Rebounds",
+      "side": "Under",
+      "line": 4.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "RJ Barrett",
+      "team": "Toronto Raptors",
+      "market": "Points",
+      "side": "Under",
+      "line": 16.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
@@ -2598,6 +2551,19 @@
       "market": "Assists",
       "side": "Under",
       "line": 1.5,
+      "lineup_status": "U",
+      "reasons": [
+        "edge_below_7_percentage_points",
+        "ev_below_2_percent",
+        "injury_feed_not_fresh"
+      ]
+    },
+    {
+      "player": "Evan Mobley",
+      "team": "Cleveland Cavaliers",
+      "market": "Assists",
+      "side": "Under",
+      "line": 2.5,
       "lineup_status": "U",
       "reasons": [
         "edge_below_7_percentage_points",
