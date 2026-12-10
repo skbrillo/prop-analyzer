@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T00:30:08.675584+00:00",
+  "generated_at": "2026-12-10T02:22:03.201087+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 94,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,10 +35,10 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 94,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "O": 73,
+    "O": 74,
     "T": 20,
     "U": 1
   },
@@ -408,13 +408,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "542375",
+      "injury_record_id": "542937",
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Toe | out",
-      "date": "2026-12-04T20:51Z",
+      "date": "2026-12-10T01:26Z",
       "team_match": "feed"
     },
     {
@@ -441,24 +441,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542809",
-      "name": "Luka Doncic",
+      "injury_record_id": "542938",
+      "name": "Adou Thiero",
       "team": "LAL",
       "status": "T",
       "raw_status": "Day-To-Day",
-      "reason": "Calf | day-to-day",
-      "date": "2026-12-08T20:48Z",
+      "reason": "Illness | day-to-day",
+      "date": "2026-12-10T01:28Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "542808",
-      "name": "Austin Reaves",
+      "injury_record_id": "542933",
+      "name": "Luka Doncic",
       "team": "LAL",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Heel | day-to-day",
-      "date": "2026-12-08T20:43Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Calf | out",
+      "date": "2026-12-10T01:16Z",
       "team_match": "feed"
     },
     {
@@ -551,6 +551,50 @@
     },
     {
       "id": "",
+      "injury_record_id": "542942",
+      "name": "Joan Beringer",
+      "team": "MIN",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Soreness | Knee | day-to-day",
+      "date": "2026-12-10T01:43Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542941",
+      "name": "Terrence Shannon Jr.",
+      "team": "MIN",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Bruise | Knee | day-to-day",
+      "date": "2026-12-10T01:39Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542936",
+      "name": "Jaylen Clark",
+      "team": "MIN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Hamstring | out",
+      "date": "2026-12-10T01:23Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542935",
+      "name": "LaMelo Ball",
+      "team": "MIN",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Sprain | Ankle | out",
+      "date": "2026-12-10T01:21Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "542687",
       "name": "Donte DiVincenzo",
       "team": "MIN",
@@ -558,39 +602,6 @@
       "raw_status": "Out",
       "reason": "Surgery | Achilles | out",
       "date": "2026-12-07T20:00Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542684",
-      "name": "Jaylen Clark",
-      "team": "MIN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Hamstring | out",
-      "date": "2026-12-07T19:55Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-61912",
-      "name": "Jaden McDaniels",
-      "team": "MIN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-07T03:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542458",
-      "name": "LaMelo Ball",
-      "team": "MIN",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Sprain | Ankle | out",
-      "date": "2026-12-05T22:10Z",
       "team_match": "feed"
     },
     {
@@ -991,13 +1002,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "542797",
+      "injury_record_id": "542943",
       "name": "Lauri Markkanen",
       "team": "UTA",
       "status": "O",
       "raw_status": "Out",
       "reason": "Fracture | Hand | out",
-      "date": "2026-12-08T19:12Z",
+      "date": "2026-12-10T01:57Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "542940",
+      "name": "Svi Mykhailiuk",
+      "team": "UTA",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Calf | out",
+      "date": "2026-12-10T01:34Z",
       "team_match": "feed"
     },
     {
@@ -1009,17 +1031,6 @@
       "raw_status": "Out",
       "reason": "Not Specified | Knee | out",
       "date": "2026-12-08T19:08Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542469",
-      "name": "Svi Mykhailiuk",
-      "team": "UTA",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Calf | out",
-      "date": "2026-12-06T00:07Z",
       "team_match": "feed"
     },
     {
