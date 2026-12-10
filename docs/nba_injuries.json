@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T23:15:24.192452+00:00",
+  "generated_at": "2026-12-10T00:30:08.675584+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 95,
+  "player_count": 94,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 95,
+  "players_with_team": 94,
   "players_without_team": 0,
   "status_counts": {
     "O": 73,
-    "T": 21,
+    "T": 20,
     "U": 1
   },
   "players": [
@@ -261,17 +261,6 @@
       "raw_status": "Out",
       "reason": "Strain | Knee | out",
       "date": "2026-11-26T23:59Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "542800",
-      "name": "Jamal Murray",
-      "team": "DEN",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Ankle | day-to-day",
-      "date": "2026-12-08T19:45Z",
       "team_match": "feed"
     },
     {
@@ -683,13 +672,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "541947",
+      "injury_record_id": "542932",
       "name": "Jaylin Williams",
       "team": "OKC",
       "status": "O",
       "raw_status": "Out",
       "reason": "Spasms | Back | out",
-      "date": "2026-12-01T23:35Z",
+      "date": "2026-12-10T00:07Z",
       "team_match": "feed"
     },
     {
