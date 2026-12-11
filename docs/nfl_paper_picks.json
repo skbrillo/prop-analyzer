@@ -4825,7 +4825,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "loss",
+   "actual": 14.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|44fa3df44b774831a0793f150c6d2155|jordan addison|rec_yds": {
    "locked_at": "2026-12-08T17:06:05+00:00",
@@ -4875,7 +4879,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "loss",
+   "actual": 60.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|44fa3df44b774831a0793f150c6d2155|tj hockenson|receptions": {
    "locked_at": "2026-12-08T17:06:05+00:00",
@@ -4925,7 +4933,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "loss",
+   "actual": 5.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|44fa3df44b774831a0793f150c6d2155|romeo doubs|rec_yds": {
    "locked_at": "2026-12-08T17:06:05+00:00",
@@ -4975,7 +4987,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 54.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "win",
+   "dk_profit_units": 0.8696
   },
   "nfl-receiver|ba2b34e0047f8620c5abbede5a2d6516|josh downs|rec_yds": {
    "locked_at": "2026-12-08T17:06:05+00:00",
@@ -5125,7 +5141,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 51.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "win",
+   "dk_profit_units": 0.8772
   },
   "nfl-receiver|ba2b34e0047f8620c5abbede5a2d6516|rashee rice|rec_yds": {
    "locked_at": "2026-12-10T11:38:46+00:00",
@@ -5275,7 +5295,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 43.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "win",
+   "dk_profit_units": 0.885
   },
   "nfl-receiver|2e606b42dcc9b7bf3fd292f390bbe670|mark andrews|rec_yds": {
    "locked_at": "2026-12-10T17:29:09+00:00",
@@ -7126,14 +7150,114 @@
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
    "result": "pending"
+  },
+  "nfl-receiver|2ef3f7e83bde9d8c82742233f2873880|germie bernard|rec_yds": {
+   "locked_at": "2026-12-11T11:28:54+00:00",
+   "event_id": "2ef3f7e83bde9d8c82742233f2873880",
+   "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "commence_time": "2026-12-15T01:15:00Z",
+   "player": "Germie Bernard",
+   "player_key": "germie bernard",
+   "market": "rec_yds",
+   "market_label": "Rec Yds",
+   "side": "Over",
+   "book": "fanduel",
+   "line": 18.5,
+   "odds": -114,
+   "dk_line": 19.5,
+   "dk_odds": -116,
+   "model_prob": 0.6,
+   "edge": 0.1,
+   "ev": 0.126,
+   "projection": 28.5,
+   "avg_l10": 35.4,
+   "hits_l5": "3/5",
+   "hits_l10": "6/10",
+   "def_delta": 5.7,
+   "def_rank": 30,
+   "def_of": 32,
+   "opponent": "JAX",
+   "pos": "WR",
+   "def_tier": "wr",
+   "proj_tgt": 4.7,
+   "role_scale": 0.92,
+   "vacated_tgt": 0.0,
+   "tgt_l5": 4.4,
+   "tgt_l5_list": [
+    2,
+    2,
+    10,
+    3,
+    5
+   ],
+   "tgt_l10": 5.1,
+   "tgt_share_l5": 0.163,
+   "fp_proj": 36.1,
+   "fp_adj": 30.1,
+   "matchup_scale": 1.002,
+   "matchup_note": "vs blitz 2.53, no blitz 0.71; JAX blitz 30%",
+   "model_version": "nfl-receiver",
+   "model_rev": 3,
+   "outside_hash": "61e7d1bbb13b",
+   "result": "pending"
+  },
+  "nfl-receiver|c477cdb37b62907bef2179d1cc4a780b|dj moore|receptions": {
+   "locked_at": "2026-12-11T11:28:54+00:00",
+   "event_id": "c477cdb37b62907bef2179d1cc4a780b",
+   "matchup": "Buffalo Bills @ Green Bay Packers",
+   "commence_time": "2026-12-14T01:20:00Z",
+   "player": "D.J. Moore",
+   "player_key": "dj moore",
+   "market": "receptions",
+   "market_label": "Receptions",
+   "side": "Over",
+   "book": "betmgm",
+   "line": 4.5,
+   "odds": 120,
+   "dk_line": 4.5,
+   "dk_odds": 110,
+   "model_prob": 0.492,
+   "edge": 0.067,
+   "ev": 0.082,
+   "projection": 4.0,
+   "avg_l10": 3.7,
+   "hits_l5": "1/5",
+   "hits_l10": "3/10",
+   "def_delta": 0.3,
+   "def_rank": 29,
+   "def_of": 32,
+   "opponent": "GB",
+   "pos": "WR",
+   "def_tier": "wr",
+   "proj_tgt": 6.2,
+   "role_scale": 1.05,
+   "vacated_tgt": 0.0,
+   "tgt_l5": 6.4,
+   "tgt_l5_list": [
+    5,
+    6,
+    10,
+    6,
+    5
+   ],
+   "tgt_l10": 5.9,
+   "tgt_share_l5": 0.221,
+   "fp_proj": 4.1,
+   "fp_adj": 3.9,
+   "matchup_scale": 1.0,
+   "matchup_note": null,
+   "model_version": "nfl-receiver",
+   "model_rev": 3,
+   "outside_hash": "61e7d1bbb13b",
+   "result": "pending"
   }
  },
- "updated_at": "2026-12-10T17:29:09+00:00",
+ "updated_at": "2026-12-11T11:28:54+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
   "fp_cal": {
-   "receptions": 1.0507692307692307,
+   "receptions": 1.0615384615384615,
    "rec_yds": 1.2000000000000002
   }
  }
