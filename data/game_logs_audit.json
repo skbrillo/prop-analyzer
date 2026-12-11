@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-10T22:19:20.811448+00:00",
+  "generated_at_utc": "2026-12-11T09:47:05.216514+00:00",
   "regular_season_only": true,
-  "games_validated": 342,
-  "accepted_rows": 7535,
-  "explicit_dnp_rows": 1439,
+  "games_validated": 355,
+  "accepted_rows": 7820,
+  "explicit_dnp_rows": 1490,
   "rejection_counts": {
     "non_regular_season_game": 67,
-    "invalid_stats_or_minutes": 26
+    "invalid_stats_or_minutes": 27
   },
   "fetch_failures": [],
   "game_coverage": [
@@ -3429,6 +3429,136 @@
       ],
       "player_logs": 24,
       "explicit_dnps": 0
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937107",
+      "teams": [
+        "CHA",
+        "NY"
+      ],
+      "player_logs": 21,
+      "explicit_dnps": 4
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937108",
+      "teams": [
+        "ORL",
+        "CHI"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 4
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937109",
+      "teams": [
+        "WSH",
+        "IND"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 8
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401938680",
+      "teams": [
+        "PHI",
+        "DET"
+      ],
+      "player_logs": 22,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937110",
+      "teams": [
+        "BKN",
+        "NO"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 3
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937111",
+      "teams": [
+        "MIA",
+        "CLE"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937112",
+      "teams": [
+        "MIL",
+        "TOR"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 6
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401938765",
+      "teams": [
+        "DAL",
+        "POR"
+      ],
+      "player_logs": 24,
+      "explicit_dnps": 5
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937113",
+      "teams": [
+        "PHX",
+        "OKC"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 0
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937114",
+      "teams": [
+        "GS",
+        "DEN"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 2
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937115",
+      "teams": [
+        "LAL",
+        "UTAH"
+      ],
+      "player_logs": 20,
+      "explicit_dnps": 7
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937116",
+      "teams": [
+        "SAC",
+        "MIN"
+      ],
+      "player_logs": 19,
+      "explicit_dnps": 6
+    },
+    {
+      "date": "2026-12-10",
+      "game_id": "401937117",
+      "teams": [
+        "LAC",
+        "HOU"
+      ],
+      "player_logs": 25,
+      "explicit_dnps": 2
     }
   ],
   "status": "accepted"
