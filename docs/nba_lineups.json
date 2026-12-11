@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:10:56.274370+00:00",
+  "generated_at": "2026-12-11T08:06:18.217517+00:00",
   "source": "RotoWire",
   "games": {
     "401937107": {
@@ -1379,6 +1379,110 @@
         {
           "name": "Jordan Miller",
           "team": "LAC",
+          "status": "out"
+        }
+      ],
+      "source": "RotoWire"
+    },
+    "401909456": {
+      "game_id": "401909456",
+      "game": "San Antonio Spurs at Boston Celtics",
+      "tipoff": "2026-12-12T01:00:00+00:00",
+      "home": "BOS",
+      "away": "SAS",
+      "checked_at": "2026-12-11T08:06:18.217517+00:00",
+      "minutes_before_tipoff": 1013.7,
+      "status": "unverified",
+      "home_status": "unverified",
+      "away_status": "unverified",
+      "home_starters": [],
+      "away_starters": [],
+      "home_projected": [
+        {
+          "name": "Derrick White",
+          "team": "BOS"
+        },
+        {
+          "name": "Jordan Walsh",
+          "team": "BOS"
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "BOS"
+        },
+        {
+          "name": "Paul George",
+          "team": "BOS"
+        },
+        {
+          "name": "Neemias Queta",
+          "team": "BOS"
+        }
+      ],
+      "away_projected": [
+        {
+          "name": "De'Aaron Fox",
+          "team": "SAS"
+        },
+        {
+          "name": "Stephon Castle",
+          "team": "SAS"
+        },
+        {
+          "name": "Dylan Harper",
+          "team": "SAS"
+        },
+        {
+          "name": "Devin Vassell",
+          "team": "SAS"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "team": "SAS"
+        }
+      ],
+      "home_out": [],
+      "away_out": [
+        {
+          "name": "Tobias Harris",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Keldon Johnson",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Luke Kornet",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Jayden Quaintance",
+          "team": "SAS",
+          "status": "out"
+        }
+      ],
+      "out_players": [
+        {
+          "name": "Tobias Harris",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Keldon Johnson",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Luke Kornet",
+          "team": "SAS",
+          "status": "out"
+        },
+        {
+          "name": "Jayden Quaintance",
+          "team": "SAS",
           "status": "out"
         }
       ],
