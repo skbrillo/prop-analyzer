@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T09:47:05.379483+00:00",
+  "updated_at": "2026-12-11T10:33:08.876721+00:00",
   "notes": "1-unit flat stake per prediction. Both sides are tracked independently; do not combine as a betting strategy. ROI excludes pushes. No closing-line data.",
   "summary": {
-    "predictions": 9028,
+    "predictions": 9029,
     "settled": 8462,
-    "pending": 566,
+    "pending": 567,
     "wins": 4061,
     "losses": 4401,
     "pushes": 0,
@@ -36,9 +36,9 @@
       "roi": -0.0489
     },
     "rebounds": {
-      "predictions": 2667,
+      "predictions": 2668,
       "settled": 2504,
-      "pending": 163,
+      "pending": 164,
       "wins": 1189,
       "losses": 1315,
       "pushes": 0,
@@ -60,9 +60,9 @@
   },
   "by_side": {
     "over": {
-      "predictions": 4622,
+      "predictions": 4623,
       "settled": 4328,
-      "pending": 294,
+      "pending": 295,
       "wins": 1997,
       "losses": 2331,
       "pushes": 0,
@@ -198132,6 +198132,27 @@
       "actual": 1.0,
       "profit_units": 1.28,
       "settled_at": "2026-12-11T09:47:05.379483+00:00"
+    },
+    {
+      "event_id": "d8f37aed0d801ee34aae4a5da67df294",
+      "game_date": "2026-12-11",
+      "commence_time": "2026-12-12T01:00:00Z",
+      "player": "Mitchell Robinson",
+      "team": "Boston Celtics",
+      "opponent": "San Antonio Spurs",
+      "market": "Rebounds",
+      "side": "Over",
+      "line": 7.5,
+      "odds": 109,
+      "projection": 6.69,
+      "probability": 0.4234,
+      "ev": -0.1151,
+      "model": "v7-live-injury-screen-experimental",
+      "matchup": "San Antonio Spurs @ Boston Celtics",
+      "predicted_at": "2026-12-11T10:33:08.738873+00:00",
+      "result": "pending",
+      "actual": null,
+      "profit_units": null
     }
   ]
 }
