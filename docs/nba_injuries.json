@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T01:27:32.911064+00:00",
+  "generated_at": "2026-12-12T15:48:38.396943+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 89,
+  "player_count": 90,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 89,
+  "players_with_team": 90,
   "players_without_team": 0,
   "status_counts": {
     "O": 71,
-    "T": 17,
+    "T": 18,
     "U": 1
   },
   "players": [
@@ -782,13 +782,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-62222",
+      "injury_record_id": "-62270",
       "name": "Luke Kennard",
       "team": "PHX",
       "status": "T",
       "raw_status": "Day-To-Day",
       "reason": "Back | day-to-day",
-      "date": "2026-12-12T01:18Z",
+      "date": "2026-12-12T15:06Z",
       "team_match": "feed"
     },
     {
@@ -804,6 +804,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "543188",
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Strain | Shoulder | out",
+      "date": "2026-12-12T01:18Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "543187",
       "name": "Damian Lillard",
       "team": "POR",
@@ -811,17 +822,6 @@
       "raw_status": "Out",
       "reason": "Soreness | Calf | out",
       "date": "2026-12-12T01:16Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "-62217",
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Strain | Shoulder | out",
-      "date": "2026-12-12T01:15Z",
       "team_match": "feed"
     },
     {
@@ -866,6 +866,17 @@
       "raw_status": "Out",
       "reason": "Surgery | Achilles | out",
       "date": "2026-10-21T04:22Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-62237",
+      "name": "De'Aaron Fox",
+      "team": "SAS",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Hamstring | day-to-day",
+      "date": "2026-12-12T06:43Z",
       "team_match": "feed"
     },
     {
