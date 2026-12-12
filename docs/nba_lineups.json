@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:06:18.217517+00:00",
+  "generated_at": "2026-12-12T01:30:32.367501+00:00",
   "source": "RotoWire",
   "games": {
     "401937107": {
@@ -1390,14 +1390,12 @@
       "tipoff": "2026-12-12T01:00:00+00:00",
       "home": "BOS",
       "away": "SAS",
-      "checked_at": "2026-12-11T08:06:18.217517+00:00",
-      "minutes_before_tipoff": 1013.7,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
+      "checked_at": "2026-12-12T01:30:32.367501+00:00",
+      "minutes_before_tipoff": -30.5,
+      "status": "confirmed",
+      "home_status": "confirmed",
+      "away_status": "confirmed",
+      "home_starters": [
         {
           "name": "Derrick White",
           "team": "BOS"
@@ -1419,7 +1417,7 @@
           "team": "BOS"
         }
       ],
-      "away_projected": [
+      "away_starters": [
         {
           "name": "De'Aaron Fox",
           "team": "SAS"
@@ -1441,6 +1439,8 @@
           "team": "SAS"
         }
       ],
+      "home_projected": [],
+      "away_projected": [],
       "home_out": [],
       "away_out": [
         {
