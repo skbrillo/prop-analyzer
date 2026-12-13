@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T06:07:18.585517+00:00",
+  "generated_at": "2026-12-13T21:22:58.392369+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 91,
+  "player_count": 95,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -36,22 +36,22 @@
     "WAS"
   ],
   "teams_count": 29,
-  "players_with_team": 91,
+  "players_with_team": 95,
   "players_without_team": 0,
   "status_counts": {
-    "O": 81,
-    "T": 10
+    "T": 8,
+    "O": 87
   },
   "players": [
     {
       "id": "",
-      "injury_record_id": "543311",
+      "injury_record_id": "-62487",
       "name": "Jalen Johnson",
       "team": "ATL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Not Specified | Ankle | out",
-      "date": "2026-12-13T04:08Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Not Specified | Ankle | day-to-day",
+      "date": "2026-12-13T15:52Z",
       "team_match": "feed"
     },
     {
@@ -111,24 +111,35 @@
     },
     {
       "id": "",
-      "injury_record_id": "543247",
-      "name": "Paul George",
+      "injury_record_id": "543403",
+      "name": "Neemias Queta",
       "team": "BOS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Rest | day-to-day",
-      "date": "2026-12-12T21:20Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Rest | out",
+      "date": "2026-12-13T18:58Z",
       "team_match": "feed"
     },
     {
       "id": "",
-      "injury_record_id": "543245",
-      "name": "Neemias Queta",
+      "injury_record_id": "543402",
+      "name": "Paul George",
       "team": "BOS",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Rest | day-to-day",
-      "date": "2026-12-12T21:16Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Rest | out",
+      "date": "2026-12-13T18:54Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "543372",
+      "name": "Payton Pritchard",
+      "team": "BOS",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Personal | out",
+      "date": "2026-12-13T15:25Z",
       "team_match": "feed"
     },
     {
@@ -177,13 +188,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "543244",
+      "injury_record_id": "543393",
       "name": "Leonard Miller",
       "team": "CHI",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-12T20:40Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Illness | out",
+      "date": "2026-12-13T18:07Z",
       "team_match": "feed"
     },
     {
@@ -228,6 +239,17 @@
       "raw_status": "Out",
       "reason": "Back | out",
       "date": "2026-11-30T18:16Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-62500",
+      "name": "Jett Howard",
+      "team": "DAL",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Knee | day-to-day",
+      "date": "2026-12-13T16:32Z",
       "team_match": "feed"
     },
     {
@@ -386,13 +408,24 @@
     },
     {
       "id": "",
-      "injury_record_id": "543255",
+      "injury_record_id": "543422",
       "name": "Tyrese Haliburton",
       "team": "IND",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Soreness | Calf | day-to-day",
-      "date": "2026-12-12T22:11Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Soreness | Calf | out",
+      "date": "2026-12-13T20:27Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-62495",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Knee | out",
+      "date": "2026-12-13T16:16Z",
       "team_match": "feed"
     },
     {
@@ -617,13 +650,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "543273",
+      "injury_record_id": "543421",
       "name": "Karlo Matkovic",
       "team": "NOP",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Achilles | out",
-      "date": "2026-12-13T00:37Z",
+      "date": "2026-12-13T20:22Z",
       "team_match": "feed"
     },
     {
@@ -657,6 +690,17 @@
       "raw_status": "Out",
       "reason": "Plantar Fasciitis | Foot | out",
       "date": "2026-12-11T21:56Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
+      "injury_record_id": "-62519",
+      "name": "Isaiah Hartenstein",
+      "team": "OKC",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Spasms | Back | out",
+      "date": "2026-12-13T19:23Z",
       "team_match": "feed"
     },
     {
@@ -705,13 +749,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "543298",
+      "injury_record_id": "-62489",
       "name": "Franz Wagner",
       "team": "ORL",
-      "status": "O",
-      "raw_status": "Out",
-      "reason": "Sprain | Ankle | out",
-      "date": "2026-12-13T02:33Z",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Sprain | Ankle | day-to-day",
+      "date": "2026-12-13T15:52Z",
       "team_match": "feed"
     },
     {
@@ -804,13 +848,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-62450",
+      "injury_record_id": "-62529",
       "name": "Luke Kennard",
       "team": "PHX",
       "status": "O",
       "raw_status": "Out",
       "reason": "Back | out",
-      "date": "2026-12-13T05:00Z",
+      "date": "2026-12-13T21:01Z",
       "team_match": "feed"
     },
     {
@@ -958,13 +1002,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "543256",
+      "injury_record_id": "543407",
       "name": "Collin Murray-Boyles",
       "team": "TOR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Bruise | Lower Leg | day-to-day",
-      "date": "2026-12-12T22:18Z",
+      "status": "O",
+      "raw_status": "Out",
+      "reason": "Bruise | Lower Leg | out",
+      "date": "2026-12-13T19:13Z",
       "team_match": "feed"
     },
     {
