@@ -6118,7 +6118,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "loss",
+   "actual": 4.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|01f16caef9e761283bec016710f45627|chris olave|receptions": {
    "locked_at": "2026-12-10T17:29:09+00:00",
@@ -6222,7 +6226,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 38.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|5e68452e47636421c2b71317a4687580|carnell tate|rec_yds": {
    "locked_at": "2026-12-10T17:29:09+00:00",
@@ -6650,7 +6658,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "loss",
+   "actual": 47.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|3c45af9965e8370af870ab0421cd26f0|tre harris|rec_yds": {
    "locked_at": "2026-12-10T17:29:09+00:00",
@@ -6913,7 +6925,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 68.0,
+   "profit_units": 0.9009009009009009,
+   "dk_result": "win",
+   "dk_profit_units": 0.9009
   },
   "nfl-receiver|01f16caef9e761283bec016710f45627|devaughn vele|rec_yds": {
    "locked_at": "2026-12-10T17:29:09+00:00",
@@ -7341,7 +7357,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 26.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "win",
+   "dk_profit_units": 0.8621
   },
   "nfl-receiver|c477cdb37b62907bef2179d1cc4a780b|dj moore|receptions": {
    "locked_at": "2026-12-11T11:28:54+00:00",
@@ -7391,7 +7411,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 3,
    "outside_hash": "61e7d1bbb13b",
-   "result": "pending"
+   "result": "win",
+   "actual": 7.0,
+   "profit_units": 1.2,
+   "dk_result": "win",
+   "dk_profit_units": 1.1
   },
   "nfl-receiver|f5a30a7f3ecb745e16fadb7e04d49126|drake london|receptions": {
    "locked_at": "2026-12-13T01:53:31+00:00",
@@ -7981,7 +8005,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "win",
+   "actual": 88.0,
+   "profit_units": 0.9090909090909091,
+   "dk_result": "win",
+   "dk_profit_units": 0.9091
   },
   "nfl-receiver|996ffc789485cc33123d52555620867b|deebo samuel|rec_yds": {
    "locked_at": "2026-12-13T06:19:09+00:00",
@@ -8251,7 +8279,7 @@
    "dk_profit_units": 1.13
   }
  },
- "updated_at": "2026-12-14T01:38:32+00:00",
+ "updated_at": "2026-12-15T07:26:32+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
