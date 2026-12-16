@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T02:54:38.481726+00:00",
+  "generated_at": "2026-12-16T13:47:31.493778+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 99,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -37,11 +37,11 @@
     "WAS"
   ],
   "teams_count": 30,
-  "players_with_team": 100,
+  "players_with_team": 99,
   "players_without_team": 0,
   "status_counts": {
     "O": 79,
-    "T": 21
+    "T": 20
   },
   "players": [
     {
@@ -431,13 +431,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-63084",
+      "injury_record_id": "543815",
       "name": "Yanic Konan Niederhauser",
       "team": "LAC",
       "status": "O",
       "raw_status": "Out",
       "reason": "Soreness | Toe | out",
-      "date": "2026-12-15T21:59Z",
+      "date": "2026-12-15T22:05Z",
       "team_match": "feed"
     },
     {
@@ -860,13 +860,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-63158",
+      "injury_record_id": "-63187",
       "name": "Luke Kennard",
       "team": "PHX",
       "status": "O",
       "raw_status": "Out",
       "reason": "Back | out",
-      "date": "2026-12-16T01:01Z",
+      "date": "2026-12-16T13:00Z",
       "team_match": "feed"
     },
     {
@@ -933,17 +933,6 @@
       "raw_status": "Out",
       "reason": "Strain | Shoulder | out",
       "date": "2026-12-15T01:11Z",
-      "team_match": "feed"
-    },
-    {
-      "id": "",
-      "injury_record_id": "543639",
-      "name": "Toumani Camara",
-      "team": "POR",
-      "status": "T",
-      "raw_status": "Day-To-Day",
-      "reason": "Illness | day-to-day",
-      "date": "2026-12-15T01:06Z",
       "team_match": "feed"
     },
     {
