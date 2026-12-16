@@ -1,102 +1,7 @@
 {
-  "generated_at": "2026-12-16T14:33:36.513748+00:00",
+  "generated_at": "2026-12-16T22:20:46.380411+00:00",
   "source": "RotoWire",
   "games": {
-    "401910114": {
-      "game_id": "401910114",
-      "game": "New Orleans Pelicans at Los Angeles Lakers",
-      "tipoff": "2026-12-15T03:00:00+00:00",
-      "home": "LAL",
-      "away": "NOP",
-      "checked_at": "2026-12-14T09:59:10.897932+00:00",
-      "minutes_before_tipoff": 1020.8,
-      "status": "unverified",
-      "home_status": "unverified",
-      "away_status": "unverified",
-      "home_starters": [],
-      "away_starters": [],
-      "home_projected": [
-        {
-          "name": "Austin Reaves",
-          "team": "LAL"
-        },
-        {
-          "name": "Quentin Grimes",
-          "team": "LAL"
-        },
-        {
-          "name": "Matisse Thybulle",
-          "team": "LAL"
-        },
-        {
-          "name": "Jake LaRavia",
-          "team": "LAL"
-        },
-        {
-          "name": "Walker Kessler",
-          "team": "LAL"
-        }
-      ],
-      "away_projected": [
-        {
-          "name": "Jeremiah Fears",
-          "team": "NOP"
-        },
-        {
-          "name": "Jalen Green",
-          "team": "NOP"
-        },
-        {
-          "name": "Michael Porter",
-          "team": "NOP"
-        },
-        {
-          "name": "Zion Williamson",
-          "team": "NOP"
-        },
-        {
-          "name": "Yves Missi",
-          "team": "NOP"
-        }
-      ],
-      "home_out": [
-        {
-          "name": "Luka Doncic",
-          "team": "LAL",
-          "status": "out"
-        }
-      ],
-      "away_out": [
-        {
-          "name": "Bennedict Mathurin",
-          "team": "NOP",
-          "status": "out"
-        },
-        {
-          "name": "Karlo Matkovic",
-          "team": "NOP",
-          "status": "out"
-        }
-      ],
-      "out_players": [
-        {
-          "name": "Luka Doncic",
-          "team": "LAL",
-          "status": "out"
-        },
-        {
-          "name": "Bennedict Mathurin",
-          "team": "NOP",
-          "status": "out"
-        },
-        {
-          "name": "Karlo Matkovic",
-          "team": "NOP",
-          "status": "out"
-        }
-      ],
-      "source": "RotoWire"
-    },
     "401910115": {
       "game_id": "401910115",
       "game": "San Antonio Spurs at Cleveland Cavaliers",
@@ -353,8 +258,8 @@
       "tipoff": "2026-12-17T00:00:00+00:00",
       "home": "BOS",
       "away": "WAS",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 566.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 99.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -404,7 +309,13 @@
           "team": "WAS"
         }
       ],
-      "home_out": [],
+      "home_out": [
+        {
+          "name": "Derrick White",
+          "team": "BOS",
+          "status": "out"
+        }
+      ],
       "away_out": [
         {
           "name": "Justin Champagnie",
@@ -423,6 +334,11 @@
         }
       ],
       "out_players": [
+        {
+          "name": "Derrick White",
+          "team": "BOS",
+          "status": "out"
+        },
         {
           "name": "Justin Champagnie",
           "team": "WAS",
@@ -447,8 +363,8 @@
       "tipoff": "2026-12-17T00:00:00+00:00",
       "home": "CHA",
       "away": "LAC",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 566.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 99.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -515,6 +431,11 @@
           "name": "Jordan Miller",
           "team": "LAC",
           "status": "out"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
+          "team": "LAC",
+          "status": "out"
         }
       ],
       "out_players": [
@@ -532,6 +453,11 @@
           "name": "Jordan Miller",
           "team": "LAC",
           "status": "out"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
+          "team": "LAC",
+          "status": "out"
         }
       ],
       "source": "RotoWire"
@@ -542,8 +468,8 @@
       "tipoff": "2026-12-17T00:00:00+00:00",
       "home": "DET",
       "away": "PHX",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 566.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 99.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -567,7 +493,7 @@
           "team": "DET"
         },
         {
-          "name": "John Collins",
+          "name": "Jalen Duren",
           "team": "DET"
         }
       ],
@@ -677,8 +603,8 @@
       "tipoff": "2026-12-17T00:00:00+00:00",
       "home": "IND",
       "away": "GSW",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 566.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 99.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -708,7 +634,7 @@
       ],
       "away_projected": [
         {
-          "name": "Stephen Curry",
+          "name": "De'Anthony Melton",
           "team": "GSW"
         },
         {
@@ -730,6 +656,11 @@
       ],
       "home_out": [
         {
+          "name": "Johnny Furphy",
+          "team": "IND",
+          "status": "out"
+        },
+        {
           "name": "Quenton Jackson",
           "team": "IND",
           "status": "out"
@@ -747,6 +678,11 @@
           "status": "out"
         },
         {
+          "name": "Stephen Curry",
+          "team": "GSW",
+          "status": "out"
+        },
+        {
           "name": "Moses Moody",
           "team": "GSW",
           "status": "out"
@@ -759,6 +695,11 @@
       ],
       "out_players": [
         {
+          "name": "Johnny Furphy",
+          "team": "IND",
+          "status": "out"
+        },
+        {
           "name": "Quenton Jackson",
           "team": "IND",
           "status": "out"
@@ -770,6 +711,11 @@
         },
         {
           "name": "Jimmy Butler",
+          "team": "GSW",
+          "status": "out"
+        },
+        {
+          "name": "Stephen Curry",
           "team": "GSW",
           "status": "out"
         },
@@ -792,8 +738,8 @@
       "tipoff": "2026-12-17T00:00:00+00:00",
       "home": "ORL",
       "away": "CLE",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 566.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 99.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -917,8 +863,8 @@
       "tipoff": "2026-12-17T00:30:00+00:00",
       "home": "BKN",
       "away": "DAL",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 596.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 129.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -987,7 +933,27 @@
           "status": "out"
         },
         {
+          "name": "Sergio de Larrea",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Jett Howard",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Tobi Lawal",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
           "name": "Dereck Lively",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "P.J. Washington",
           "team": "DAL",
           "status": "out"
         }
@@ -1009,7 +975,27 @@
           "status": "out"
         },
         {
+          "name": "Sergio de Larrea",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Jett Howard",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "Tobi Lawal",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
           "name": "Dereck Lively",
+          "team": "DAL",
+          "status": "out"
+        },
+        {
+          "name": "P.J. Washington",
           "team": "DAL",
           "status": "out"
         }
@@ -1022,8 +1008,8 @@
       "tipoff": "2026-12-17T00:30:00+00:00",
       "home": "TOR",
       "away": "SAS",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 596.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 129.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1092,7 +1078,7 @@
           "status": "out"
         },
         {
-          "name": "Dylan Harper",
+          "name": "Tobias Harris",
           "team": "SAS",
           "status": "out"
         },
@@ -1129,7 +1115,7 @@
           "status": "out"
         },
         {
-          "name": "Dylan Harper",
+          "name": "Tobias Harris",
           "team": "SAS",
           "status": "out"
         },
@@ -1157,8 +1143,8 @@
       "tipoff": "2026-12-17T01:00:00+00:00",
       "home": "CHI",
       "away": "UTA",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 626.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 159.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1252,8 +1238,8 @@
       "tipoff": "2026-12-17T01:00:00+00:00",
       "home": "MEM",
       "away": "MIA",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 626.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 159.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1356,8 +1342,8 @@
       "tipoff": "2026-12-17T01:00:00+00:00",
       "home": "NOP",
       "away": "NYK",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 626.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 159.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1471,8 +1457,8 @@
       "tipoff": "2026-12-17T01:00:00+00:00",
       "home": "OKC",
       "away": "SAC",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 626.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 159.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1575,8 +1561,8 @@
       "tipoff": "2026-12-17T01:30:00+00:00",
       "home": "HOU",
       "away": "MIL",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 656.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 189.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1629,6 +1615,16 @@
       "home_out": [],
       "away_out": [
         {
+          "name": "Nate Ament",
+          "team": "MIL",
+          "status": "out"
+        },
+        {
+          "name": "Kasparas Jakucionis",
+          "team": "MIL",
+          "status": "out"
+        },
+        {
           "name": "Jaime Jaquez",
           "team": "MIL",
           "status": "out"
@@ -1640,6 +1636,16 @@
         }
       ],
       "out_players": [
+        {
+          "name": "Nate Ament",
+          "team": "MIL",
+          "status": "out"
+        },
+        {
+          "name": "Kasparas Jakucionis",
+          "team": "MIL",
+          "status": "out"
+        },
         {
           "name": "Jaime Jaquez",
           "team": "MIL",
@@ -1659,8 +1665,8 @@
       "tipoff": "2026-12-17T02:30:00+00:00",
       "home": "MIN",
       "away": "LAL",
-      "checked_at": "2026-12-16T14:33:36.513748+00:00",
-      "minutes_before_tipoff": 716.4,
+      "checked_at": "2026-12-16T22:20:46.380411+00:00",
+      "minutes_before_tipoff": 249.2,
       "status": "unverified",
       "home_status": "unverified",
       "away_status": "unverified",
@@ -1712,12 +1718,22 @@
       ],
       "home_out": [
         {
+          "name": "Joan Beringer",
+          "team": "MIN",
+          "status": "out"
+        },
+        {
           "name": "Donte DiVincenzo",
           "team": "MIN",
           "status": "out"
         },
         {
           "name": "Anthony Edwards",
+          "team": "MIN",
+          "status": "out"
+        },
+        {
+          "name": "Terrence Shannon",
           "team": "MIN",
           "status": "out"
         }
@@ -1731,12 +1747,22 @@
       ],
       "out_players": [
         {
+          "name": "Joan Beringer",
+          "team": "MIN",
+          "status": "out"
+        },
+        {
           "name": "Donte DiVincenzo",
           "team": "MIN",
           "status": "out"
         },
         {
           "name": "Anthony Edwards",
+          "team": "MIN",
+          "status": "out"
+        },
+        {
+          "name": "Terrence Shannon",
           "team": "MIN",
           "status": "out"
         },
