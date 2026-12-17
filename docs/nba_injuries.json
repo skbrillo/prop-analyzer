@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T02:00:03.404686+00:00",
+  "generated_at": "2026-12-17T08:07:15.159789+00:00",
   "source": "ESPN",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "status": "ok",
-  "player_count": 100,
+  "player_count": 101,
   "teams_reported": [
     "ATL",
     "BKN",
@@ -35,11 +35,11 @@
     "WAS"
   ],
   "teams_count": 28,
-  "players_with_team": 100,
+  "players_with_team": 101,
   "players_without_team": 0,
   "status_counts": {
     "O": 96,
-    "T": 4
+    "T": 5
   },
   "players": [
     {
@@ -726,6 +726,17 @@
     },
     {
       "id": "",
+      "injury_record_id": "544038",
+      "name": "Alex Caruso",
+      "team": "OKC",
+      "status": "T",
+      "raw_status": "Day-To-Day",
+      "reason": "Ankle | day-to-day",
+      "date": "2026-12-17T05:33Z",
+      "team_match": "feed"
+    },
+    {
+      "id": "",
       "injury_record_id": "543993",
       "name": "Isaiah Hartenstein",
       "team": "OKC",
@@ -880,13 +891,13 @@
     },
     {
       "id": "",
-      "injury_record_id": "-63435",
+      "injury_record_id": "-63450",
       "name": "Luke Kennard",
       "team": "PHX",
       "status": "O",
       "raw_status": "Out",
       "reason": "Sprain | Back | out",
-      "date": "2026-12-17T01:47Z",
+      "date": "2026-12-17T07:01Z",
       "team_match": "feed"
     },
     {
