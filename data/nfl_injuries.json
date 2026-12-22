@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T17:27:05+00:00",
+ "updated_at": "2026-12-22T21:19:08+00:00",
  "teams": {
   "Los Angeles Chargers": "LAC",
   "San Francisco 49ers": "SF",
@@ -162,13 +162,18 @@
   ],
   "HOU": [
    {
-    "player": "Logan Hall",
-    "player_id": "4360189",
-    "status": "Questionable"
+    "player": "Dylan Horton",
+    "player_id": "4374066",
+    "status": "Injured Reserve"
    },
    {
     "player": "Ed Ingram",
     "player_id": "4242227",
+    "status": "Doubtful"
+   },
+   {
+    "player": "Logan Hall",
+    "player_id": "4360189",
     "status": "Questionable"
    },
    {
@@ -180,38 +185,33 @@
     "player": "Xavier Hutchinson",
     "player_id": "4686422",
     "status": "Questionable"
-   },
-   {
-    "player": "Tank Dell",
-    "player_id": "4366031",
-    "status": "Questionable"
    }
   ],
   "CHI": [
+   {
+    "player": "Cam Lewis",
+    "player_id": "3916577",
+    "status": "Questionable"
+   },
    {
     "player": "Colston Loveland",
     "player_id": "4723086",
     "status": "Questionable"
    },
    {
-    "player": "Clark Phillips III",
-    "player_id": "4429067",
+    "player": "Jonah Jackson",
+    "player_id": "3930040",
     "status": "Questionable"
    },
    {
-    "player": "Cam Lewis",
-    "player_id": "3916577",
-    "status": "Doubtful"
-   },
-   {
-    "player": "Austin Booker",
-    "player_id": "4683553",
+    "player": "Buddy Johnson",
+    "player_id": "4240900",
     "status": "Questionable"
    },
    {
-    "player": "Kyler Gordon",
-    "player_id": "4361093",
-    "status": "Doubtful"
+    "player": "Zavier Scott",
+    "player_id": "4257364",
+    "status": "Injured Reserve"
    }
   ],
   "GB": [
@@ -351,6 +351,16 @@
   ],
   "IND": [
    {
+    "player": "CJ Allen",
+    "player_id": "4870598",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Grover Stewart",
+    "player_id": "4058825",
+    "status": "Injured Reserve"
+   },
+   {
     "player": "Alec Pierce",
     "player_id": "4360078",
     "status": "Injured Reserve"
@@ -364,19 +374,24 @@
     "player": "Arden Key",
     "player_id": "3843843",
     "status": "Questionable"
-   },
-   {
-    "player": "Grover Stewart",
-    "player_id": "4058825",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "CJ Allen",
-    "player_id": "4870598",
-    "status": "Injured Reserve"
    }
   ],
   "CIN": [
+   {
+    "player": "Swayze Bozeman",
+    "player_id": "4570546",
+    "status": "Out"
+   },
+   {
+    "player": "Cedric Johnson",
+    "player_id": "4430065",
+    "status": "Out"
+   },
+   {
+    "player": "Joe Burrow",
+    "player_id": "3915511",
+    "status": "Questionable"
+   },
    {
     "player": "Chase Brown",
     "player_id": "4362238",
@@ -386,21 +401,6 @@
     "player": "Jordan Battle",
     "player_id": "4567098",
     "status": "Questionable"
-   },
-   {
-    "player": "Swayze Bozeman",
-    "player_id": "4570546",
-    "status": "Questionable"
-   },
-   {
-    "player": "Oren Burks",
-    "player_id": "3051746",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Cashius Howell",
-    "player_id": "4710752",
-    "status": "Injured Reserve"
    }
   ],
   "MIN": [
@@ -432,6 +432,11 @@
   ],
   "WSH": [
    {
+    "player": "Treylon Burks",
+    "player_id": "4567156",
+    "status": "Doubtful"
+   },
+   {
     "player": "Charles Omenihu",
     "player_id": "3929865",
     "status": "Questionable"
@@ -445,11 +450,6 @@
     "player": "Drew Stevens",
     "player_id": "5081335",
     "status": "Injured Reserve"
-   },
-   {
-    "player": "Treylon Burks",
-    "player_id": "4567156",
-    "status": "Doubtful"
    },
    {
     "player": "Dyami Brown",
@@ -540,14 +540,14 @@
   ],
   "LAC": [
    {
-    "player": "Kimani Vidal",
-    "player_id": "4430968",
-    "status": "Doubtful"
-   },
-   {
     "player": "Tre' Harris",
     "player_id": "4686612",
     "status": "Questionable"
+   },
+   {
+    "player": "Kimani Vidal",
+    "player_id": "4430968",
+    "status": "Doubtful"
    },
    {
     "player": "Daiyan Henley",
@@ -658,13 +658,13 @@
     "status": "Questionable"
    },
    {
-    "player": "Caleb Lomu",
-    "player_id": "4921438",
+    "player": "TreVeyon Henderson",
+    "player_id": "4432710",
     "status": "Injured Reserve"
    },
    {
-    "player": "TreVeyon Henderson",
-    "player_id": "4432710",
+    "player": "Caleb Lomu",
+    "player_id": "4921438",
     "status": "Injured Reserve"
    },
    {
@@ -729,11 +729,6 @@
   ],
   "BAL": [
    {
-    "player": "Rashod Bateman",
-    "player_id": "4360939",
-    "status": "Out"
-   },
-   {
     "player": "Nate Wiggins",
     "player_id": "4601278",
     "status": "Questionable"
@@ -747,6 +742,11 @@
     "player": "Roger Rosengarten",
     "player_id": "4430876",
     "status": "Questionable"
+   },
+   {
+    "player": "Rashod Bateman",
+    "player_id": "4360939",
+    "status": "Out"
    },
    {
     "player": "Trey Hendrickson",
@@ -935,7 +935,7 @@
    {
     "player": "Cole Van Lanen",
     "player_id": "4035791",
-    "status": "Out"
+    "status": "Injured Reserve"
    },
    {
     "player": "Daniel Faalele",
