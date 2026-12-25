@@ -11772,7 +11772,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "betmgm",
+   "close_main_line": 4.5,
+   "close_main_odds": -120,
+   "line_move": 0.0,
+   "close_book": "betmgm",
+   "close_line": 4.5,
+   "close_odds": -120,
+   "price_clv": 0.0101,
+   "moved_our_way": true
   },
   "nfl-receiver|2d0f57018fd182d70aec6dea0530b3ca|malik nabers|receptions": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12422,7 +12431,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 4.5,
+   "close_main_odds": -132,
+   "line_move": 0.0,
+   "close_book": "draftkings",
+   "close_line": 4.5,
+   "close_odds": -132,
+   "price_clv": 0.0033,
+   "moved_our_way": true
   },
   "nfl-receiver|3a37a724cd65e970dad63d97cebbc963|christian watson|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12522,7 +12540,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 41.5,
+   "close_main_odds": -115,
+   "line_move": 2.0,
+   "moved_our_way": true
   },
   "nfl-receiver|ee412a4d5ee94ad83b834eb39d04cc47|jalen coker|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12722,7 +12745,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 56.5,
+   "close_main_odds": -111,
+   "line_move": 2.0,
+   "moved_our_way": true
   },
   "nfl-receiver|80b3212e7e42e16d030a49aa806580cd|josh downs|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12872,7 +12900,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 19.5,
+   "close_main_odds": -113,
+   "line_move": -2.0,
+   "moved_our_way": true
   },
   "nfl-receiver|bc721d4f48bc40e59df84f95dac870b8|hunter henry|rec_yds": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -13372,7 +13405,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 41.5,
+   "close_main_odds": -109,
+   "line_move": 0.0,
+   "close_book": "draftkings",
+   "close_line": 41.5,
+   "close_odds": -109,
+   "price_clv": -0.0301,
+   "moved_our_way": false
   },
   "nfl-receiver|bc721d4f48bc40e59df84f95dac870b8|mack hollins|rec_yds": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -13665,56 +13707,6 @@
    ],
    "tgt_l10": 4.7,
    "tgt_share_l5": 0.149,
-   "fp_proj": null,
-   "fp_adj": null,
-   "matchup_scale": 1.0,
-   "matchup_note": null,
-   "model_version": "nfl-receiver",
-   "model_rev": 2,
-   "outside_hash": null,
-   "result": "pending"
-  },
-  "nfl-receiver|0a6800eec88ff4baffcae6d06eaee23e|kyle pitts|receptions": {
-   "locked_at": "2026-12-24T21:11:26+00:00",
-   "event_id": "0a6800eec88ff4baffcae6d06eaee23e",
-   "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "commence_time": "2026-12-27T18:00:00Z",
-   "player": "Kyle Pitts Sr.",
-   "player_key": "kyle pitts",
-   "market": "receptions",
-   "market_label": "Receptions",
-   "side": "Under",
-   "book": "draftkings",
-   "line": 4.5,
-   "odds": -130,
-   "dk_line": 4.5,
-   "dk_odds": -130,
-   "model_prob": 0.613,
-   "edge": 0.08,
-   "ev": 0.085,
-   "projection": 4.0,
-   "avg_l10": 4.0,
-   "hits_l5": "1/5",
-   "hits_l10": "4/10",
-   "def_delta": -0.1,
-   "def_rank": 15,
-   "def_of": 32,
-   "opponent": "TB",
-   "pos": "TE",
-   "def_tier": "te",
-   "proj_tgt": 6.1,
-   "role_scale": 1.03,
-   "vacated_tgt": 0.0,
-   "tgt_l5": 6.2,
-   "tgt_l5_list": [
-    8,
-    7,
-    6,
-    5,
-    5
-   ],
-   "tgt_l10": 5.9,
-   "tgt_share_l5": 0.174,
    "fp_proj": null,
    "fp_adj": null,
    "matchup_scale": 1.0,
@@ -14337,7 +14329,7 @@
    "result": "pending"
   }
  },
- "updated_at": "2026-12-25T17:07:52+00:00",
+ "updated_at": "2026-12-25T20:59:16+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
