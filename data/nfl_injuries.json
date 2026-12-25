@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-25T00:58:56+00:00",
+ "updated_at": "2026-12-25T17:07:41+00:00",
  "teams": {
-  "Philadelphia Eagles": "PHI",
-  "Houston Texans": "HOU",
   "Chicago Bears": "CHI",
   "Green Bay Packers": "GB",
   "Denver Broncos": "DEN",
   "Buffalo Bills": "BUF",
   "Seattle Seahawks": "SEA",
   "Los Angeles Rams": "LAR",
+  "Philadelphia Eagles": "PHI",
+  "Houston Texans": "HOU",
   "Indianapolis Colts": "IND",
   "Cincinnati Bengals": "CIN",
   "Minnesota Vikings": "MIN",
@@ -35,12 +35,6 @@
   "New York Giants": "NYG"
  },
  "games": [
-  {
-   "espn_id": "401873140",
-   "home": "PHI",
-   "away": "HOU",
-   "commence_time": "2026-12-25T01:15Z"
-  },
   {
    "espn_id": "401873141",
    "home": "CHI",
@@ -229,134 +223,20 @@
   }
  ],
  "injuries": {
-  "PHI": [
-   {
-    "player": "Jonathan Jones",
-    "player_id": "2971027",
-    "status": "Out"
-   },
-   {
-    "player": "Riq Woolen",
-    "player_id": "4245185",
-    "status": "Out"
-   },
-   {
-    "player": "Will Shipley",
-    "player_id": "4431545",
-    "status": "Out"
-   },
-   {
-    "player": "Grant Calcaterra",
-    "player_id": "4241374",
-    "status": "Out"
-   },
-   {
-    "player": "Darius Cooper",
-    "player_id": "4715355",
-    "status": "Out"
-   },
-   {
-    "player": "Jonathan Jones",
-    "player_id": "2971027",
-    "status": "Out"
-   },
-   {
-    "player": "Riq Woolen",
-    "player_id": "4245185",
-    "status": "Out"
-   },
-   {
-    "player": "Will Shipley",
-    "player_id": "4431545",
-    "status": "Out"
-   },
-   {
-    "player": "Grant Calcaterra",
-    "player_id": "4241374",
-    "status": "Out"
-   },
-   {
-    "player": "Darius Cooper",
-    "player_id": "4715355",
-    "status": "Out"
-   }
-  ],
-  "HOU": [
-   {
-    "player": "Tank Dell",
-    "player_id": "4366031",
-    "status": "Out"
-   },
-   {
-    "player": "Wyatt Teller",
-    "player_id": "3045474",
-    "status": "Out"
-   },
-   {
-    "player": "Jaden Crumedy",
-    "player_id": "4362910",
-    "status": "Out"
-   },
-   {
-    "player": "Ed Ingram",
-    "player_id": "4242227",
-    "status": "Out"
-   },
-   {
-    "player": "Tommy Togiai",
-    "player_id": "4361366",
-    "status": "Out"
-   },
-   {
-    "player": "Tank Dell",
-    "player_id": "4366031",
-    "status": "Out"
-   },
-   {
-    "player": "Wyatt Teller",
-    "player_id": "3045474",
-    "status": "Out"
-   },
-   {
-    "player": "Jaden Crumedy",
-    "player_id": "4362910",
-    "status": "Out"
-   },
-   {
-    "player": "Ed Ingram",
-    "player_id": "4242227",
-    "status": "Out"
-   },
-   {
-    "player": "Tommy Togiai",
-    "player_id": "4361366",
-    "status": "Out"
-   }
-  ],
   "CHI": [
    {
-    "player": "Zavier Scott",
-    "player_id": "4257364",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Elijah Hicks",
-    "player_id": "4242402",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Coby Bryant",
-    "player_id": "4239094",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Buddy Johnson",
-    "player_id": "4240900",
+    "player": "Salvon Ahmed",
+    "player_id": "4243315",
     "status": "Out"
    },
    {
-    "player": "Clark Phillips III",
-    "player_id": "4429067",
+    "player": "Case Keenum",
+    "player_id": "15168",
+    "status": "Out"
+   },
+   {
+    "player": "Jordan van den Berg",
+    "player_id": "4875381",
     "status": "Out"
    },
    {
@@ -370,26 +250,51 @@
     "status": "Injured Reserve"
    },
    {
-    "player": "Coby Bryant",
-    "player_id": "4239094",
+    "player": "Salvon Ahmed",
+    "player_id": "4243315",
+    "status": "Out"
+   },
+   {
+    "player": "Case Keenum",
+    "player_id": "15168",
+    "status": "Out"
+   },
+   {
+    "player": "Jordan van den Berg",
+    "player_id": "4875381",
+    "status": "Out"
+   },
+   {
+    "player": "Zavier Scott",
+    "player_id": "4257364",
     "status": "Injured Reserve"
    },
    {
-    "player": "Buddy Johnson",
-    "player_id": "4240900",
-    "status": "Out"
-   },
-   {
-    "player": "Clark Phillips III",
-    "player_id": "4429067",
-    "status": "Out"
+    "player": "Elijah Hicks",
+    "player_id": "4242402",
+    "status": "Injured Reserve"
    }
   ],
   "GB": [
    {
-    "player": "Warren Brinson",
-    "player_id": "4429136",
-    "status": "Questionable"
+    "player": "Kaleb Johnson",
+    "player_id": "4819231",
+    "status": "Out"
+   },
+   {
+    "player": "Travis Glover",
+    "player_id": "4361904",
+    "status": "Out"
+   },
+   {
+    "player": "Donovan Jennings",
+    "player_id": "4360887",
+    "status": "Out"
+   },
+   {
+    "player": "Jager Burton",
+    "player_id": "4569661",
+    "status": "Out"
    },
    {
     "player": "Collin Oliver",
@@ -397,43 +302,28 @@
     "status": "Injured Reserve"
    },
    {
-    "player": "Kamal Hadden",
-    "player_id": "4427356",
+    "player": "Kaleb Johnson",
+    "player_id": "4819231",
     "status": "Out"
    },
    {
-    "player": "Brandon Cisse",
-    "player_id": "5076652",
+    "player": "Travis Glover",
+    "player_id": "4361904",
     "status": "Out"
    },
    {
-    "player": "Karl Brooks",
-    "player_id": "4373423",
-    "status": "Injured Reserve"
+    "player": "Donovan Jennings",
+    "player_id": "4360887",
+    "status": "Out"
    },
    {
-    "player": "Warren Brinson",
-    "player_id": "4429136",
-    "status": "Questionable"
+    "player": "Jager Burton",
+    "player_id": "4569661",
+    "status": "Out"
    },
    {
     "player": "Collin Oliver",
     "player_id": "4683059",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Kamal Hadden",
-    "player_id": "4427356",
-    "status": "Out"
-   },
-   {
-    "player": "Brandon Cisse",
-    "player_id": "5076652",
-    "status": "Out"
-   },
-   {
-    "player": "Karl Brooks",
-    "player_id": "4373423",
     "status": "Injured Reserve"
    }
   ],
@@ -1791,6 +1681,11 @@
   ],
   "DET": [
    {
+    "player": "Devin Cochran",
+    "player_id": "4035270",
+    "status": "Questionable"
+   },
+   {
     "player": "Isiah Pacheco",
     "player_id": "4361529",
     "status": "Questionable"
@@ -1811,9 +1706,9 @@
     "status": "Questionable"
    },
    {
-    "player": "Blake Miller",
-    "player_id": "5081450",
-    "status": "Out"
+    "player": "Devin Cochran",
+    "player_id": "4035270",
+    "status": "Questionable"
    },
    {
     "player": "Isiah Pacheco",
@@ -1834,11 +1729,6 @@
     "player": "Tyler Lacy",
     "player_id": "4361861",
     "status": "Questionable"
-   },
-   {
-    "player": "Blake Miller",
-    "player_id": "5081450",
-    "status": "Out"
    }
   ],
   "NYG": [
@@ -1891,6 +1781,60 @@
     "player": "Paulson Adebo",
     "player_id": "4242547",
     "status": "Questionable"
+   }
+  ],
+  "PHI": [
+   {
+    "player": "Jeremiah Trotter Jr.",
+    "player_id": "4432777",
+    "status": "Questionable"
+   },
+   {
+    "player": "Jonathan Jones",
+    "player_id": "2971027",
+    "status": "Out"
+   },
+   {
+    "player": "Riq Woolen",
+    "player_id": "4245185",
+    "status": "Out"
+   },
+   {
+    "player": "Will Shipley",
+    "player_id": "4431545",
+    "status": "Out"
+   },
+   {
+    "player": "Grant Calcaterra",
+    "player_id": "4241374",
+    "status": "Out"
+   }
+  ],
+  "HOU": [
+   {
+    "player": "Tank Dell",
+    "player_id": "4366031",
+    "status": "Out"
+   },
+   {
+    "player": "Wyatt Teller",
+    "player_id": "3045474",
+    "status": "Out"
+   },
+   {
+    "player": "Jaden Crumedy",
+    "player_id": "4362910",
+    "status": "Out"
+   },
+   {
+    "player": "Ed Ingram",
+    "player_id": "4242227",
+    "status": "Out"
+   },
+   {
+    "player": "Tommy Togiai",
+    "player_id": "4361366",
+    "status": "Out"
    }
   ]
  }
