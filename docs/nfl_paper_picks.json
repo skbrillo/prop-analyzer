@@ -11772,7 +11772,7 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "betmgm",
    "close_main_line": 4.5,
    "close_main_odds": -120,
@@ -11781,7 +11781,11 @@
    "close_line": 4.5,
    "close_odds": -120,
    "price_clv": 0.0101,
-   "moved_our_way": true
+   "moved_our_way": true,
+   "actual": 7.0,
+   "profit_units": 1.0,
+   "dk_result": "win",
+   "dk_profit_units": 0.9615
   },
   "nfl-receiver|2d0f57018fd182d70aec6dea0530b3ca|malik nabers|receptions": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12231,7 +12235,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "win",
+   "actual": 22.0,
+   "profit_units": 0.9090909090909091,
+   "dk_result": "win",
+   "dk_profit_units": 0.9091
   },
   "nfl-receiver|d32c708314f7404bb6e544e6bd0ea7f0|tj hockenson|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12331,7 +12339,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "win",
+   "actual": 7.0,
+   "profit_units": 0.9009009009009009,
+   "dk_result": "win",
+   "dk_profit_units": 0.9009
   },
   "nfl-receiver|f00270a02c0c579717805109e5c0c02a|zay flowers|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12431,7 +12443,7 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "draftkings",
    "close_main_line": 4.5,
    "close_main_odds": -132,
@@ -12440,7 +12452,11 @@
    "close_line": 4.5,
    "close_odds": -132,
    "price_clv": 0.0033,
-   "moved_our_way": true
+   "moved_our_way": true,
+   "actual": 10.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "win",
+   "dk_profit_units": 0.8772
   },
   "nfl-receiver|3a37a724cd65e970dad63d97cebbc963|christian watson|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12490,7 +12506,11 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "win",
+   "actual": 57.0,
+   "profit_units": 0.8849557522123894,
+   "dk_result": "win",
+   "dk_profit_units": 0.885
   },
   "nfl-receiver|9c8724c43c7934f4d8dcf7a69515b6c3|jaylen waddle|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12540,12 +12560,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "draftkings",
    "close_main_line": 41.5,
    "close_main_odds": -115,
    "line_move": 2.0,
-   "moved_our_way": true
+   "moved_our_way": true,
+   "actual": 49.0,
+   "profit_units": 0.8849557522123894,
+   "dk_result": "win",
+   "dk_profit_units": 0.885
   },
   "nfl-receiver|ee412a4d5ee94ad83b834eb39d04cc47|jalen coker|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12695,12 +12719,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "draftkings",
    "close_main_line": 56.5,
    "close_main_odds": -111,
    "line_move": 2.0,
-   "moved_our_way": true
+   "moved_our_way": true,
+   "actual": 70.0,
+   "profit_units": 0.8771929824561403,
+   "dk_result": "win",
+   "dk_profit_units": 0.8772
   },
   "nfl-receiver|80b3212e7e42e16d030a49aa806580cd|josh downs|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12850,12 +12878,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "draftkings",
    "close_main_line": 19.5,
    "close_main_odds": -113,
    "line_move": -2.0,
-   "moved_our_way": true
+   "moved_our_way": true,
+   "actual": 8.0,
+   "profit_units": 0.8695652173913043,
+   "dk_result": "win",
+   "dk_profit_units": 0.8696
   },
   "nfl-receiver|bc721d4f48bc40e59df84f95dac870b8|hunter henry|rec_yds": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -13155,12 +13187,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "loss",
    "close_main_book": "fanduel",
    "close_main_line": 3.5,
    "close_main_odds": -154,
    "line_move": -1.0,
-   "moved_our_way": false
+   "moved_our_way": false,
+   "actual": 4.0,
+   "profit_units": -1.0,
+   "dk_result": "win",
+   "dk_profit_units": 0.6897
   },
   "nfl-receiver|e42da2578da68e5aa3ff65bbaebb7554|konata mumpfield|receptions": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -13210,7 +13246,7 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "draftkings",
    "close_main_line": 3.5,
    "close_main_odds": -102,
@@ -13219,7 +13255,11 @@
    "close_line": 3.5,
    "close_odds": -102,
    "price_clv": -0.0312,
-   "moved_our_way": false
+   "moved_our_way": false,
+   "actual": 6.0,
+   "profit_units": 0.970873786407767,
+   "dk_result": "win",
+   "dk_profit_units": 0.9709
   },
   "nfl-receiver|9f55cd242e05e5568dbdba7649da3a7a|ryan flournoy|receptions": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -13369,7 +13409,7 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "loss",
    "close_main_book": "draftkings",
    "close_main_line": 41.5,
    "close_main_odds": -109,
@@ -13378,7 +13418,11 @@
    "close_line": 41.5,
    "close_odds": -109,
    "price_clv": -0.0301,
-   "moved_our_way": false
+   "moved_our_way": false,
+   "actual": 51.0,
+   "profit_units": -1.0,
+   "dk_result": "loss",
+   "dk_profit_units": -1.0
   },
   "nfl-receiver|bc721d4f48bc40e59df84f95dac870b8|mack hollins|rec_yds": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -14240,7 +14284,7 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending",
+   "result": "win",
    "close_main_book": "fanduel",
    "close_main_line": 26.5,
    "close_main_odds": -113,
@@ -14248,7 +14292,11 @@
    "close_book": "fanduel",
    "close_line": 26.5,
    "close_odds": -113,
-   "price_clv": -0.0305
+   "price_clv": -0.0305,
+   "actual": 24.0,
+   "profit_units": 0.8849557522123894,
+   "dk_result": "win",
+   "dk_profit_units": 0.8772
   },
   "nfl-receiver|28a7e5f4cb4d62698d695a7254e911f5|brock bowers|rec_yds": {
    "locked_at": "2026-12-26T00:56:44+00:00",
@@ -14301,7 +14349,7 @@
    "result": "pending"
   }
  },
- "updated_at": "2026-12-26T00:56:44+00:00",
+ "updated_at": "2026-12-26T16:05:18+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
