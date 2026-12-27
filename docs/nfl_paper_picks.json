@@ -12748,7 +12748,15 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 37.5,
+   "close_main_odds": -114,
+   "line_move": 0.0,
+   "close_book": "draftkings",
+   "close_line": 37.5,
+   "close_odds": -114,
+   "price_clv": -0.0285
   },
   "nfl-receiver|9f55cd242e05e5568dbdba7649da3a7a|george pickens|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -13946,7 +13954,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "betmgm",
+   "close_main_line": 2.5,
+   "close_main_odds": 110,
+   "line_move": 0.0,
+   "close_book": "betmgm",
+   "close_line": 2.5,
+   "close_odds": 110,
+   "price_clv": -0.0924,
+   "moved_our_way": false
   },
   "nfl-receiver|d39e16fdfed77bb336dfd05ea094a9b6|chris olave|rec_yds": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -14158,7 +14175,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 59.5,
+   "close_main_odds": -114,
+   "line_move": 2.0,
+   "moved_our_way": true
   },
   "nfl-receiver|80b3212e7e42e16d030a49aa806580cd|rashee rice|receptions": {
    "locked_at": "2026-12-25T17:07:52+00:00",
@@ -14208,7 +14230,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "caesars",
+   "close_main_line": 3.5,
+   "close_main_odds": -118,
+   "line_move": 0.0,
+   "close_book": "caesars",
+   "close_line": 3.5,
+   "close_odds": -118,
+   "price_clv": -0.0223,
+   "moved_our_way": true
   },
   "nfl-receiver|e42da2578da68e5aa3ff65bbaebb7554|tyler higbee|rec_yds": {
    "locked_at": "2026-12-26T00:56:44+00:00",
@@ -14320,7 +14351,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 81.5,
+   "close_main_odds": -112,
+   "line_move": 2.0,
+   "moved_our_way": true
   },
   "nfl-receiver|a5f84168adddc2c8a789ed5c2fc061df|quentin johnston|receptions": {
    "locked_at": "2026-12-26T19:59:31+00:00",
@@ -14674,7 +14710,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "caesars",
+   "close_main_line": 68.5,
+   "close_main_odds": -105,
+   "line_move": 4.0,
+   "moved_our_way": false
   },
   "nfl-receiver|80b3212e7e42e16d030a49aa806580cd|keenan allen|receptions": {
    "locked_at": "2026-12-27T15:58:17+00:00",
@@ -14724,7 +14765,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "caesars",
+   "close_main_line": 4.5,
+   "close_main_odds": -105,
+   "line_move": 0.0,
+   "close_book": "caesars",
+   "close_line": 4.5,
+   "close_odds": -105,
+   "price_clv": -0.0601,
+   "moved_our_way": false
   },
   "nfl-receiver|28a7e5f4cb4d62698d695a7254e911f5|jalen nailor|rec_yds": {
    "locked_at": "2026-12-27T15:59:28+00:00",
@@ -14774,7 +14824,15 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 14.5,
+   "close_main_odds": -110,
+   "line_move": 0.0,
+   "close_book": "draftkings",
+   "close_line": 14.5,
+   "close_odds": -110,
+   "price_clv": -0.028
   },
   "nfl-receiver|28a7e5f4cb4d62698d695a7254e911f5|jack bech|receptions": {
    "locked_at": "2026-12-27T15:59:28+00:00",
@@ -14824,10 +14882,18 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "fanduel",
+   "close_main_line": 2.5,
+   "close_main_odds": 116,
+   "line_move": 0.0,
+   "close_book": "fanduel",
+   "close_line": 2.5,
+   "close_odds": 116,
+   "price_clv": -0.03
   }
  },
- "updated_at": "2026-12-27T19:29:53+00:00",
+ "updated_at": "2026-12-27T20:15:41+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
