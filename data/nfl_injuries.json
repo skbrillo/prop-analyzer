@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-28T00:17:03+00:00",
+ "updated_at": "2026-12-28T20:39:47+00:00",
  "teams": {
-  "Kansas City Chiefs": "KC",
-  "San Francisco 49ers": "SF",
+  "Detroit Lions": "DET",
+  "New York Giants": "NYG",
+  "Philadelphia Eagles": "PHI",
+  "Houston Texans": "HOU",
+  "Chicago Bears": "CHI",
+  "Green Bay Packers": "GB",
+  "Denver Broncos": "DEN",
+  "Buffalo Bills": "BUF",
+  "Seattle Seahawks": "SEA",
+  "Los Angeles Rams": "LAR",
+  "Indianapolis Colts": "IND",
+  "Cincinnati Bengals": "CIN",
+  "Minnesota Vikings": "MIN",
+  "Washington Commanders": "WSH",
   "Atlanta Falcons": "ATL",
   "Tampa Bay Buccaneers": "TB",
   "Miami Dolphins": "MIA",
@@ -17,36 +29,12 @@
   "Cleveland Browns": "CLE",
   "Las Vegas Raiders": "LV",
   "Tennessee Titans": "TEN",
+  "Kansas City Chiefs": "KC",
+  "San Francisco 49ers": "SF",
   "Dallas Cowboys": "DAL",
-  "Jacksonville Jaguars": "JAX",
-  "Philadelphia Eagles": "PHI",
-  "Houston Texans": "HOU",
-  "Chicago Bears": "CHI",
-  "Green Bay Packers": "GB",
-  "Denver Broncos": "DEN",
-  "Buffalo Bills": "BUF",
-  "Seattle Seahawks": "SEA",
-  "Los Angeles Rams": "LAR",
-  "Indianapolis Colts": "IND",
-  "Cincinnati Bengals": "CIN",
-  "Minnesota Vikings": "MIN",
-  "Washington Commanders": "WSH",
-  "Detroit Lions": "DET",
-  "New York Giants": "NYG"
+  "Jacksonville Jaguars": "JAX"
  },
  "games": [
-  {
-   "espn_id": "401873153",
-   "home": "KC",
-   "away": "SF",
-   "commence_time": "2026-12-27T21:25Z"
-  },
-  {
-   "espn_id": "401873154",
-   "home": "DAL",
-   "away": "JAX",
-   "commence_time": "2026-12-28T01:20Z"
-  },
   {
    "espn_id": "401873155",
    "home": "DET",
@@ -151,214 +139,6 @@
   }
  ],
  "injuries": {
-  "KC": [
-   {
-    "player": "Garrett Nussmeier",
-    "player_id": "4567747",
-    "status": "Out"
-   },
-   {
-    "player": "Harrison Butker",
-    "player_id": "3055899",
-    "status": "Out"
-   },
-   {
-    "player": "Diego Pounds",
-    "player_id": "4602984",
-    "status": "Out"
-   },
-   {
-    "player": "Omarr Norman-Lott",
-    "player_id": "4591008",
-    "status": "Out"
-   },
-   {
-    "player": "Marcus Harris",
-    "player_id": "4573152",
-    "status": "Out"
-   },
-   {
-    "player": "Garrett Nussmeier",
-    "player_id": "4567747",
-    "status": "Out"
-   },
-   {
-    "player": "Harrison Butker",
-    "player_id": "3055899",
-    "status": "Out"
-   },
-   {
-    "player": "Diego Pounds",
-    "player_id": "4602984",
-    "status": "Out"
-   },
-   {
-    "player": "Omarr Norman-Lott",
-    "player_id": "4591008",
-    "status": "Out"
-   },
-   {
-    "player": "Marcus Harris",
-    "player_id": "4573152",
-    "status": "Out"
-   }
-  ],
-  "SF": [
-   {
-    "player": "Dominick Puni",
-    "player_id": "5092959",
-    "status": "Out"
-   },
-   {
-    "player": "Kurtis Rourke",
-    "player_id": "4430431",
-    "status": "Out"
-   },
-   {
-    "player": "Deebo Samuel Sr.",
-    "player_id": "3126486",
-    "status": "Out"
-   },
-   {
-    "player": "Khalid Kareem",
-    "player_id": "4039029",
-    "status": "Out"
-   },
-   {
-    "player": "Deommodore Lenoir",
-    "player_id": "4242488",
-    "status": "Out"
-   },
-   {
-    "player": "Dominick Puni",
-    "player_id": "5092959",
-    "status": "Out"
-   },
-   {
-    "player": "Kurtis Rourke",
-    "player_id": "4430431",
-    "status": "Out"
-   },
-   {
-    "player": "Deebo Samuel Sr.",
-    "player_id": "3126486",
-    "status": "Out"
-   },
-   {
-    "player": "Khalid Kareem",
-    "player_id": "4039029",
-    "status": "Out"
-   },
-   {
-    "player": "Deommodore Lenoir",
-    "player_id": "4242488",
-    "status": "Out"
-   }
-  ],
-  "DAL": [
-   {
-    "player": "Otito Ogbonnia",
-    "player_id": "4367210",
-    "status": "Out"
-   },
-   {
-    "player": "Zacch Pickens",
-    "player_id": "4426332",
-    "status": "Out"
-   },
-   {
-    "player": "Malik Hooker",
-    "player_id": "3121415",
-    "status": "Out"
-   },
-   {
-    "player": "Elijah Klein",
-    "player_id": "4362066",
-    "status": "Out"
-   },
-   {
-    "player": "Justin Barron",
-    "player_id": "4429249",
-    "status": "Out"
-   },
-   {
-    "player": "Otito Ogbonnia",
-    "player_id": "4367210",
-    "status": "Out"
-   },
-   {
-    "player": "Zacch Pickens",
-    "player_id": "4426332",
-    "status": "Out"
-   },
-   {
-    "player": "Malik Hooker",
-    "player_id": "3121415",
-    "status": "Out"
-   },
-   {
-    "player": "Elijah Klein",
-    "player_id": "4362066",
-    "status": "Out"
-   },
-   {
-    "player": "Justin Barron",
-    "player_id": "4429249",
-    "status": "Out"
-   }
-  ],
-  "JAX": [
-   {
-    "player": "Travis Hunter",
-    "player_id": "4685415",
-    "status": "Out"
-   },
-   {
-    "player": "Bryan Thomas Jr.",
-    "player_id": "4836472",
-    "status": "Out"
-   },
-   {
-    "player": "Albert Regis",
-    "player_id": "4612298",
-    "status": "Out"
-   },
-   {
-    "player": "Kaevon Merriweather",
-    "player_id": "4360502",
-    "status": "Out"
-   },
-   {
-    "player": "Daniel Faalele",
-    "player_id": "4360964",
-    "status": "Out"
-   },
-   {
-    "player": "Travis Hunter",
-    "player_id": "4685415",
-    "status": "Out"
-   },
-   {
-    "player": "Bryan Thomas Jr.",
-    "player_id": "4836472",
-    "status": "Out"
-   },
-   {
-    "player": "Albert Regis",
-    "player_id": "4612298",
-    "status": "Out"
-   },
-   {
-    "player": "Kaevon Merriweather",
-    "player_id": "4360502",
-    "status": "Out"
-   },
-   {
-    "player": "Daniel Faalele",
-    "player_id": "4360964",
-    "status": "Out"
-   }
-  ],
   "DET": [
    {
     "player": "Amon-Ra St. Brown",
@@ -465,32 +245,47 @@
   ],
   "CIN": [
    {
-    "player": "Cashius Howell",
-    "player_id": "4710752",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Shemar Stewart",
-    "player_id": "4685562",
-    "status": "Doubtful"
-   },
-   {
-    "player": "Dax Hill",
-    "player_id": "4426422",
-    "status": "Questionable"
-   },
-   {
     "player": "Colbie Young",
     "player_id": "5092508",
+    "status": "Out"
+   },
+   {
+    "player": "Swayze Bozeman",
+    "player_id": "4570546",
+    "status": "Out"
+   },
+   {
+    "player": "Cedric Johnson",
+    "player_id": "4430065",
     "status": "Out"
    },
    {
     "player": "Chase Brown",
     "player_id": "4362238",
     "status": "Out"
+   },
+   {
+    "player": "Cashius Howell",
+    "player_id": "4710752",
+    "status": "Injured Reserve"
    }
   ],
   "BAL": [
+   {
+    "player": "Nate Wiggins",
+    "player_id": "4601278",
+    "status": "Out"
+   },
+   {
+    "player": "Keyon Martin",
+    "player_id": "4694334",
+    "status": "Out"
+   },
+   {
+    "player": "Jaylinn Hawkins",
+    "player_id": "3858276",
+    "status": "Out"
+   },
    {
     "player": "Kaimon Rucker",
     "player_id": "4433904",
@@ -500,24 +295,51 @@
     "player": "Kyle Hamilton",
     "player_id": "4575517",
     "status": "Questionable"
+   }
+  ],
+  "JAX": [
+   {
+    "player": "LeQuint Allen Jr.",
+    "player_id": "4911851",
+    "status": "Out"
    },
    {
-    "player": "Ronnie Stanley",
-    "player_id": "2980153",
+    "player": "Travis Hunter",
+    "player_id": "4685415",
+    "status": "Out"
+   },
+   {
+    "player": "Brian Thomas Jr.",
+    "player_id": "4432773",
     "status": "Questionable"
    },
    {
-    "player": "Keyon Martin",
-    "player_id": "4694334",
-    "status": "Out"
+    "player": "Jessie Bates III",
+    "player_id": "3919512",
+    "status": "Questionable"
    },
    {
-    "player": "Adam Randall",
-    "player_id": "4685526",
-    "status": "Out"
+    "player": "Josh Cameron",
+    "player_id": "4879194",
+    "status": "Questionable"
    }
   ],
   "WSH": [
+   {
+    "player": "Quan Martin",
+    "player_id": "4360378",
+    "status": "Out"
+   },
+   {
+    "player": "Charles Omenihu",
+    "player_id": "3929865",
+    "status": "Out"
+   },
+   {
+    "player": "Treylon Burks",
+    "player_id": "4567156",
+    "status": "Out"
+   },
    {
     "player": "Percy Butler",
     "player_id": "4363097",
@@ -527,59 +349,71 @@
     "player": "Deatrich Wise Jr.",
     "player_id": "2980080",
     "status": "Questionable"
-   },
-   {
-    "player": "Athan Kaliakmanis",
-    "player_id": "4432722",
-    "status": "Out"
-   },
-   {
-    "player": "Esa Pole",
-    "player_id": "5153070",
-    "status": "Out"
-   },
-   {
-    "player": "Tanoa Togiai",
-    "player_id": "4605488",
-    "status": "Out"
    }
   ],
   "LAC": [
-   {
-    "player": "Teair Tart",
-    "player_id": "4374269",
-    "status": "Questionable"
-   },
-   {
-    "player": "Greg Desrosiers Jr.",
-    "player_id": "4691889",
-    "status": "Out"
-   },
-   {
-    "player": "Jake Browning",
-    "player_id": "3886812",
-    "status": "Out"
-   },
    {
     "player": "RJ Mickens",
     "player_id": "4429018",
     "status": "Out"
    },
    {
-    "player": "Kyu Blu Kelly",
-    "player_id": "4427695",
+    "player": "Tre' Harris",
+    "player_id": "4686612",
     "status": "Out"
+   },
+   {
+    "player": "Daiyan Henley",
+    "player_id": "4241597",
+    "status": "Out"
+   },
+   {
+    "player": "Teair Tart",
+    "player_id": "4374269",
+    "status": "Questionable"
+   },
+   {
+    "player": "Isaiah World",
+    "player_id": "5084965",
+    "status": "Out"
+   }
+  ],
+  "KC": [
+   {
+    "player": "Omarr Norman-Lott",
+    "player_id": "4591008",
+    "status": "Out"
+   },
+   {
+    "player": "Felix Anudike-Uzomah",
+    "player_id": "4612387",
+    "status": "Out"
+   },
+   {
+    "player": "Jadon Canady",
+    "player_id": "4710706",
+    "status": "Questionable"
+   },
+   {
+    "player": "Melvin Smith Jr.",
+    "player_id": "5278708",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Tyquan Thornton",
+    "player_id": "4362921",
+    "status": "Injured Reserve"
    }
   ],
   "ATL": [
    {
-    "player": "Jammie Robinson",
-    "player_id": "4430411",
-    "status": "Questionable"
+    "player": "Drake London",
+    "player_id": "4426502",
+    "status": "Out"
    },
    {
-    "player": "Jack Strand",
-    "player_id": "5344782",
+    "player": "Bijan Robinson",
+    "player_id": "4430807",
     "status": "Out"
    },
    {
@@ -588,98 +422,140 @@
     "status": "Out"
    },
    {
-    "player": "Austin Hooper",
-    "player_id": "3043275",
+    "player": "Billy Bowman Jr.",
+    "player_id": "4431194",
     "status": "Out"
    },
    {
-    "player": "Cameron Williams",
-    "player_id": "4685590",
-    "status": "Out"
+    "player": "Michael Penix Jr.",
+    "player_id": "4360423",
+    "status": "Injured Reserve"
    }
   ],
   "NO": [
-   {
-    "player": "Nathan Shepherd",
-    "player_id": "4076951",
-    "status": "Out"
-   },
-   {
-    "player": "Asim Richards",
-    "player_id": "4430379",
-    "status": "Out"
-   },
    {
     "player": "Tyler Shough",
     "player_id": "4360689",
     "status": "Out"
    },
    {
-    "player": "Bryce Lance",
-    "player_id": "4879276",
-    "status": "Out"
-   },
-   {
     "player": "Anfernee Jennings",
     "player_id": "3925350",
     "status": "Out"
+   },
+   {
+    "player": "Barion Brown",
+    "player_id": "4698597",
+    "status": "Out"
+   },
+   {
+    "player": "Martin Emerson Jr.",
+    "player_id": "4429568",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "CJ Donaldson",
+    "player_id": "5081999",
+    "status": "Injured Reserve"
    }
   ],
   "CLE": [
    {
-    "player": "Maliek Collins",
-    "player_id": "3040471",
-    "status": "Questionable"
-   },
-   {
-    "player": "Taylen Green",
-    "player_id": "4431325",
-    "status": "Out"
-   },
-   {
-    "player": "Isaiah Bond",
-    "player_id": "4808839",
-    "status": "Out"
-   },
-   {
-    "player": "Justin Jefferson",
-    "player_id": "5150249",
-    "status": "Out"
-   },
-   {
     "player": "Mike Hall Jr.",
     "player_id": "4600415",
     "status": "Out"
+   },
+   {
+    "player": "Tyson Campbell",
+    "player_id": "4379397",
+    "status": "Out"
+   },
+   {
+    "player": "Maliek Collins",
+    "player_id": "3040471",
+    "status": "Out"
+   },
+   {
+    "player": "Carson Schwesinger",
+    "player_id": "4876017",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Deshaun Watson",
+    "player_id": "3122840",
+    "status": "Injured Reserve"
    }
   ],
   "IND": [
-   {
-    "player": "Bernhard Raimann",
-    "player_id": "4362580",
-    "status": "Questionable"
-   },
-   {
-    "player": "Shane Buechele",
-    "player_id": "4039034",
-    "status": "Out"
-   },
    {
     "player": "Justin Walley",
     "player_id": "4682909",
     "status": "Out"
    },
    {
-    "player": "C.J. Ravenell",
-    "player_id": "4700676",
+    "player": "Bernhard Raimann",
+    "player_id": "4362580",
+    "status": "Questionable"
+   },
+   {
+    "player": "CJ Allen",
+    "player_id": "4870598",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Grover Stewart",
+    "player_id": "4058825",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Alec Pierce",
+    "player_id": "4360078",
+    "status": "Injured Reserve"
+   }
+  ],
+  "DAL": [
+   {
+    "player": "Shavon Revel Jr.",
+    "player_id": "5095865",
     "status": "Out"
    },
    {
-    "player": "Easton Kilty",
-    "player_id": "4696488",
+    "player": "CeeDee Lamb",
+    "player_id": "4241389",
+    "status": "Questionable"
+   },
+   {
+    "player": "Luke Schoonmaker",
+    "player_id": "4372096",
+    "status": "Questionable"
+   },
+   {
+    "player": "Malik Hooker",
+    "player_id": "3121415",
+    "status": "Questionable"
+   },
+   {
+    "player": "Otito Ogbonnia",
+    "player_id": "4367210",
     "status": "Out"
    }
   ],
   "TEN": [
+   {
+    "player": "Carnell Tate",
+    "player_id": "4871023",
+    "status": "Out"
+   },
+   {
+    "player": "John Franklin-Myers",
+    "player_id": "3120464",
+    "status": "Out"
+   },
+   {
+    "player": "Truman Jones",
+    "player_id": "4367828",
+    "status": "Out"
+   },
    {
     "player": "Cor'Dale Flott",
     "player_id": "4429607",
@@ -689,75 +565,60 @@
     "player": "Alontae Taylor",
     "player_id": "4369835",
     "status": "Questionable"
-   },
-   {
-    "player": "Chandler Zavala",
-    "player_id": "4710661",
-    "status": "Out"
-   },
-   {
-    "player": "Carnell Tate",
-    "player_id": "4871023",
-    "status": "Out"
-   },
-   {
-    "player": "Corey Thornton",
-    "player_id": "4431426",
-    "status": "Out"
    }
   ],
   "PIT": [
-   {
-    "player": "Jamel Dean",
-    "player_id": "3873935",
-    "status": "Questionable"
-   },
-   {
-    "player": "Cooper Rush",
-    "player_id": "2972515",
-    "status": "Out"
-   },
-   {
-    "player": "Kaden Wetjen",
-    "player_id": "5081338",
-    "status": "Out"
-   },
    {
     "player": "Mason Rudolph",
     "player_id": "3116407",
     "status": "Out"
    },
    {
-    "player": "Dean Lowry",
-    "player_id": "2974348",
+    "player": "Pat Freiermuth",
+    "player_id": "4361411",
+    "status": "Out"
+   },
+   {
+    "player": "Jamel Dean",
+    "player_id": "3873935",
+    "status": "Questionable"
+   },
+   {
+    "player": "Sean Murphy-Bunting",
+    "player_id": "3932886",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Donte Kent",
+    "player_id": "4608004",
     "status": "Out"
    }
   ],
   "MIA": [
    {
-    "player": "Jarrett Kingston",
-    "player_id": "4373474",
-    "status": "Questionable"
-   },
-   {
-    "player": "Jaylin Simpson",
-    "player_id": "4567225",
-    "status": "Questionable"
-   },
-   {
-    "player": "Major Burns",
-    "player_id": "4429036",
-    "status": "Questionable"
-   },
-   {
-    "player": "Jacob Rodriguez",
-    "player_id": "4566094",
-    "status": "Questionable"
-   },
-   {
-    "player": "Carlos Washington Jr.",
-    "player_id": "4248425",
+    "player": "Jonah Savaiinaea",
+    "player_id": "4819257",
     "status": "Out"
+   },
+   {
+    "player": "Jalen Reagor",
+    "player_id": "4241802",
+    "status": "Out"
+   },
+   {
+    "player": "Zayne Anderson",
+    "player_id": "3932335",
+    "status": "Out"
+   },
+   {
+    "player": "JuJu Brents",
+    "player_id": "4360488",
+    "status": "Out"
+   },
+   {
+    "player": "Malik Willis",
+    "player_id": "4242512",
+    "status": "Questionable"
    }
   ],
   "BUF": [
@@ -772,25 +633,30 @@
     "status": "Questionable"
    },
    {
-    "player": "Jalon Kilgore",
-    "player_id": "5076951",
+    "player": "Keleki Latu",
+    "player_id": "4688552",
     "status": "Out"
    },
    {
-    "player": "Jude Bowry",
-    "player_id": "4869533",
+    "player": "Landon Jackson",
+    "player_id": "4432715",
     "status": "Out"
    },
    {
-    "player": "Mike Danna",
-    "player_id": "3915487",
-    "status": "Out"
+    "player": "Zane Durant",
+    "player_id": "4685347",
+    "status": "Injured Reserve"
    }
   ],
   "NYJ": [
    {
-    "player": "Geno Smith",
-    "player_id": "15864",
+    "player": "Jordan Meredith",
+    "player_id": "4076803",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Anez Cooper",
+    "player_id": "4905597",
     "status": "Questionable"
    },
    {
@@ -799,25 +665,20 @@
     "status": "Out"
    },
    {
-    "player": "Jelani Woods",
-    "player_id": "4241410",
-    "status": "Out"
+    "player": "Geno Smith",
+    "player_id": "15864",
+    "status": "Questionable"
    },
    {
-    "player": "Trevin Wallace",
-    "player_id": "4683815",
-    "status": "Out"
-   },
-   {
-    "player": "Tim Patrick",
-    "player_id": "3134353",
+    "player": "Tyler Baron",
+    "player_id": "4692555",
     "status": "Out"
    }
   ],
   "MIN": [
    {
-    "player": "Carson Wentz",
-    "player_id": "2573079",
+    "player": "Kyle Van Noy",
+    "player_id": "16772",
     "status": "Out"
    },
    {
@@ -826,26 +687,36 @@
     "status": "Out"
    },
    {
-    "player": "Kyle Van Noy",
-    "player_id": "16772",
-    "status": "Out"
+    "player": "Josh Oliver",
+    "player_id": "3921690",
+    "status": "Injured Reserve"
    },
    {
-    "player": "Josh Ross",
-    "player_id": "4258198",
-    "status": "Out"
+    "player": "Gavin Bartholomew",
+    "player_id": "4708049",
+    "status": "Injured Reserve"
    },
    {
-    "player": "Jeshaun Jones",
-    "player_id": "4360637",
-    "status": "Out"
+    "player": "Andrew Van Ginkel",
+    "player_id": "3133487",
+    "status": "Injured Reserve"
    }
   ],
   "TB": [
    {
-    "player": "Jacob Parrish",
-    "player_id": "4912847",
-    "status": "Questionable"
+    "player": "Antoine Winfield Jr.",
+    "player_id": "4034790",
+    "status": "Out"
+   },
+   {
+    "player": "Bucky Irving",
+    "player_id": "4596448",
+    "status": "Out"
+   },
+   {
+    "player": "Kenny Gainwell",
+    "player_id": "4371733",
+    "status": "Injured Reserve"
    },
    {
     "player": "Josiah Trotter",
@@ -853,22 +724,17 @@
     "status": "Questionable"
    },
    {
-    "player": "David Walker",
-    "player_id": "5085355",
+    "player": "Jacob Parrish",
+    "player_id": "4912847",
     "status": "Questionable"
-   },
-   {
-    "player": "Easton Stick",
-    "player_id": "3120590",
-    "status": "Out"
-   },
-   {
-    "player": "Antoine Winfield Jr.",
-    "player_id": "4034790",
-    "status": "Out"
    }
   ],
   "LAR": [
+   {
+    "player": "Omar Speights",
+    "player_id": "4428550",
+    "status": "Out"
+   },
    {
     "player": "Davante Adams",
     "player_id": "16800",
@@ -880,36 +746,21 @@
     "status": "Questionable"
    },
    {
-    "player": "Ty Simpson",
-    "player_id": "4685522",
-    "status": "Out"
+    "player": "Warren McClendon Jr.",
+    "player_id": "4426512",
+    "status": "Injured Reserve"
    },
    {
-    "player": "Brennan Presley",
-    "player_id": "4431342",
-    "status": "Out"
-   },
-   {
-    "player": "Maximus Pulley",
-    "player_id": "5082391",
-    "status": "Out"
+    "player": "Puka Nacua",
+    "player_id": "4426515",
+    "status": "Injured Reserve"
    }
   ],
   "CAR": [
    {
     "player": "Damien Lewis",
     "player_id": "4362647",
-    "status": "Questionable"
-   },
-   {
-    "player": "Ikem Ekwonu",
-    "player_id": "4427132",
-    "status": "Out"
-   },
-   {
-    "player": "Haynes King",
-    "player_id": "4428993",
-    "status": "Out"
+    "status": "Doubtful"
    },
    {
     "player": "Darren Waller",
@@ -920,36 +771,61 @@
     "player": "Patrick Jones II",
     "player_id": "4036063",
     "status": "Out"
+   },
+   {
+    "player": "Ikem Ekwonu",
+    "player_id": "4427132",
+    "status": "Out"
+   },
+   {
+    "player": "Jaycee Horn",
+    "player_id": "4362847",
+    "status": "Injured Reserve"
    }
   ],
   "SEA": [
+   {
+    "player": "Josh Jobe",
+    "player_id": "4372020",
+    "status": "Out"
+   },
    {
     "player": "Irv Charles",
     "player_id": "3929636",
     "status": "Out"
    },
    {
-    "player": "Nick Mullens",
-    "player_id": "3059989",
+    "player": "Zach Charbonnet",
+    "player_id": "4426385",
     "status": "Out"
    },
    {
-    "player": "Chase Lundt",
-    "player_id": "4427843",
-    "status": "Out"
+    "player": "Julian Neal",
+    "player_id": "4684543",
+    "status": "Injured Reserve"
    },
    {
-    "player": "Bobby Hart",
-    "player_id": "2576789",
-    "status": "Out"
-   },
-   {
-    "player": "Josh Jobe",
-    "player_id": "4372020",
-    "status": "Out"
+    "player": "George Holani",
+    "player_id": "4429835",
+    "status": "Injured Reserve"
    }
   ],
   "ARI": [
+   {
+    "player": "Wydett Williams Jr.",
+    "player_id": "5099542",
+    "status": "Out"
+   },
+   {
+    "player": "Karson Sharar",
+    "player_id": "4709695",
+    "status": "Out"
+   },
+   {
+    "player": "Kedon Slovis",
+    "player_id": "4428512",
+    "status": "Out"
+   },
    {
     "player": "Josh Sweat",
     "player_id": "3693166",
@@ -959,51 +835,51 @@
     "player": "Jared Harrison-Hunte",
     "player_id": "4427401",
     "status": "Questionable"
-   },
-   {
-    "player": "Jon Gaines II",
-    "player_id": "4367199",
-    "status": "Questionable"
-   },
-   {
-    "player": "Wydett Williams Jr.",
-    "player_id": "5099542",
-    "status": "Out"
-   },
-   {
-    "player": "Lake McRee",
-    "player_id": "4566198",
-    "status": "Out"
    }
   ],
   "LV": [
    {
-    "player": "Ian Thomas",
-    "player_id": "4045305",
-    "status": "Questionable"
-   },
-   {
     "player": "Tyler Linderbaum",
     "player_id": "4360499",
-    "status": "Questionable"
-   },
-   {
-    "player": "Mike Washington Jr.",
-    "player_id": "4686658",
     "status": "Out"
    },
    {
-    "player": "Taron Johnson",
-    "player_id": "3121003",
-    "status": "Questionable"
+    "player": "Michael Mayer",
+    "player_id": "4429086",
+    "status": "Out"
+   },
+   {
+    "player": "Jeremy Chinn",
+    "player_id": "4043169",
+    "status": "Out"
    },
    {
     "player": "Maxx Crosby",
     "player_id": "3916655",
     "status": "Out"
+   },
+   {
+    "player": "Ian Thomas",
+    "player_id": "4045305",
+    "status": "Questionable"
    }
   ],
   "CHI": [
+   {
+    "player": "Clark Phillips III",
+    "player_id": "4429067",
+    "status": "Out"
+   },
+   {
+    "player": "Buddy Johnson",
+    "player_id": "4240900",
+    "status": "Out"
+   },
+   {
+    "player": "Kyler Gordon",
+    "player_id": "4361093",
+    "status": "Out"
+   },
    {
     "player": "Kyle Monangai",
     "player_id": "4608686",
@@ -1013,20 +889,32 @@
     "player": "Jonah Jackson",
     "player_id": "3930040",
     "status": "Questionable"
-   },
+   }
+  ],
+  "SF": [
    {
-    "player": "Salvon Ahmed",
-    "player_id": "4243315",
+    "player": "Dominick Puni",
+    "player_id": "5092959",
     "status": "Out"
    },
    {
-    "player": "Case Keenum",
-    "player_id": "15168",
+    "player": "Deebo Samuel Sr.",
+    "player_id": "3126486",
     "status": "Out"
    },
    {
-    "player": "Jordan van den Berg",
-    "player_id": "4875381",
+    "player": "Deommodore Lenoir",
+    "player_id": "4242488",
+    "status": "Out"
+   },
+   {
+    "player": "Mike Evans",
+    "player_id": "16737",
+    "status": "Out"
+   },
+   {
+    "player": "Isaac Guerendo",
+    "player_id": "4372561",
     "status": "Out"
    }
   ],
@@ -1034,12 +922,7 @@
    {
     "player": "Jeremiah Trotter Jr.",
     "player_id": "4432777",
-    "status": "Questionable"
-   },
-   {
-    "player": "Jonathan Jones",
-    "player_id": "2971027",
-    "status": "Out"
+    "status": "Doubtful"
    },
    {
     "player": "Riq Woolen",
@@ -1052,12 +935,27 @@
     "status": "Out"
    },
    {
-    "player": "Grant Calcaterra",
-    "player_id": "4241374",
+    "player": "Jonathan Jones",
+    "player_id": "2971027",
+    "status": "Out"
+   },
+   {
+    "player": "Darius Cooper",
+    "player_id": "4715355",
     "status": "Out"
    }
   ],
   "NE": [
+   {
+    "player": "TreVeyon Henderson",
+    "player_id": "4432710",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Drake Maye",
+    "player_id": "4431452",
+    "status": "Out"
+   },
    {
     "player": "Cory Durden",
     "player_id": "4240042",
@@ -1072,96 +970,86 @@
     "player": "Christian Elliss",
     "player_id": "4245273",
     "status": "Questionable"
-   },
-   {
-    "player": "Karon Prunty",
-    "player_id": "4606666",
-    "status": "Out"
-   },
-   {
-    "player": "Dametrious Crownover",
-    "player_id": "4431526",
-    "status": "Out"
    }
   ],
   "DEN": [
+   {
+    "player": "Alex Singleton",
+    "player_id": "2612151",
+    "status": "Out"
+   },
+   {
+    "player": "Jonathon Cooper",
+    "player_id": "4040608",
+    "status": "Out"
+   },
    {
     "player": "Riley Moss",
     "player_id": "4382401",
     "status": "Questionable"
    },
    {
-    "player": "Sam Ehlinger",
-    "player_id": "4241820",
-    "status": "Out"
+    "player": "Caleb Lohner",
+    "player_id": "4432208",
+    "status": "Injured Reserve"
    },
    {
-    "player": "Tyler Onyedim",
-    "player_id": "4683535",
-    "status": "Out"
-   },
-   {
-    "player": "Taylor Rapp",
-    "player_id": "4039007",
-    "status": "Out"
-   },
-   {
-    "player": "Alex Singleton",
-    "player_id": "2612151",
-    "status": "Out"
+    "player": "Sai'vion Jones",
+    "player_id": "4603189",
+    "status": "Injured Reserve"
    }
   ],
   "GB": [
+   {
+    "player": "Kamal Hadden",
+    "player_id": "4427356",
+    "status": "Out"
+   },
+   {
+    "player": "Brandon Cisse",
+    "player_id": "5076652",
+    "status": "Out"
+   },
    {
     "player": "Kevin Zeitler",
     "player_id": "14931",
     "status": "Questionable"
    },
    {
-    "player": "Kaleb Johnson",
-    "player_id": "4819231",
-    "status": "Out"
+    "player": "Collin Oliver",
+    "player_id": "4683059",
+    "status": "Injured Reserve"
    },
    {
-    "player": "Travis Glover",
-    "player_id": "4361904",
-    "status": "Out"
-   },
-   {
-    "player": "Donovan Jennings",
-    "player_id": "4360887",
-    "status": "Out"
-   },
-   {
-    "player": "Jager Burton",
-    "player_id": "4569661",
-    "status": "Out"
+    "player": "Karl Brooks",
+    "player_id": "4373423",
+    "status": "Injured Reserve"
    }
   ],
   "HOU": [
+   {
+    "player": "Henry To'oTo'o",
+    "player_id": "4426350",
+    "status": "Out"
+   },
+   {
+    "player": "Tommy Togiai",
+    "player_id": "4361366",
+    "status": "Out"
+   },
+   {
+    "player": "Marlin Klein",
+    "player_id": "4695705",
+    "status": "Out"
+   },
    {
     "player": "Tank Dell",
     "player_id": "4366031",
     "status": "Out"
    },
    {
-    "player": "Wyatt Teller",
-    "player_id": "3045474",
-    "status": "Out"
-   },
-   {
-    "player": "Jaden Crumedy",
-    "player_id": "4362910",
-    "status": "Out"
-   },
-   {
     "player": "Ed Ingram",
     "player_id": "4242227",
-    "status": "Out"
-   },
-   {
-    "player": "Tommy Togiai",
-    "player_id": "4361366",
     "status": "Out"
    }
   ]
