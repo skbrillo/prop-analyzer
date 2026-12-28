@@ -11672,7 +11672,12 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 7.5,
+   "close_main_odds": -146,
+   "line_move": 1.0,
+   "moved_our_way": false
   },
   "nfl-receiver|d32c708314f7404bb6e544e6bd0ea7f0|justin jefferson|receptions": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -12806,7 +12811,16 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "draftkings",
+   "close_main_line": 75.5,
+   "close_main_odds": -112,
+   "line_move": 0.0,
+   "close_book": "draftkings",
+   "close_line": 75.5,
+   "close_odds": -112,
+   "price_clv": -0.0327,
+   "moved_our_way": false
   },
   "nfl-receiver|9c8724c43c7934f4d8dcf7a69515b6c3|courtland sutton|rec_yds": {
    "locked_at": "2026-12-22T21:19:15+00:00",
@@ -13287,7 +13301,15 @@
    "model_version": "nfl-receiver",
    "model_rev": 2,
    "outside_hash": null,
-   "result": "pending"
+   "result": "pending",
+   "close_main_book": "betmgm",
+   "close_main_line": 3.5,
+   "close_main_odds": 125,
+   "line_move": 0.0,
+   "close_book": "betmgm",
+   "close_line": 3.5,
+   "close_odds": 125,
+   "price_clv": -0.0279
   },
   "nfl-receiver|0a6800eec88ff4baffcae6d06eaee23e|ted hurst|receptions": {
    "locked_at": "2026-12-24T21:11:26+00:00",
@@ -14893,7 +14915,7 @@
    "price_clv": -0.03
   }
  },
- "updated_at": "2026-12-27T21:28:50+00:00",
+ "updated_at": "2026-12-28T00:17:11+00:00",
  "outside": {
   "hash": "61e7d1bbb13b",
   "as_of": "2026-12-03",
