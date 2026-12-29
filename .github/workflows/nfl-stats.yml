@@ -1,13 +1,15 @@
 name: NFL Stats and Model Grading
 
 # Downloads NFL box scores from ESPN (free, no API credits), then re-runs the
-# model to grade finished paper picks. Runs every morning at 4 AM Central
+# model to grade finished paper picks. Runs early every morning (1:17 and 3:43 AM
+# Central, two tries because GitHub often starts scheduled runs late)
 # (free; only new games are downloaded).
 # The first run fetches two seasons and takes a few minutes.
 
 on:
   schedule:
-    - cron: "0 10 * * *"
+    - cron: "17 7 * * *"    # 1:17 AM Central (standard time)
+    - cron: "43 9 * * *"    # 3:43 AM Central backup
   workflow_dispatch:
 
 permissions:
