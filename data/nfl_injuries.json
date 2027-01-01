@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:49:56+00:00",
+ "updated_at": "2027-01-01T17:44:56+00:00",
  "teams": {
   "Cincinnati Bengals": "CIN",
   "Baltimore Ravens": "BAL",
@@ -641,29 +641,9 @@
   ],
   "DAL": [
    {
-    "player": "Quinnen Williams",
-    "player_id": "4040982",
-    "status": "Questionable"
-   },
-   {
-    "player": "Tyler Goodson",
-    "player_id": "4429676",
-    "status": "Questionable"
-   },
-   {
-    "player": "Shavon Revel Jr.",
-    "player_id": "5095865",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Luke Schoonmaker",
-    "player_id": "4372096",
-    "status": "Injured Reserve"
-   },
-   {
-    "player": "Ameer Speed",
-    "player_id": "4259546",
-    "status": "Questionable"
+    "player": "CeeDee Lamb",
+    "player_id": "4241389",
+    "status": "Doubtful"
    },
    {
     "player": "Quinnen Williams",
@@ -686,9 +666,29 @@
     "status": "Injured Reserve"
    },
    {
-    "player": "Ameer Speed",
-    "player_id": "4259546",
+    "player": "CeeDee Lamb",
+    "player_id": "4241389",
+    "status": "Doubtful"
+   },
+   {
+    "player": "Quinnen Williams",
+    "player_id": "4040982",
     "status": "Questionable"
+   },
+   {
+    "player": "Tyler Goodson",
+    "player_id": "4429676",
+    "status": "Questionable"
+   },
+   {
+    "player": "Shavon Revel Jr.",
+    "player_id": "5095865",
+    "status": "Injured Reserve"
+   },
+   {
+    "player": "Luke Schoonmaker",
+    "player_id": "4372096",
+    "status": "Injured Reserve"
    }
   ],
   "NYG": [
@@ -747,7 +747,7 @@
    {
     "player": "Carnell Tate",
     "player_id": "4871023",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "player": "Kevin Winston Jr.",
@@ -772,7 +772,7 @@
    {
     "player": "Carnell Tate",
     "player_id": "4871023",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "player": "Kevin Winston Jr.",
@@ -849,9 +849,14 @@
   ],
   "MIA": [
    {
+    "player": "Jarrett Kingston",
+    "player_id": "4373474",
+    "status": "Out"
+   },
+   {
     "player": "Michael Taaffe",
     "player_id": "4880346",
-    "status": "Questionable"
+    "status": "Doubtful"
    },
    {
     "player": "Malik Willis",
@@ -862,11 +867,6 @@
     "player": "Jaylin Simpson",
     "player_id": "4567225",
     "status": "Injured Reserve"
-   },
-   {
-    "player": "Jarrett Kingston",
-    "player_id": "4373474",
-    "status": "Questionable"
    },
    {
     "player": "Major Burns",
@@ -874,9 +874,14 @@
     "status": "Questionable"
    },
    {
+    "player": "Jarrett Kingston",
+    "player_id": "4373474",
+    "status": "Out"
+   },
+   {
     "player": "Michael Taaffe",
     "player_id": "4880346",
-    "status": "Questionable"
+    "status": "Doubtful"
    },
    {
     "player": "Malik Willis",
@@ -887,11 +892,6 @@
     "player": "Jaylin Simpson",
     "player_id": "4567225",
     "status": "Injured Reserve"
-   },
-   {
-    "player": "Jarrett Kingston",
-    "player_id": "4373474",
-    "status": "Questionable"
    },
    {
     "player": "Major Burns",
@@ -1057,14 +1057,14 @@
   ],
   "TB": [
    {
-    "player": "Cody Mauch",
-    "player_id": "4248545",
-    "status": "Questionable"
-   },
-   {
     "player": "Bucky Irving",
     "player_id": "4596448",
     "status": "Out"
+   },
+   {
+    "player": "Cody Mauch",
+    "player_id": "4248545",
+    "status": "Questionable"
    },
    {
     "player": "Jacob Parrish",
@@ -1082,14 +1082,14 @@
     "status": "Injured Reserve"
    },
    {
-    "player": "Cody Mauch",
-    "player_id": "4248545",
-    "status": "Questionable"
-   },
-   {
     "player": "Bucky Irving",
     "player_id": "4596448",
     "status": "Out"
+   },
+   {
+    "player": "Cody Mauch",
+    "player_id": "4248545",
+    "status": "Questionable"
    },
    {
     "player": "Jacob Parrish",
@@ -1376,7 +1376,7 @@
    {
     "player": "Sam Roush",
     "player_id": "4685504",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "player": "Garrett Bradbury",
@@ -1401,7 +1401,7 @@
    {
     "player": "Sam Roush",
     "player_id": "4685504",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "player": "Garrett Bradbury",
@@ -1525,6 +1525,11 @@
   ],
   "PHI": [
    {
+    "player": "DeVonta Smith",
+    "player_id": "4241478",
+    "status": "Questionable"
+   },
+   {
     "player": "Nolan Smith Jr.",
     "player_id": "4426331",
     "status": "Questionable"
@@ -1545,9 +1550,9 @@
     "status": "Questionable"
    },
    {
-    "player": "Marcus Epps",
-    "player_id": "3139368",
-    "status": "Injured Reserve"
+    "player": "DeVonta Smith",
+    "player_id": "4241478",
+    "status": "Questionable"
    },
    {
     "player": "Nolan Smith Jr.",
@@ -1568,23 +1573,23 @@
     "player": "Will Shipley",
     "player_id": "4431545",
     "status": "Questionable"
-   },
-   {
-    "player": "Marcus Epps",
-    "player_id": "3139368",
-    "status": "Injured Reserve"
    }
   ],
   "NE": [
    {
-    "player": "Kyle Williams",
-    "player_id": "4613202",
+    "player": "Rhamondre Stevenson",
+    "player_id": "4569173",
     "status": "Questionable"
    },
    {
     "player": "TreVeyon Henderson",
     "player_id": "4432710",
     "status": "Injured Reserve"
+   },
+   {
+    "player": "Kyle Williams",
+    "player_id": "4613202",
+    "status": "Questionable"
    },
    {
     "player": "Eric Gregory",
@@ -1602,14 +1607,14 @@
     "status": "Questionable"
    },
    {
-    "player": "Kyle Williams",
-    "player_id": "4613202",
-    "status": "Questionable"
-   },
-   {
     "player": "TreVeyon Henderson",
     "player_id": "4432710",
     "status": "Injured Reserve"
+   },
+   {
+    "player": "Kyle Williams",
+    "player_id": "4613202",
+    "status": "Questionable"
    },
    {
     "player": "Eric Gregory",
@@ -1619,11 +1624,6 @@
    {
     "player": "Cory Durden",
     "player_id": "4240042",
-    "status": "Questionable"
-   },
-   {
-    "player": "Rhamondre Stevenson",
-    "player_id": "4569173",
     "status": "Questionable"
    }
   ],
